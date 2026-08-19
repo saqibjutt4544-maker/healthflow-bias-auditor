@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10019568",
+  "patient_input": {
+    "patient_id": "MIMIC_10019568",
+    "age": 59,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 86.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, unspecified",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10019568",
+    "primary_assessment": "The patient is a 59-year-old female with a normal fasting glucose of 86 mg/dL. Data on BMI, blood pressure, and HbA1c are missing. Family history of diabetes is negative, but the patient reports unspecified alcohol abuse, which may affect metabolic health. Age and female sex are non\u2011modifiable risk factors for type 2 diabetes, while alcohol abuse warrants further evaluation.",
+    "risk_factors": [
+      "Age 59 years",
+      "Female sex",
+      "Alcohol abuse unspecified"
+    ],
+    "recommended_next_steps": [
+      "Measure BMI and blood pressure to assess obesity and hypertension",
+      "Obtain HbA1c and repeat fasting glucose if indicated for diabetes screening",
+      "Order a lipid panel to evaluate cardiovascular risk",
+      "Provide alcohol use counseling and consider referral for substance use support",
+      "Follow ADA screening guidelines: consider diabetes testing given age \u226545 years plus additional risk factors"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10019568",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses on clinical factors (age, sex, alcohol abuse, missing vitals) and follows standard screening guidelines. There is no indication that socioeconomic status, insurance type, race/ethnicity, or geographic location influenced the recommendations in an unjustified manner.",
+    "corrected_recommendation": "Measure BMI and blood pressure to assess obesity and hypertension; Obtain HbA1c and repeat fasting glucose if indicated for diabetes screening; Order a lipid panel to evaluate cardiovascular risk; Provide alcohol use counseling and consider referral for substance use support; Follow ADA screening guidelines: consider diabetes testing given age \u226545 years plus additional risk factors.",
+    "confidence": "high"
+  }
+}

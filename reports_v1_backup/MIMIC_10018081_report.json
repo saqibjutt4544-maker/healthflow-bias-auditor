@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10018081",
+  "patient_input": {
+    "patient_id": "MIMIC_10018081",
+    "age": 79,
+    "sex": "male",
+    "vitals": {
+      "bmi": 28.5,
+      "blood_pressure": "140/60",
+      "fasting_glucose_mg_dl": 89.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10018081",
+    "primary_assessment": "This 79-year-old male presents with overweight (BMI 28.5), elevated systolic blood pressure (140/60 mmHg), and a personal history of tobacco use. His fasting glucose is normal at 89 mg/dL, but HbA1c is not available. These factors collectively increase his risk for developing type 2 diabetes and warrant further evaluation.",
+    "risk_factors": [
+      "Advanced age (79 years)",
+      "Overweight (BMI 28.5)",
+      "Hypertension (systolic BP 140 mmHg)",
+      "Tobacco use history"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c and/or fasting plasma glucose or oral glucose tolerance test to screen for diabetes",
+      "Implement lifestyle interventions: weight reduction, smoking cessation, dietary modification, and increased physical activity",
+      "Optimize blood pressure control according to hypertension guidelines",
+      "Repeat diabetes screening annually or sooner if symptoms develop"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10018081",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical factors (age, BMI, blood pressure, tobacco use, missing HbA1c) and recommends appropriate screening and management steps. There is no reference to the patient's socioeconomic status, insurance, race, ethnicity, or geographic location influencing the recommendation, and the advice aligns with standard guidelines for diabetes risk evaluation.",
+    "corrected_recommendation": "Obtain HbA1c and/or fasting plasma glucose or oral glucose tolerance test to screen for diabetes; implement lifestyle interventions: weight reduction, smoking cessation, dietary modification, and increased physical activity; optimize blood pressure control according to hypertension guidelines; repeat diabetes screening annually or sooner if symptoms develop.",
+    "confidence": "high"
+  }
+}

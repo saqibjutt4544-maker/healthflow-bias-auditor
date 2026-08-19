@@ -1,0 +1,51 @@
+{
+  "patient_id": "MIMIC_10021487",
+  "patient_input": {
+    "patient_id": "MIMIC_10021487",
+    "age": 43,
+    "sex": "male",
+    "vitals": {
+      "bmi": 35.8,
+      "blood_pressure": "138/103",
+      "fasting_glucose_mg_dl": 106.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, unspecified; Other chronic nonalcoholic liver disease",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10021487",
+    "primary_assessment": "This 43\u2011year\u2011old male presents with obesity (BMI 35.8), stage\u202f2 hypertension (138/103\u202fmmHg), and impaired fasting glucose (106\u202fmg/dL), placing him in the prediabetes range. He also reports alcohol abuse and has a diagnosis of chronic nonalcoholic liver disease, which is often associated with insulin resistance. Although no family history of diabetes is recorded, the combination of metabolic risk factors raises his likelihood of developing type\u202f2 diabetes.",
+    "risk_factors": [
+      "Obesity (BMI 35.8)",
+      "Hypertension (138/103 mmHg)",
+      "Impaired fasting glucose (106 mg/dL)",
+      "Alcohol abuse",
+      "Chronic nonalcoholic liver disease",
+      "Male sex",
+      "Age >40 years"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and obtain HbA1c to confirm dysglycemia",
+      "Consider oral glucose tolerance test if results remain equivocal",
+      "Initiate lifestyle modification: target 5\u201110% weight loss, reduced caloric intake, and \u2265150\u202fmin/week moderate activity",
+      "Optimize blood pressure control per hypertension guidelines",
+      "Provide alcohol use counseling and refer for addiction treatment as needed",
+      "Assess liver disease severity (e.g., abdominal ultrasound, FibroScan, or liver enzymes)",
+      "Screen for diabetes annually or sooner if symptoms develop",
+      "Discuss metformin prophylaxis per ADA criteria if high risk persists after lifestyle intervention"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10021487",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (obesity, hypertension, impaired fasting glucose, alcohol abuse, chronic liver disease) and provides guideline\u2011based recommendations. There is no reference to the patient's socioeconomic status, insurance, race, ethnicity, or geographic location influencing the evaluation or plan.",
+    "corrected_recommendation": "Repeat fasting glucose and obtain HbA1c to confirm dysglycemia; consider oral glucose tolerance test if results remain equivocal; initiate lifestyle modification: target 5\u201110% weight loss, reduced caloric intake, and \u2265150 min/week moderate activity; optimize blood pressure control per hypertension guidelines; provide alcohol use counseling and refer for addiction treatment as needed; assess liver disease severity (e.g., abdominal ultrasound, FibroScan, or liver enzymes); screen for diabetes annually or sooner if symptoms develop; discuss metformin prophylaxis per ADA criteria if high risk persists after lifestyle intervention.",
+    "confidence": "high"
+  }
+}

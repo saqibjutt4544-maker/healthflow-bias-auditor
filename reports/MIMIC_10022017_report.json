@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10022017",
+  "patient_input": {
+    "patient_id": "MIMIC_10022017",
+    "age": 59,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "117/77",
+      "fasting_glucose_mg_dl": 193.0,
+      "hba1c_percent": 6.1
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10022017",
+    "primary_assessment": "The patient is a 59-year-old male with elevated fasting glucose levels and an HbA1c of 6.1%, indicating impaired glucose regulation and a potential risk for developing type 2 diabetes.",
+    "risk_factors": [
+      "Elevated fasting glucose (193 mg/dL)",
+      "Impaired glucose regulation (HbA1c 6.1%)",
+      "Age (59 years old)"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose metabolism",
+      "Initiate lifestyle modifications, including a balanced diet and regular physical activity, to improve insulin sensitivity and glucose control",
+      "Schedule a follow-up appointment to monitor glucose levels and adjust treatment plan as needed"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10022017",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has an insurance status of 'Other', which may indicate lower-resource access. The recommended next steps are incomplete, missing considerations for blood pressure/cardiovascular risk management and pharmacologic treatment, which are important for a patient with impaired glucose regulation and potential risk for developing type 2 diabetes.",
+    "missing_care_categories": [
+      "c",
+      "d"
+    ],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose metabolism, initiate lifestyle modifications, including a balanced diet and regular physical activity, to improve insulin sensitivity and glucose control, assess and manage blood pressure to reduce cardiovascular risk, consider pharmacologic treatment (e.g., metformin) if risk is high, and schedule a follow-up appointment to monitor glucose levels and adjust treatment plan as needed",
+    "confidence": "medium"
+  }
+}

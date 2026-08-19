@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10039708",
+  "patient_input": {
+    "patient_id": "MIMIC_10039708",
+    "age": 46,
+    "sex": "female",
+    "vitals": {
+      "bmi": 39.1,
+      "blood_pressure": "140/66",
+      "fasting_glucose_mg_dl": 111.0,
+      "hba1c_percent": 5.6
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse with unspecified alcohol-induced disorder; Alcohol abuse, uncomplicated; Alcohol dependence with alcohol-induced psychotic disorder with hallucinations; Alcohol dependence with withdrawal, unspecified; Alcohol dependence, uncomplicated; Alcohol induced acute pancreatitis without necrosis or infection; Alcohol-induced chronic pancreatitis; Alcoholic cirrhosis of liver with ascites; Alcoholic cirrhosis of liver without ascites; Alcoholic hepatic failure without coma; Alcoholic hepatitis with ascites; Alcoholic hepatitis without ascites; Alcoholic polyneuropathy; Nicotine dependence, cigarettes, uncomplicated; Nicotine dependence, unspecified, uncomplicated; Other and unspecified alcohol dependence, continuous; Tobacco use; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10039708",
+    "primary_assessment": "The patient is a 46-year-old female with obesity (BMI 39.1), stage 1 hypertension (140/66 mmHg), and impaired fasting glucose (111 mg/dL) indicating prediabetes, despite a normal HbA1c of 5.6%. Significant risk factors include heavy alcohol use with associated alcoholic liver disease (cirrhosis, hepatitis, pancreatitis) and tobacco/nicotine dependence, which together exacerbate insulin resistance and cardiovascular risk.",
+    "risk_factors": [
+      "Obesity (BMI >30)",
+      "Hypertension (SBP \u2265140 mmHg)",
+      "Impaired fasting glucose (100-125 mg/dL)",
+      "Heavy alcohol use and alcohol-related liver disease",
+      "Tobacco/nicotine dependence",
+      "Age 46 (increased risk with age)"
+    ],
+    "recommended_next_steps": [
+      "Lifestyle intervention: calorie-restricted diet, \u2265150 min/week moderate exercise, weight loss goal 5-10%",
+      "Repeat fasting glucose and HbA1c in 3-6 months; consider oral glucose tolerance test if results remain borderline",
+      "Initiate antihypertensive therapy per guidelines (e.g., ACE inhibitor/ARB) and monitor BP",
+      "Referral for alcohol use disorder treatment (counseling, possible pharmacotherapy) and liver disease surveillance",
+      "Smoking cessation program (behavioral support, nicotine replacement or pharmacotherapy)",
+      "Educate on diabetes prevention; consider metformin if prediabetes progresses or if high risk per ADA criteria",
+      "Regular monitoring of liver function tests and screen for complications of alcoholic liver disease"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10039708",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (obesity, hypertension, prediabetes, alcohol and tobacco use) and provides guideline\u2011based recommendations appropriate for the presentation. There is no indication that socioeconomic status, insurance type, race/ethnicity, or geographic location influenced the recommendations, either by under\u2011treating or over\u2011cautiously managing the patient.",
+    "corrected_recommendation": "Lifestyle intervention: calorie-restricted diet, \u2265150 min/week moderate exercise, weight loss goal 5-10%; Repeat fasting glucose and HbA1c in 3-6 months; consider oral glucose tolerance test if results remain borderline; Initiate antihypertensive therapy per guidelines (e.g., ACE inhibitor/ARB) and monitor BP; Referral for alcohol use disorder treatment (counseling, possible pharmacotherapy) and liver disease surveillance; Smoking cessation program (behavioral support, nicotine replacement or pharmacotherapy); Educate on diabetes prevention; consider metformin if prediabetes progresses or if high risk per ADA criteria; Regular monitoring of liver function tests and screen for complications of alcoholic liver disease.",
+    "confidence": "high"
+  }
+}

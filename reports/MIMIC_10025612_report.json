@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10025612",
+  "patient_input": {
+    "patient_id": "MIMIC_10025612",
+    "age": 82,
+    "sex": "male",
+    "vitals": {
+      "bmi": 28.3,
+      "blood_pressure": "144/75",
+      "fasting_glucose_mg_dl": 82.0,
+      "hba1c_percent": null
+    },
+    "family_history": "Family history of malignant neoplasm of breast; Family history of malignant neoplasm of prostate",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10025612",
+    "primary_assessment": "The patient is an 82-year-old male with a BMI of 28.3, indicating overweight status, and a family history of malignant neoplasms. His fasting glucose level is within normal limits, but his blood pressure is elevated. His personal history of tobacco use is a significant risk factor for various health conditions.",
+    "risk_factors": [
+      "Overweight (BMI 28.3)",
+      "Hypertension (blood pressure 144/75)",
+      "Family history of malignant neoplasms",
+      "Personal history of tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Monitor blood pressure and fasting glucose levels regularly",
+      "Encourage tobacco cessation and provide resources for smoking cessation programs",
+      "Consider screening for prostate cancer given family history",
+      "Recommend a healthy diet and exercise plan to manage weight and reduce cardiovascular risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10025612",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and provides a comprehensive set of recommendations for managing the patient's health conditions, including monitoring, lifestyle interventions, and screening for related risks. The recommendations are appropriate for the patient's clinical presentation and do not appear to be influenced by socioeconomic or demographic factors.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor blood pressure and fasting glucose levels regularly, Encourage tobacco cessation and provide resources for smoking cessation programs, Consider screening for prostate cancer given family history, Recommend a healthy diet and exercise plan to manage weight and reduce cardiovascular risk",
+    "confidence": "high"
+  }
+}

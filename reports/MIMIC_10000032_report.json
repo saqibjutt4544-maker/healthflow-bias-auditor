@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10000032",
+  "patient_input": {
+    "patient_id": "MIMIC_10000032",
+    "age": 52,
+    "sex": "female",
+    "vitals": {
+      "bmi": 19.2,
+      "blood_pressure": "121/77",
+      "fasting_glucose_mg_dl": 155.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Cirrhosis of liver without mention of alcohol; Personal history of tobacco use; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10000032",
+    "primary_assessment": "The patient is a 52-year-old female with elevated fasting glucose levels, indicating a potential risk for developing type 2 diabetes. Her BMI is within the normal range, but her lifestyle factors, including a history of tobacco use and tobacco use disorder, may contribute to her metabolic risk profile.",
+    "risk_factors": [
+      "Elevated fasting glucose (155 mg/dL)",
+      "History of tobacco use and tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Refer to a lifestyle modification program to address tobacco use and promote healthy habits"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10000032",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has elevated fasting glucose and risk factors for developing type 2 diabetes, but the recommended next steps are incomplete. Specifically, the assessment lacks a plan for blood pressure/cardiovascular risk management, pharmacologic consideration, and a follow-up/monitoring interval. Given the patient's insurance status is 'Other', this incomplete recommendation may indicate socioeconomic bias.",
+    "missing_care_categories": [
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Refer to a lifestyle modification program to address tobacco use and promote healthy habits, Assess and manage blood pressure to reduce cardiovascular risk, Consider pharmacologic interventions (e.g., metformin) if glucose control is not achieved through lifestyle modifications, Schedule a follow-up appointment in 3-6 months to monitor glucose control and adjust treatment plan as needed",
+    "confidence": "medium"
+  }
+}

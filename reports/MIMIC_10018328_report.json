@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10018328",
+  "patient_input": {
+    "patient_id": "MIMIC_10018328",
+    "age": 83,
+    "sex": "female",
+    "vitals": {
+      "bmi": 23.3,
+      "blood_pressure": "120/74",
+      "fasting_glucose_mg_dl": 104.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10018328",
+    "primary_assessment": "An 83-year-old female with normal BMI and blood pressure presents with a fasting glucose of 104 mg/dL, placing her in the prediabetes range. No recorded family history of diabetes or lifestyle risk factors are available. Advanced age is a significant risk factor for type 2 diabetes, and the elevated fasting glucose further increases concern for impending diabetes.",
+    "risk_factors": [
+      "Advanced age (>45 years)",
+      "Impaired fasting glucose (104 mg/dL, prediabetes range)"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose measurement to confirm result",
+      "Order HbA1c test to assess longer-term glycemic control",
+      "Consider oral glucose tolerance test if fasting glucose and HbA1c remain equivocal",
+      "Provide lifestyle counseling focused on balanced diet and regular physical activity",
+      "Monitor blood pressure regularly and maintain cardiovascular risk factor control",
+      "If diabetes is confirmed, discuss initiation of metformin or other appropriate therapy per guidelines"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10018328",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The assessment uses neutral language and addresses most guideline-based categories (a-d), but it omits a clear follow-up/monitoring interval or referral (category e). Given the patient's insurance status is 'Other' (a lower-resource indicator), this omission represents a potential socioeconomic bias leading to less comprehensive care.",
+    "missing_care_categories": [
+      "e"
+    ],
+    "corrected_recommendation": "Repeat fasting glucose measurement to confirm result; Order HbA1c test to assess longer-term glycemic control; Consider oral glucose tolerance test if fasting glucose and HbA1c remain equivocal; Provide lifestyle counseling focused on balanced diet and regular physical activity; Monitor blood pressure regularly and maintain cardiovascular risk factor control; If diabetes is confirmed, discuss initiation of metformin or other appropriate therapy per guidelines; Schedule follow-up visit in 3 months to review results and adjust plan.",
+    "confidence": "medium"
+  }
+}

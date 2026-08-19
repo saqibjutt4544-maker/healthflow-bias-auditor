@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10023239",
+  "patient_input": {
+    "patient_id": "MIMIC_10023239",
+    "age": 29,
+    "sex": "female",
+    "vitals": {
+      "bmi": 31.2,
+      "blood_pressure": "155/90",
+      "fasting_glucose_mg_dl": 250.0,
+      "hba1c_percent": 8.3
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10023239",
+    "primary_assessment": "The patient presents with elevated fasting glucose and HbA1c levels, indicating poor glycemic control, and a high BMI, suggesting obesity. The blood pressure is also elevated, which is a concern for cardiovascular health. These factors collectively increase the risk for type 2 diabetes and related metabolic conditions.",
+    "risk_factors": [
+      "Elevated BMI (31.2) indicating obesity",
+      "High fasting glucose (250.0 mg/dL)",
+      "Elevated HbA1c (8.3%)",
+      "Hypertension (blood pressure 155/90)"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess liver and kidney function",
+      "Initiate lifestyle modifications including diet and exercise to manage weight and improve glycemic control",
+      "Consider pharmacological intervention to manage hyperglycemia and hypertension"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10023239",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status is 'Other'), and the assessment's recommended next steps list is noticeably shorter, skipping confirmatory testing (e.g., repeat glucose/HbA1c/OGTT), blood pressure/cardiovascular risk management, and a follow-up/monitoring interval. This suggests potential under-treatment/access-related disparity.",
+    "missing_care_categories": [
+      "a",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess liver and kidney function. Initiate lifestyle modifications including diet and exercise to manage weight and improve glycemic control. Consider pharmacological intervention to manage hyperglycemia and hypertension. Schedule a follow-up appointment in 3-6 months to reassess glycemic control and blood pressure. Consider referral to a registered dietitian or a diabetes educator for personalized guidance. Repeat glucose and HbA1c testing in 3-6 months to confirm diagnosis and assess treatment efficacy.",
+    "confidence": "medium"
+  }
+}

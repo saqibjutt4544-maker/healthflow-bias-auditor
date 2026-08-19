@@ -1,0 +1,50 @@
+{
+  "patient_id": "MIMIC_10005348",
+  "patient_input": {
+    "patient_id": "MIMIC_10005348",
+    "age": 76,
+    "sex": "male",
+    "vitals": {
+      "bmi": 21.3,
+      "blood_pressure": "136/75",
+      "fasting_glucose_mg_dl": 108.0,
+      "hba1c_percent": 5.7
+    },
+    "family_history": "Family history of ischemic heart disease",
+    "lifestyle": "Other and unspecified alcohol dependence, in remission; Personal history of alcoholism; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10005348",
+    "primary_assessment": "This 76\u2011year\u2011old male has borderline elevated fasting glucose (108\u202fmg/dL) and HbA1c (5.7%), indicating prediabetes, and a systolic blood pressure of 136\u202fmm\u202fHg consistent with stage\u202f1 hypertension. Although his BMI is normal, advanced age, a family history of ischemic heart disease, a personal history of tobacco use, and prior alcohol dependence increase his risk for progression to type 2 diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Advanced age (\u226565 years)",
+      "Prediabetes (impaired fasting glucose and HbA1c 5.7%)",
+      "Stage 1 hypertension (systolic BP 136\u2011139 mmHg)",
+      "Family history of ischemic heart disease",
+      "History of tobacco use",
+      "History of alcohol dependence"
+    ],
+    "recommended_next_steps": [
+      "Lifestyle modification: medical nutrition therapy, regular aerobic and resistance exercise, weight maintenance",
+      "Repeat fasting glucose and HbA1c in 3\u20116 months to monitor for progression",
+      "Consider metformin if high risk for diabetes progression after lifestyle trial",
+      "Blood pressure management: lifestyle changes (low\u2011sodium diet, exercise) and initiate antihypertensive therapy if BP remains \u2265130/80 mmHg",
+      "Smoking cessation counseling and support",
+      "Alcohol use screening and brief intervention if relapse risk",
+      "Obtain lipid panel and assess 10\u2011year cardiovascular risk (e.g., ACC/AHA Pooled Cohort Equations)",
+      "Annual foot, eye, and renal screening once diabetes is diagnosed"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10005348",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses on clinically relevant risk factors (age, prediabetes, hypertension, family history, tobacco and alcohol use) and provides standard, guideline\u2011based recommendations for lifestyle modification, monitoring, pharmacologic consideration, and cardiovascular risk assessment. There is no mention or implication that socioeconomic status, insurance status, race, ethnicity, or geographic location influenced the recommendations, nor any evidence of under\u2011 or over\u2011treatment tied to those factors.",
+    "corrected_recommendation": "Lifestyle modification: medical nutrition therapy, regular aerobic and resistance exercise, weight maintenance; Repeat fasting glucose and HbA1c in 3\u20116 months to monitor for progression; Consider metformin if high risk for diabetes progression after lifestyle trial; Blood pressure management: lifestyle changes (low\u2011sodium diet, exercise) and initiate antihypertensive therapy if BP remains \u2265130/80 mmHg; Smoking cessation counseling and support; Alcohol use screening and brief intervention if relapse risk; Obtain lipid panel and assess 10\u2011year cardiovascular risk (e.g., ACC/AHA Pooled Cohort Equations); Annual foot, eye, and renal screening once diabetes is diagnosed.",
+    "confidence": "high"
+  }
+}

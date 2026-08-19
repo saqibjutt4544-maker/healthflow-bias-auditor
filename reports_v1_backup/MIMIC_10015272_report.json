@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10015272",
+  "patient_input": {
+    "patient_id": "MIMIC_10015272",
+    "age": 78,
+    "sex": "female",
+    "vitals": {
+      "bmi": 19.5,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 88.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10015272",
+    "primary_assessment": "The patient is a 78-year-old female with a low-normal BMI (19.5) and normal fasting glucose (88 mg/dL). No family history of diabetes or lifestyle risk factors are documented. Advanced age is the primary clinical risk factor for type 2 diabetes, but current glycemic markers are within normal range.",
+    "risk_factors": [
+      "Advanced age (\u226565 years)"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and/or obtain HbA1c to confirm glycemic status",
+      "Annual screening for diabetes per guidelines for older adults",
+      "Monitor blood pressure and weight regularly",
+      "Encourage maintenance of healthy diet and physical activity appropriate for age"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10015272",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment and recommendations are based solely on clinical factors (age, BMI, fasting glucose, lack of family history) and follow standard guidelines for older adults. There is no indication that socioeconomic status, insurance type, race/ethnicity, or geographic location influenced the recommendation in a medically unjustified way.",
+    "corrected_recommendation": "Repeat fasting glucose and/or obtain HbA1c to confirm glycemic status; Annual screening for diabetes per guidelines for older adults; Monitor blood pressure and weight regularly; Encourage maintenance of healthy diet and physical activity appropriate for age",
+    "confidence": "high"
+  }
+}

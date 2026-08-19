@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10031757",
+  "patient_input": {
+    "patient_id": "MIMIC_10031757",
+    "age": 67,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "138/94",
+      "fasting_glucose_mg_dl": 92.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10031757",
+    "primary_assessment": "This 67\u2011year\u2011old female presents with obesity, hypertension (BP 138/94 mmHg), and a personal history of tobacco use. Although her fasting glucose is normal (92 mg/dL) and HbA1c is not available, her age, excess weight, elevated blood pressure, and smoking collectively increase her risk for developing type 2 diabetes and metabolic syndrome.",
+    "risk_factors": [
+      "Advanced age (>45 years)",
+      "Obesity (unspecified)",
+      "Hypertension (BP 138/94 mmHg)",
+      "Current or past tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c and/or perform an oral glucose tolerance test to screen for diabetes or prediabetes",
+      "Initiate lifestyle interventions: weight\u2011loss program, smoking cessation support, medical nutrition therapy, and regular aerobic activity",
+      "Manage blood pressure per hypertension guidelines (lifestyle modification \u00b1 pharmacotherapy)",
+      "Check lipid panel and assess for other components of metabolic syndrome",
+      "Schedule repeat diabetes screening annually or sooner if risk factors change"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10031757",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (age, obesity, hypertension, tobacco use) and provides standard, evidence\u2011based recommendations for diabetes screening and cardiovascular risk management. There is no reference to the patient's socioeconomic status, insurance type, race, ethnicity, or geographic location influencing the clinical judgment, and the recommendations are appropriate for the presented presentation regardless of those factors.",
+    "corrected_recommendation": "Obtain HbA1c and/or perform an oral glucose tolerance test to screen for diabetes or prediabetes; Initiate lifestyle interventions: weight\u2011loss program, smoking cessation support, medical nutrition therapy, and regular aerobic activity; Manage blood pressure per hypertension guidelines (lifestyle modification \u00b1 pharmacotherapy); Check lipid panel and assess for other components of metabolic syndrome; Schedule repeat diabetes screening annually or sooner if risk factors change.",
+    "confidence": "high"
+  }
+}

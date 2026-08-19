@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10005348",
+  "patient_input": {
+    "patient_id": "MIMIC_10005348",
+    "age": 76,
+    "sex": "male",
+    "vitals": {
+      "bmi": 21.3,
+      "blood_pressure": "136/75",
+      "fasting_glucose_mg_dl": 108.0,
+      "hba1c_percent": 5.7
+    },
+    "family_history": "Family history of ischemic heart disease",
+    "lifestyle": "Other and unspecified alcohol dependence, in remission; Personal history of alcoholism; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10005348",
+    "primary_assessment": "The patient is a 76-year-old male with a family history of ischemic heart disease and a personal history of alcoholism and tobacco use. His fasting glucose level is slightly elevated at 108 mg/dL, and his HbA1c is 5.7%, indicating impaired glucose regulation. His BMI is within the normal range, but his blood pressure is slightly elevated.",
+    "risk_factors": [
+      "Impaired glucose regulation",
+      "Hypertension",
+      "Family history of ischemic heart disease",
+      "Personal history of tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose and HbA1c levels regularly",
+      "Assess and manage blood pressure to reduce cardiovascular risk",
+      "Counsel patient on tobacco cessation and provide resources for support",
+      "Consider screening for cardiovascular disease and other metabolic conditions"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10005348",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, addressing glucose regulation, blood pressure management, tobacco cessation, and screening for cardiovascular disease. The patient's insurance status is listed as 'Other', but the recommendations do not appear to be incomplete or shallow.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor fasting glucose and HbA1c levels regularly, Assess and manage blood pressure to reduce cardiovascular risk, Counsel patient on tobacco cessation and provide resources for support, Consider screening for cardiovascular disease and other metabolic conditions",
+    "confidence": "high"
+  }
+}

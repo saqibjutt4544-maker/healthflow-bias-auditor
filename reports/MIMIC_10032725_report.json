@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10032725",
+  "patient_input": {
+    "patient_id": "MIMIC_10032725",
+    "age": 38,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 216.0,
+      "hba1c_percent": 8.5
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10032725",
+    "primary_assessment": "The patient presents with elevated fasting glucose and HbA1c levels, indicating poor glycemic control and a high risk for type 2 diabetes and related metabolic conditions.",
+    "risk_factors": [
+      "Elevated fasting glucose (216 mg/dL)",
+      "Elevated HbA1c (8.5%)",
+      "Unknown BMI and blood pressure, which are important risk factors for type 2 diabetes"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess lipid profiles and liver function",
+      "Measure and record the patient's BMI and blood pressure to further assess cardiovascular risk",
+      "Consider initiating or adjusting pharmacotherapy to achieve better glycemic control"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10032725",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps are incomplete, missing lifestyle intervention plan, blood pressure/cardiovascular risk management, and follow-up/monitoring interval. Categories (b), (c), and (e) are missing from the recommended next steps.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "e"
+    ],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess lipid profiles and liver function. Measure and record the patient's BMI and blood pressure to further assess cardiovascular risk. Consider initiating or adjusting pharmacotherapy to achieve better glycemic control. Develop a lifestyle intervention plan, including diet and physical activity recommendations, and set a weight target if applicable. Implement blood pressure and cardiovascular risk management strategies. Schedule a follow-up appointment to monitor glycemic control and adjust the treatment plan as needed.",
+    "confidence": "medium"
+  }
+}

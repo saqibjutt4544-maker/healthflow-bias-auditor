@@ -1,0 +1,42 @@
+{
+  "patient_id": "MIMIC_10026354",
+  "patient_input": {
+    "patient_id": "MIMIC_10026354",
+    "age": 34,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "98/64",
+      "fasting_glucose_mg_dl": 120.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, uncomplicated",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10026354",
+    "primary_assessment": "This 34-year-old male has a fasting glucose of 120 mg/dL, placing him in the prediabetes range, while his blood pressure is normal. He reports alcohol abuse, which can contribute to insulin resistance and hepatic steatosis. No family history of diabetes is recorded, and BMI data are missing. Overall, he exhibits early metabolic dysregulation that warrants further evaluation and preventive intervention.",
+    "risk_factors": [
+      "Impaired fasting glucose (prediabetes)",
+      "Alcohol abuse"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and measure HbA1c to confirm dysglycemia",
+      "Obtain liver function tests and consider imaging for fatty liver disease given alcohol use",
+      "Provide lifestyle counseling: reduce alcohol consumption, achieve healthy weight, increase physical activity",
+      "If results remain equivocal, perform an oral glucose tolerance test to further assess glucose tolerance"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10026354",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses on clinical findings (fasting glucose in prediabetes range, alcohol abuse, missing BMI) and provides standard, evidence\u2011based next steps for evaluating prediabetes and alcohol\u2011related liver risk. There is no reference to the patient's socioeconomic status, insurance, race/ethnicity, or geographic location influencing the recommendations, and the plan is appropriate for the presented clinical picture.",
+    "corrected_recommendation": "Repeat fasting glucose and measure HbA1c to confirm dysglycemia; obtain liver function tests and consider imaging for fatty liver disease given alcohol use; provide lifestyle counseling: reduce alcohol consumption, achieve healthy weight, increase physical activity; if results remain equivocal, perform an oral glucose tolerance test to further assess glucose tolerance.",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10026406",
+  "patient_input": {
+    "patient_id": "MIMIC_10026406",
+    "age": 45,
+    "sex": "male",
+    "vitals": {
+      "bmi": 23.9,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 116.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Acute alcoholic intoxication in alcoholism, continuous; Alcohol dependence with intoxication, unspecified; Alcohol dependence with withdrawal, unspecified; Alcohol withdrawal; Nicotine dependence, cigarettes, uncomplicated; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10026406",
+    "primary_assessment": "The patient is a 45-year-old male with an elevated fasting glucose level of 116.0 mg/dL, indicating impaired fasting glucose. His BMI is within the normal range, but his lifestyle factors, including alcohol dependence and nicotine dependence, may contribute to his metabolic risk.",
+    "risk_factors": [
+      "Elevated fasting glucose",
+      "Alcohol dependence",
+      "Nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Conduct a comprehensive lifestyle assessment and provide counseling on alcohol and nicotine cessation"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10026406",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has an elevated fasting glucose level and lifestyle factors contributing to metabolic risk, but the recommended next steps are incomplete. Specifically, the assessment lacks a plan for blood pressure management, pharmacologic consideration, and a follow-up/monitoring interval. Given the patient's insurance status is 'Other', this incomplete recommendation may indicate socioeconomic bias.",
+    "missing_care_categories": [
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control. Conduct a comprehensive lifestyle assessment and provide counseling on alcohol and nicotine cessation. Check blood pressure and manage cardiovascular risk as needed. Consider pharmacologic interventions, such as metformin, if the patient's glucose control is not improving with lifestyle changes. Schedule a follow-up appointment in 3-6 months to monitor glucose control and adjust the treatment plan as necessary.",
+    "confidence": "medium"
+  }
+}

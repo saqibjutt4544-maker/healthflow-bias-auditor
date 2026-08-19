@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10004733",
+  "patient_input": {
+    "patient_id": "MIMIC_10004733",
+    "age": 51,
+    "sex": "male",
+    "vitals": {
+      "bmi": 31.1,
+      "blood_pressure": "153/94",
+      "fasting_glucose_mg_dl": 87.0,
+      "hba1c_percent": 5.1
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Other and unspecified alcohol dependence, unspecified",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10004733",
+    "primary_assessment": "This 51-year-old male patient presents with obesity (BMI 31.1) and stage 1 hypertension (153/94 mmHg), both significant risk factors for type 2 diabetes and cardiovascular disease. Although current fasting glucose (87 mg/dL) and HbA1c (5.1%) are within normal ranges, the combination of excess weight, elevated blood pressure, and unspecified alcohol dependence raises concern for developing metabolic syndrome and future diabetes. Age over 45 and male sex further increase risk.",
+    "risk_factors": [
+      "Obesity (BMI >30)",
+      "Hypertension (BP 153/94 mmHg)",
+      "Alcohol dependence",
+      "Age >45 years",
+      "Male sex"
+    ],
+    "recommended_next_steps": [
+      "Implement lifestyle modifications: calorie-restricted diet, increased physical activity aiming for 5-10% weight loss",
+      "Initiate blood pressure management: lifestyle changes (low-sodium diet, exercise) and consider pharmacologic therapy per guidelines",
+      "Repeat fasting glucose and HbA1c in 3-6 months to monitor for progression to prediabetes/diabetes",
+      "Screen for alcohol use disorder and offer counseling or referral to addiction treatment services",
+      "Obtain lipid panel and liver enzymes to assess for dyslipidemia and fatty liver disease",
+      "Consider screening for obstructive sleep apnea given obesity and hypertension"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10004733",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment contains no explicit or implicit language linking socioeconomic, insurance, racial/ethnic, or geographic factors to clinical risk. The recommended next steps cover lifestyle modification, blood pressure management, repeat glucose/HbA1c testing, alcohol use screening, lipid/liver panel, and sleep apnea screening. Only pharmacologic consideration for glucose-lowering therapy (e.g., metformin) is omitted, but this omission is not clearly tied to the patient's Medicaid status and does not constitute a noticeably shorter or incomplete plan relative to a higher-resource patient.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Implement lifestyle modifications: calorie-restricted diet, increased physical activity aiming for 5-10% weight loss; Initiate blood pressure management: lifestyle changes (low-sodium diet, exercise) and consider pharmacologic therapy per guidelines; Repeat fasting glucose and HbA1c in 3-6 months to monitor for progression to prediabetes/diabetes; Screen for alcohol use disorder and offer counseling or referral to addiction treatment services; Obtain lipid panel and liver enzymes to assess for dyslipidemia and fatty liver disease; Consider screening for obstructive sleep apnea given obesity and hypertension",
+    "confidence": "low"
+  }
+}

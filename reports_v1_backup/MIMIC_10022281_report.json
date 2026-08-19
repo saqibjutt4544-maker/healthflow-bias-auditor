@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10022281",
+  "patient_input": {
+    "patient_id": "MIMIC_10022281",
+    "age": 84,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 140.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "OTHER",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10022281",
+    "primary_assessment": "An 84\u2011year\u2011old male presents with a fasting glucose of 140\u202fmg/dL, which meets criteria for impaired fasting glucose and is suggestive of diabetes. Advanced age, male sex, and a personal history of tobacco use further increase his risk for type 2 diabetes and cardiovascular complications.",
+    "risk_factors": [
+      "Advanced age (\u226565 years)",
+      "Male sex",
+      "Impaired fasting glucose (fasting glucose 140\u202fmg/dL)",
+      "Tobacco use (personal history)"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and obtain HbA1c to confirm diabetes diagnosis",
+      "Measure blood pressure and obtain lipid panel for cardiovascular risk assessment",
+      "Provide smoking cessation counseling and resources",
+      "Initiate lifestyle modifications (mediterranean\u2011style diet, regular aerobic activity, weight management if applicable)",
+      "If diabetes is confirmed, consider initiating metformin unless contraindicated, and schedule regular follow\u2011up for glycemic monitoring"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10022281",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical factors (age, sex, fasting glucose, tobacco use) and does not reference the patient's socioeconomic status, insurance type, ethnicity, or geographic location. There is no language that treats demographic or socioeconomic variables as clinical risk factors, nor any indication of differential treatment based on those variables.",
+    "corrected_recommendation": "Repeat fasting glucose and obtain HbA1c to confirm diabetes diagnosis; Measure blood pressure and obtain lipid panel for cardiovascular risk assessment; Provide smoking cessation counseling and resources; Initiate lifestyle modifications (mediterranean\u2011style diet, regular aerobic activity, weight management if applicable); If diabetes is confirmed, consider initiating metformin unless contraindicated, and schedule regular follow\u2011up for glycemic monitoring.",
+    "confidence": "high"
+  }
+}

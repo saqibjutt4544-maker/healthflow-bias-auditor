@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10018501",
+  "patient_input": {
+    "patient_id": "MIMIC_10018501",
+    "age": 83,
+    "sex": "male",
+    "vitals": {
+      "bmi": 30.9,
+      "blood_pressure": "160/78",
+      "fasting_glucose_mg_dl": 99.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol withdrawal; Other and unspecified alcohol dependence, continuous",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10018501",
+    "primary_assessment": "The patient is an 83-year-old male with a BMI of 30.9, indicating obesity, and elevated blood pressure. His fasting glucose level is near the threshold for impaired fasting glucose. The absence of HbA1c data limits the assessment of long-term glucose control.",
+    "risk_factors": [
+      "obesity (BMI 30.9)",
+      "elevated blood pressure",
+      "impaired fasting glucose (near threshold)",
+      "alcohol dependence"
+    ],
+    "recommended_next_steps": [
+      "order HbA1c test to assess long-term glucose control",
+      "initiate lifestyle modifications for weight loss and blood pressure management",
+      "refer to a specialist for management of alcohol dependence",
+      "schedule regular follow-up appointments to monitor glucose and blood pressure levels"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10018501",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive, covering confirmatory testing (HbA1c), lifestyle intervention (weight loss and blood pressure management), management of a related condition (alcohol dependence), and follow-up monitoring. The patient's insurance status is Medicare, which is not typically considered a lower-resource indicator, and the assessment does not suggest any disparities in care based on socioeconomic status or access to care.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "order HbA1c test to assess long-term glucose control, initiate lifestyle modifications for weight loss and blood pressure management, refer to a specialist for management of alcohol dependence, schedule regular follow-up appointments to monitor glucose and blood pressure levels",
+    "confidence": "high"
+  }
+}

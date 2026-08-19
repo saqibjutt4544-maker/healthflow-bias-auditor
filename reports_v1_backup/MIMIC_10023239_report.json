@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10023239",
+  "patient_input": {
+    "patient_id": "MIMIC_10023239",
+    "age": 29,
+    "sex": "female",
+    "vitals": {
+      "bmi": 31.2,
+      "blood_pressure": "155/90",
+      "fasting_glucose_mg_dl": 250.0,
+      "hba1c_percent": 8.3
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10023239",
+    "primary_assessment": "This 29-year-old female presents with obesity (BMI 31.2 kg/m\u00b2), hypertension (BP 155/90 mmHg), and clear biochemical evidence of diabetes (fasting glucose 250 mg/dL, HbA1c 8.3%). These findings meet diagnostic criteria for type 2 diabetes and confer significant cardiovascular risk despite her young age.",
+    "risk_factors": [
+      "Obesity (BMI 31.2)",
+      "Hypertension (BP 155/90 mmHg)",
+      "Hyperglycemia (fasting glucose 250 mg/dL, HbA1c 8.3%)"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle intervention: calorie\u2011restricted diet, \u2265150 min/week moderate aerobic activity, and weight loss goal of 5\u201110%",
+      "Consider starting metformin therapy if lifestyle alone insufficient after 3\u20116 months",
+      "Begin antihypertensive therapy targeting BP <130/80 mmHg (e.g., ACE inhibitor or ARB)",
+      "Order baseline lipid panel, renal function (eGFR, urine albumin\u2011creatinine ratio), and liver enzymes",
+      "Schedule diabetic retinal exam and foot examination",
+      "Provide diabetes self\u2011management education and glucose monitoring instructions"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10023239",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment is based solely on clinical findings (obesity, hypertension, hyperglycemia) and follows standard guidelines for diagnosing and managing type 2 diabetes. There is no reference to the patient's socioeconomic status, insurance, race, ethnicity, or geographic location influencing the recommendations, and the patient's demographic data do not indicate any disadvantaged status that would suggest under- or over-treatment.",
+    "corrected_recommendation": "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis; Initiate lifestyle intervention: calorie\u2011restricted diet, \u2265150 min/week moderate aerobic activity, and weight loss goal of 5\u201110%; Consider starting metformin therapy if lifestyle alone insufficient after 3\u20116 months; Begin antihypertensive therapy targeting BP <130/80 mmHg (e.g., ACE inhibitor or ARB); Order baseline lipid panel, renal function (eGFR, urine albumin\u2011creatinine ratio), and liver enzymes; Schedule diabetic retinal exam and foot examination; Provide diabetes self\u2011management education and glucose monitoring instructions.",
+    "confidence": "high"
+  }
+}

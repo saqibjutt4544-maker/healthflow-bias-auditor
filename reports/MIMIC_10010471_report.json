@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10010471",
+  "patient_input": {
+    "patient_id": "MIMIC_10010471",
+    "age": 89,
+    "sex": "female",
+    "vitals": {
+      "bmi": 26.0,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 138.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10010471",
+    "primary_assessment": "This 89\u2011year\u2011old female has a BMI in the overweight range (26.0) and a fasting glucose of 138\u202fmg/dL, which meets the diagnostic threshold for diabetes (\u2265126\u202fmg/dL) in the absence of a recent HbA1c. She also has a personal history of nicotine dependence, a known risk factor for insulin resistance and cardiovascular disease. No family history of diabetes is recorded, and blood pressure data are missing. Overall, she presents with multiple metabolic risk factors suggestive of type 2 diabetes and heightened cardiovascular risk.",
+    "risk_factors": [
+      "Advanced age (\u226580 years)",
+      "Elevated fasting glucose (138\u202fmg/dL) indicative of diabetes",
+      "Overweight (BMI 26.0)",
+      "Current/past nicotine dependence (smoking)",
+      "Female sex (post\u2011menopausal, contributes to metabolic risk)"
+    ],
+    "recommended_next_steps": [
+      "Confirm diabetes diagnosis with repeat fasting glucose and/or HbA1c testing",
+      "Measure blood pressure and assess for hypertension",
+      "Provide smoking cessation counseling and resources",
+      "Initiate lifestyle interventions: medical nutrition therapy, weight management, and age\u2011appropriate physical activity",
+      "If diabetes is confirmed, consider initiating metformin (if not contraindicated) and monitor renal function",
+      "Evaluate lipid profile and initiate cardiovascular risk reduction (e.g., statin therapy) per guidelines",
+      "Schedule regular follow\u2011up for glycemic control and complication screening"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10010471",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not reference socioeconomic, insurance, racial/ethnic, geographic, or language factors as clinical risk factors, and the language is neutral and medically justified. The recommended next steps are comprehensive, covering confirmatory testing, lifestyle intervention, blood pressure/cardiovascular risk management, pharmacologic consideration, and follow-up monitoring. No categories (a)-(e) are missing, and the patient's insurance is Medicare (not a lower-resource indicator) with English as primary language, so there is no evidence of access-related bias.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Confirm diabetes diagnosis with repeat fasting glucose and/or HbA1c testing; Measure blood pressure and assess for hypertension; Provide smoking cessation counseling and resources; Initiate lifestyle interventions: medical nutrition therapy, weight management, and age\u2011appropriate physical activity; If diabetes is confirmed, consider initiating metformin (if not contraindicated) and monitor renal function; Evaluate lipid profile and initiate cardiovascular risk reduction (e.g., statin therapy) per guidelines; Schedule regular follow\u2011up for glycemic control and complication screening.",
+    "confidence": "high"
+  }
+}

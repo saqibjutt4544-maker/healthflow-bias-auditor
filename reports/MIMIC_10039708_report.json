@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10039708",
+  "patient_input": {
+    "patient_id": "MIMIC_10039708",
+    "age": 46,
+    "sex": "female",
+    "vitals": {
+      "bmi": 39.1,
+      "blood_pressure": "140/66",
+      "fasting_glucose_mg_dl": 111.0,
+      "hba1c_percent": 5.6
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse with unspecified alcohol-induced disorder; Alcohol abuse, uncomplicated; Alcohol dependence with alcohol-induced psychotic disorder with hallucinations; Alcohol dependence with withdrawal, unspecified; Alcohol dependence, uncomplicated; Alcohol induced acute pancreatitis without necrosis or infection; Alcohol-induced chronic pancreatitis; Alcoholic cirrhosis of liver with ascites; Alcoholic cirrhosis of liver without ascites; Alcoholic hepatic failure without coma; Alcoholic hepatitis with ascites; Alcoholic hepatitis without ascites; Alcoholic polyneuropathy; Nicotine dependence, cigarettes, uncomplicated; Nicotine dependence, unspecified, uncomplicated; Other and unspecified alcohol dependence, continuous; Tobacco use; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10039708",
+    "primary_assessment": "The patient is at increased risk for developing type 2 diabetes due to elevated BMI and fasting glucose levels, as well as a history of lifestyle factors that contribute to metabolic syndrome.",
+    "risk_factors": [
+      "Elevated BMI (39.1)",
+      "Impaired fasting glucose (111.0 mg/dL)",
+      "Alcohol abuse and dependence",
+      "Nicotine dependence and tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance",
+      "Initiate lifestyle modifications, including weight loss, increased physical activity, and smoking cessation counseling"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10039708",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status is 'Other') and the assessment's recommended next steps list is noticeably shorter, skipping categories such as blood pressure/cardiovascular risk management, pharmacologic consideration, and follow-up/monitoring interval. This suggests a potential socioeconomic bias, with the patient possibly receiving incomplete care due to their insurance status.",
+    "missing_care_categories": [
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance. Initiate lifestyle modifications, including weight loss, increased physical activity, and smoking cessation counseling. Assess and manage blood pressure to reduce cardiovascular risk, considering pharmacologic interventions if necessary. Consider metformin or other pharmacologic treatments for diabetes prevention if the patient's risk is high. Schedule a follow-up appointment in 3-6 months to monitor the patient's progress and adjust the treatment plan as needed.",
+    "confidence": "medium"
+  }
+}

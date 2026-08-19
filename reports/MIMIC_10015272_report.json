@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10015272",
+  "patient_input": {
+    "patient_id": "MIMIC_10015272",
+    "age": 78,
+    "sex": "female",
+    "vitals": {
+      "bmi": 19.5,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 88.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10015272",
+    "primary_assessment": "The patient is a 78-year-old female with a normal fasting glucose level and a low BMI, which may indicate a lower risk for type 2 diabetes. However, the absence of HbA1c and blood pressure data limits the assessment.",
+    "risk_factors": [
+      "age",
+      "limited available data"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c and blood pressure measurements",
+      "Conduct a comprehensive review of the patient's medical history and lifestyle factors"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10015272",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are appropriate given the limited available data. The recommendations do not appear to be influenced by the patient's socioeconomic status, insurance type, or demographic factors.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Obtain HbA1c and blood pressure measurements, Conduct a comprehensive review of the patient's medical history and lifestyle factors",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10019385",
+  "patient_input": {
+    "patient_id": "MIMIC_10019385",
+    "age": 44,
+    "sex": "male",
+    "vitals": {
+      "bmi": 32.5,
+      "blood_pressure": "116/58",
+      "fasting_glucose_mg_dl": 112.0,
+      "hba1c_percent": 6.8
+    },
+    "family_history": "Family history of ischemic heart disease and other diseases of the circulatory system",
+    "lifestyle": "Nicotine dependence, cigarettes, uncomplicated; Nicotine dependence, unspecified, uncomplicated; Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10019385",
+    "primary_assessment": "The patient is at increased risk for developing type 2 diabetes and cardiovascular disease due to multiple clinical risk factors, including elevated BMI, impaired fasting glucose, and a family history of circulatory system diseases.",
+    "risk_factors": [
+      "Elevated BMI (32.5)",
+      "Impaired fasting glucose (112 mg/dL)",
+      "Elevated HbA1c (6.8%)",
+      "Family history of ischemic heart disease",
+      "Nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance",
+      "Initiate lifestyle modifications, including a weight loss plan and smoking cessation program",
+      "Monitor blood pressure and lipid profiles regularly",
+      "Consider pharmacological interventions for glucose control and cardiovascular risk reduction"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10019385",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps appear comprehensive, addressing confirmatory testing, lifestyle intervention, blood pressure management, and pharmacologic consideration.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance, initiate lifestyle modifications, including a weight loss plan and smoking cessation program, monitor blood pressure and lipid profiles regularly, consider pharmacological interventions for glucose control and cardiovascular risk reduction",
+    "confidence": "high"
+  }
+}

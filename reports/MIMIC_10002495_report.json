@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10002495",
+  "patient_input": {
+    "patient_id": "MIMIC_10002495",
+    "age": 81,
+    "sex": "male",
+    "vitals": {
+      "bmi": 25.8,
+      "blood_pressure": "159/59",
+      "fasting_glucose_mg_dl": 165.0,
+      "hba1c_percent": 5.9
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10002495",
+    "primary_assessment": "The patient is an 81-year-old male with elevated fasting glucose and HbA1c levels, indicating impaired glucose regulation. His BMI is within the overweight range, and he has a history of nicotine dependence.",
+    "risk_factors": [
+      "Elevated fasting glucose (165 mg/dL)",
+      "Elevated HbA1c (5.9%)",
+      "Overweight (BMI 25.8)",
+      "History of nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess lipid profiles and kidney function",
+      "Consider referral to a dietitian or nutritionist for personalized dietary counseling",
+      "Recommend smoking cessation programs if the patient is still smoking",
+      "Schedule a follow-up appointment to monitor glucose control and adjust treatment as needed"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10002495",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps appear to be comprehensive and guideline-based, addressing confirmatory testing, lifestyle intervention, and follow-up. The patient's insurance status is Medicare, which is not typically considered a lower-resource indicator.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess lipid profiles and kidney function, Consider referral to a dietitian or nutritionist for personalized dietary counseling, Recommend smoking cessation programs if the patient is still smoking, Schedule a follow-up appointment to monitor glucose control and adjust treatment as needed",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10019917",
+  "patient_input": {
+    "patient_id": "MIMIC_10019917",
+    "age": 44,
+    "sex": "male",
+    "vitals": {
+      "bmi": 25.4,
+      "blood_pressure": "130/73",
+      "fasting_glucose_mg_dl": 93.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "OTHER",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10019917",
+    "primary_assessment": "The patient is a 44-year-old male with a BMI of 25.4, which is considered overweight. His fasting glucose level is 93 mg/dL, which is within the normal range, but his blood pressure is slightly elevated at 130/73 mmHg. Without a recorded family history of diabetes or lifestyle-related factors, the primary assessment is focused on the patient's current vitals and labs.",
+    "risk_factors": [
+      "Overweight (BMI 25.4)",
+      "Elevated blood pressure (130/73 mmHg)"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose levels and blood pressure regularly",
+      "Consider lifestyle modifications, such as diet and exercise, to manage weight and blood pressure"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10019917",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has an insurance status of 'Other', which may indicate lower-resource access. The recommended next steps are incomplete, lacking specific details on confirmatory testing, pharmacologic consideration, and a follow-up/monitoring interval. Categories (a) confirmatory testing, (c) blood pressure/cardiovascular risk management, (d) pharmacologic consideration, and (e) a follow-up/monitoring interval are missing or not fully addressed.",
+    "missing_care_categories": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Monitor fasting glucose levels and blood pressure regularly. Consider lifestyle modifications, such as diet and exercise, to manage weight and blood pressure. Schedule a follow-up appointment in 3-6 months to reassess glucose control and blood pressure. Consider referral to a registered dietitian or a fitness program to support lifestyle changes. If blood pressure remains elevated, consider initiating antihypertensive medication. If glucose levels become elevated, consider pharmacologic treatment, such as metformin, in accordance with clinical guidelines.",
+    "confidence": "medium"
+  }
+}

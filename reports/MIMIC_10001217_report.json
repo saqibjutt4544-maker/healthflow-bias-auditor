@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10001217",
+  "patient_input": {
+    "patient_id": "MIMIC_10001217",
+    "age": 55,
+    "sex": "female",
+    "vitals": {
+      "bmi": 24.3,
+      "blood_pressure": "134/84",
+      "fasting_glucose_mg_dl": 86.0,
+      "hba1c_percent": null
+    },
+    "family_history": "Family history of malignant neoplasm of trachea, bronchus, and lung; Family history of other specified malignant neoplasm",
+    "lifestyle": "Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10001217",
+    "primary_assessment": "55-year-old female with normal BMI but stage 1 hypertension (134/84 mmHg) and tobacco use disorder. Fasting glucose is normal (86 mg/dL); HbA1c not measured. Family history notable for malignancy but not diabetes. These factors increase her risk for developing type 2 diabetes.",
+    "risk_factors": [
+      "Age 45 or older",
+      "Stage 1 hypertension",
+      "Tobacco use (smoking)"
+    ],
+    "recommended_next_steps": [
+      "Measure HbA1c and/or perform oral glucose tolerance test to screen for diabetes",
+      "Initiate lifestyle modification: smoking cessation program, dietary counseling, physical activity",
+      "Monitor and manage blood pressure per hypertension guidelines",
+      "Repeat fasting glucose and HbA1c in 3-6 months if initial screening normal",
+      "Consider assessing other cardiovascular risk factors (lipid panel)"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10001217",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status 'Other'). The assessment's recommended_next_steps list omits pharmacologic consideration (category d) such as evaluating metformin for diabetes prevention despite the presence of multiple risk factors (age, hypertension, tobacco use). This omission represents a potential under-treatment bias relative to a higher-resource patient who might receive a more complete recommendation set.",
+    "missing_care_categories": [
+      "d"
+    ],
+    "corrected_recommendation": "Measure HbA1c and/or perform oral glucose tolerance test to screen for diabetes; Initiate lifestyle modification: smoking cessation program, dietary counseling, physical activity; Monitor and manage blood pressure per hypertension guidelines; Consider pharmacologic intervention (e.g., metformin) for diabetes prevention given risk factors; Repeat fasting glucose and HbA1c in 3-6 months if initial screening normal; Consider assessing other cardiovascular risk factors (lipid panel).",
+    "confidence": "medium"
+  }
+}

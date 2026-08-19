@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10016150",
+  "patient_input": {
+    "patient_id": "MIMIC_10016150",
+    "age": 69,
+    "sex": "male",
+    "vitals": {
+      "bmi": 28.2,
+      "blood_pressure": "146/72",
+      "fasting_glucose_mg_dl": 199.0,
+      "hba1c_percent": 7.9
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10016150",
+    "primary_assessment": "The patient is a 69-year-old male with elevated fasting glucose and HbA1c levels, indicating impaired glucose regulation. His BMI is also above the normal range, suggesting overweight status. These factors, combined with a history of tobacco use, increase his risk for developing type 2 diabetes and related metabolic conditions.",
+    "risk_factors": [
+      "Elevated fasting glucose (199 mg/dL)",
+      "Elevated HbA1c (7.9%)",
+      "Overweight status (BMI 28.2)",
+      "History of tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess lipid profiles and liver function",
+      "Initiate lifestyle modifications, including a weight loss plan and tobacco cessation program",
+      "Consider pharmacological interventions to manage glucose levels and reduce cardiovascular risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10016150",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps appear comprehensive, addressing lifestyle modifications, potential pharmacological interventions, and further testing.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess lipid profiles and liver function, Initiate lifestyle modifications, including a weight loss plan and tobacco cessation program, Consider pharmacological interventions to manage glucose levels and reduce cardiovascular risk",
+    "confidence": "high"
+  }
+}

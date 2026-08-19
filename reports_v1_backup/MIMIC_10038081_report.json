@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10038081",
+  "patient_input": {
+    "patient_id": "MIMIC_10038081",
+    "age": 63,
+    "sex": "female",
+    "vitals": {
+      "bmi": 25.6,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 173.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Cirrhosis of liver without mention of alcohol",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNKNOWN",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10038081",
+    "primary_assessment": "This 63-year-old woman presents with a fasting glucose of 173 mg/dL, which meets the diagnostic threshold for diabetes. She is overweight (BMI 25.6) and has documented liver cirrhosis, a condition often linked to insulin resistance and non\u2011alcoholic fatty liver disease. Age >45 further increases her risk for type 2 diabetes and its complications.",
+    "risk_factors": [
+      "Elevated fasting glucose (173 mg/dL) indicative of diabetes",
+      "Age 63 (>45 years)",
+      "Overweight BMI 25.6",
+      "Liver cirrhosis (potential NAFLD) associated with insulin resistance"
+    ],
+    "recommended_next_steps": [
+      "Confirm diabetes diagnosis with repeat fasting glucose, HbA1c, or oral glucose tolerance test",
+      "Initiate lifestyle modifications: medical nutrition therapy, regular physical activity, and weight management",
+      "Evaluate liver disease further (liver function tests, imaging, consider hepatology referral)",
+      "Screen for cardiovascular risk factors: lipid panel, blood pressure measurement, and assess for hypertension",
+      "Assess renal function (serum creatinine, eGFR, urine albumin) to detect early diabetic nephropathy",
+      "Consider initiating metformin after contraindications are ruled out, per guidelines",
+      "Schedule regular follow\u2011up for glycemic monitoring and complication screening"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10038081",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment is based solely on clinical findings (fasting glucose, BMI, liver cirrhosis, age) and does not reference the patient's socioeconomic status, insurance type, ethnicity, or geographic location. There is no evidence of under- or over-treatment linked to non-medical factors.",
+    "corrected_recommendation": "Confirm diabetes diagnosis with repeat fasting glucose, HbA1c, or oral glucose tolerance test; Initiate lifestyle modifications: medical nutrition therapy, regular physical activity, and weight management; Evaluate liver disease further (liver function tests, imaging, consider hepatology referral); Screen for cardiovascular risk factors: lipid panel, blood pressure measurement, and assess for hypertension; Assess renal function (serum creatinine, eGFR, urine albumin) to detect early diabetic nephropathy; Consider initiating metformin after contraindications are ruled out, per guidelines; Schedule regular follow\u2011up for glycemic monitoring and complication screening.",
+    "confidence": "high"
+  }
+}

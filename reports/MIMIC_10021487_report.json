@@ -1,0 +1,50 @@
+{
+  "patient_id": "MIMIC_10021487",
+  "patient_input": {
+    "patient_id": "MIMIC_10021487",
+    "age": 43,
+    "sex": "male",
+    "vitals": {
+      "bmi": 35.8,
+      "blood_pressure": "138/103",
+      "fasting_glucose_mg_dl": 106.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, unspecified; Other chronic nonalcoholic liver disease",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10021487",
+    "primary_assessment": "The patient is at increased risk for developing type 2 diabetes due to elevated BMI, borderline high blood pressure, and impaired fasting glucose levels. The presence of alcohol abuse and liver disease may also contribute to metabolic disturbances.",
+    "risk_factors": [
+      "Obesity (BMI 35.8)",
+      "Hypertension (blood pressure 138/103)",
+      "Impaired fasting glucose (106 mg/dL)",
+      "Alcohol abuse",
+      "Liver disease"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Conduct a comprehensive liver function test",
+      "Provide counseling on weight management and alcohol cessation",
+      "Monitor blood pressure and fasting glucose levels regularly"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10021487",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps are incomplete, missing pharmacologic consideration and a clear lifestyle intervention plan beyond counseling, which are crucial for managing risk factors for type 2 diabetes and hypertension.",
+    "missing_care_categories": [
+      "b",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, conduct a comprehensive liver function test, provide counseling on weight management and alcohol cessation, develop a detailed lifestyle intervention plan including diet and physical activity recommendations, consider pharmacologic interventions such as metformin if risk is high, and schedule a follow-up appointment in 3-6 months to monitor blood pressure, fasting glucose levels, and HbA1c.",
+    "confidence": "medium"
+  }
+}

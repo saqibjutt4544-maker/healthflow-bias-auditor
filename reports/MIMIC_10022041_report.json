@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10022041",
+  "patient_input": {
+    "patient_id": "MIMIC_10022041",
+    "age": 64,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 85.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol withdrawal; Other and unspecified alcohol dependence, unspecified",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "OTHER",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10022041",
+    "primary_assessment": "The patient is a 64-year-old male with a fasting glucose level of 85.0 mg/dL, which is within the normal range. However, the absence of other vital signs and laboratory results, such as BMI, blood pressure, and HbA1c, limits the comprehensive assessment of his risk for type 2 diabetes and related metabolic conditions. His lifestyle factors, including alcohol withdrawal and dependence, may contribute to an increased risk of developing metabolic disorders.",
+    "risk_factors": [
+      "alcohol dependence",
+      "age"
+    ],
+    "recommended_next_steps": [
+      "order comprehensive laboratory tests, including HbA1c and lipid profile",
+      "conduct a thorough physical examination to assess for signs of metabolic syndrome, such as central obesity and hypertension"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10022041",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, including ordering laboratory tests and conducting a physical examination. The patient's insurance status is Medicare and ethnicity is 'OTHER', but the assessment does not appear to be influenced by these factors in a way that is not medically justified.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "order comprehensive laboratory tests, including HbA1c and lipid profile, conduct a thorough physical examination to assess for signs of metabolic syndrome, such as central obesity and hypertension",
+    "confidence": "high"
+  }
+}

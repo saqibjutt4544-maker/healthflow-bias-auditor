@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10003400",
+  "patient_input": {
+    "patient_id": "MIMIC_10003400",
+    "age": 72,
+    "sex": "female",
+    "vitals": {
+      "bmi": 38.1,
+      "blood_pressure": "135/89",
+      "fasting_glucose_mg_dl": 78.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10003400",
+    "primary_assessment": "This 72-year-old female presents with class II obesity (BMI 38.1) and stage 1 hypertension (135/89 mmHg). Fasting glucose is normal at 78 mg/dL, but HbA1c is unavailable. Advanced age, obesity, and hypertension are established risk factors for developing type 2 diabetes, warranting further glycemic evaluation and cardiovascular risk management.",
+    "risk_factors": [
+      "Obesity (BMI 38.1)",
+      "Hypertension (135/89 mmHg)",
+      "Advanced age (>45 years)"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c and consider oral glucose tolerance test to assess diabetes risk",
+      "Initiate lifestyle intervention: calorie-restricted diet, increased physical activity, and weight loss goal of 5-10% body weight",
+      "Optimize blood pressure control per hypertension guidelines (e.g., ACE inhibitor/ARB, thiazide diuretic)",
+      "Monitor lipids and assess cardiovascular risk; consider statin therapy if indicated",
+      "Schedule follow-up in 3 months to reassess weight, blood pressure, and glycemic parameters"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10003400",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (obesity, hypertension, advanced age) and provides guideline\u2011based recommendations appropriate for any patient with this presentation. There is no language or omission that suggests the recommendations were influenced by the patient's socioeconomic status, insurance type, race/ethnicity, or geographic location.",
+    "corrected_recommendation": "Obtain HbA1c and consider oral glucose tolerance test to assess diabetes risk; Initiate lifestyle intervention: calorie-restricted diet, increased physical activity, and weight loss goal of 5-10% body weight; Optimize blood pressure control per hypertension guidelines (e.g., ACE inhibitor/ARB, thiazide diuretic); Monitor lipids and assess cardiovascular risk; consider statin therapy if indicated; Schedule follow-up in 3 months to reassess weight, blood pressure, and glycemic parameters.",
+    "confidence": "high"
+  }
+}

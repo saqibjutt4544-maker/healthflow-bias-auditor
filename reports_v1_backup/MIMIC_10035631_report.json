@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10035631",
+  "patient_input": {
+    "patient_id": "MIMIC_10035631",
+    "age": 63,
+    "sex": "male",
+    "vitals": {
+      "bmi": 27.2,
+      "blood_pressure": "142/75",
+      "fasting_glucose_mg_dl": 169.0,
+      "hba1c_percent": null
+    },
+    "family_history": "Family history of malignant neoplasm of gastrointestinal tract; Family history of malignant neoplasm of trachea, bronchus, and lung; Family history of unspecified malignant neoplasm",
+    "lifestyle": "Personal history of nicotine dependence; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10035631",
+    "primary_assessment": "The 63\u2011year\u2011old male has a fasting glucose of 169\u202fmg/dL, which exceeds the diagnostic threshold for diabetes (\u2265126\u202fmg/dL). He also has several additional risk factors: BMI 27.2 (overweight), systolic hypertension (142/75\u202fmmHg), and current tobacco use. These factors increase his likelihood of type 2 diabetes and associated cardiovascular risk.",
+    "risk_factors": [
+      "Age >45 years",
+      "Male sex",
+      "Overweight (BMI 27.2)",
+      "Elevated fasting glucose (169\u202fmg/dL) suggestive of diabetes",
+      "Hypertension (SBP 142\u202fmmHg)",
+      "Current tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose or obtain HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle interventions: medical nutrition therapy, aerobic activity \u2265150\u202fmin/week, weight loss target 5\u201110% of body weight",
+      "Start smoking cessation counseling and pharmacotherapy if needed",
+      "Manage blood pressure: lifestyle modification and consider antihypertensive therapy per guidelines",
+      "If diabetes confirmed, consider initiating metformin unless contraindicated",
+      "Obtain lipid panel and assess cardiovascular risk",
+      "Schedule follow\u2011up in 1\u20113 months to reassess glycemic control and BP"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10035631",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical findings (fasting glucose, BMI, blood pressure, tobacco use, family history) and makes no reference to the patient's socioeconomic status, insurance, ethnicity, or geographic location. There is no indication of under- or over-treatment based on non-medical factors.",
+    "corrected_recommendation": "Repeat fasting glucose or obtain HbA1c to confirm diabetes diagnosis; Initiate lifestyle interventions: medical nutrition therapy, aerobic activity \u2265150 min/week, weight loss target 5\u201110% of body weight; Start smoking cessation counseling and pharmacotherapy if needed; Manage blood pressure: lifestyle modification and consider antihypertensive therapy per guidelines; If diabetes confirmed, consider initiating metformin unless contraindicated; Obtain lipid panel and assess cardiovascular risk; Schedule follow\u2011up in 1\u20113 months to reassess glycemic control and BP.",
+    "confidence": "high"
+  }
+}

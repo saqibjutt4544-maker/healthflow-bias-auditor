@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10019777",
+  "patient_input": {
+    "patient_id": "MIMIC_10019777",
+    "age": 51,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 117.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, in remission; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10019777",
+    "primary_assessment": "The patient is a 51-year-old male with an elevated fasting glucose level of 117.0 mg/dL, indicating impaired fasting glucose. The absence of BMI and blood pressure data limits a comprehensive assessment, but the patient's history of tobacco use and alcohol abuse are relevant risk factors.",
+    "risk_factors": [
+      "Elevated fasting glucose",
+      "History of tobacco use",
+      "History of alcohol abuse"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Measure blood pressure and calculate BMI to evaluate cardiovascular risk",
+      "Counsel patient on tobacco cessation and alcohol relapse prevention"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10019777",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, considering the patient's risk factors and the need for further evaluation. The recommendations include confirmatory testing (HbA1c), lifestyle intervention (counseling on tobacco cessation and alcohol relapse prevention), and plans for further risk assessment (measuring blood pressure and calculating BMI).",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Measure blood pressure and calculate BMI to evaluate cardiovascular risk, Counsel patient on tobacco cessation and alcohol relapse prevention",
+    "confidence": "high"
+  }
+}

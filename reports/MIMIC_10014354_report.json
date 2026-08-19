@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10014354",
+  "patient_input": {
+    "patient_id": "MIMIC_10014354",
+    "age": 60,
+    "sex": "male",
+    "vitals": {
+      "bmi": 40.3,
+      "blood_pressure": "187/74",
+      "fasting_glucose_mg_dl": 279.0,
+      "hba1c_percent": 9.5
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Morbid (severe) obesity due to excess calories; Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10014354",
+    "primary_assessment": "The patient is a 60-year-old male with severe obesity, significantly elevated blood pressure, high fasting glucose levels, and an HbA1c percentage indicating poor glycemic control, suggesting a high risk for complications related to type 2 diabetes and metabolic syndrome.",
+    "risk_factors": [
+      "Severe obesity (BMI 40.3)",
+      "Hypertension (blood pressure 187/74)",
+      "Hyperglycemia (fasting glucose 279 mg/dL)",
+      "Poor glycemic control (HbA1c 9.5%)"
+    ],
+    "recommended_next_steps": [
+      "Initiate or intensify lifestyle modifications including dietary changes and increased physical activity to manage obesity and improve glycemic control",
+      "Consider pharmacological interventions for hypertension and hyperglycemia, and refer to a specialist for further evaluation and management of type 2 diabetes and related metabolic conditions"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10014354",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps lack specific details on confirmatory testing, blood pressure/cardiovascular risk management, and a clear follow-up/monitoring interval. Categories (a), (c), and (e) are missing or not fully addressed, suggesting potential under-treatment/access-related disparity.",
+    "missing_care_categories": [
+      "a",
+      "c",
+      "e"
+    ],
+    "corrected_recommendation": "Initiate or intensify lifestyle modifications including dietary changes and increased physical activity to manage obesity and improve glycemic control. Consider pharmacological interventions for hypertension and hyperglycemia. Order confirmatory testing (repeat glucose/HbA1c/OGTT) to assess glycemic control. Implement blood pressure/cardiovascular risk management strategies. Refer to a specialist for further evaluation and management of type 2 diabetes and related metabolic conditions. Schedule a follow-up appointment in 3-6 months to monitor progress and adjust treatment as needed.",
+    "confidence": "medium"
+  }
+}

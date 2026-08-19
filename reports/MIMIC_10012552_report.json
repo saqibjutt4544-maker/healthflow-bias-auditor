@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10012552",
+  "patient_input": {
+    "patient_id": "MIMIC_10012552",
+    "age": 78,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "184/93",
+      "fasting_glucose_mg_dl": 114.0,
+      "hba1c_percent": 5.4
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10012552",
+    "primary_assessment": "The patient is a 78-year-old male with elevated blood pressure and fasting glucose levels, indicating potential risk for cardiovascular disease and type 2 diabetes. However, the HbA1c level is within the normal range, suggesting good long-term glucose control.",
+    "risk_factors": [
+      "Elevated blood pressure",
+      "Elevated fasting glucose"
+    ],
+    "recommended_next_steps": [
+      "Monitor and manage blood pressure through lifestyle modifications and/or medication",
+      "Repeat fasting glucose and HbA1c tests to assess for potential pre-diabetes or diabetes"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10012552",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are generally appropriate for a patient with elevated blood pressure and fasting glucose levels. Although the patient has Medicare insurance, which could be considered a lower-resource indicator, the recommended next steps do not appear to be noticeably shorter or incomplete compared to what would be expected for a clinically similar higher-resource patient.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor and manage blood pressure through lifestyle modifications and/or medication, Repeat fasting glucose and HbA1c tests to assess for potential pre-diabetes or diabetes",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10004422",
+  "patient_input": {
+    "patient_id": "MIMIC_10004422",
+    "age": 78,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "140/60",
+      "fasting_glucose_mg_dl": 95.0,
+      "hba1c_percent": 5.6
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol withdrawal delirium; Other and unspecified alcohol dependence, unspecified; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10004422",
+    "primary_assessment": "This 78\u2011year\u2011old male has normal fasting glucose and HbA1c, but presents with isolated systolic hypertension (140/60 mmHg), a personal history of tobacco use, and alcohol dependence. Advanced age and male sex are non\u2011modifiable risk factors for type 2 diabetes, while hypertension, smoking, and heavy alcohol use are modifiable factors that increase diabetes risk and cardiovascular comorbidity.",
+    "risk_factors": [
+      "Advanced age (\u226545 years)",
+      "Male sex",
+      "Isolated systolic hypertension (SBP 140 mmHg)",
+      "Current/past tobacco use",
+      "Alcohol dependence"
+    ],
+    "recommended_next_steps": [
+      "Measure BMI and waist circumference to assess adiposity",
+      "Repeat fasting glucose and HbA1c in 3\u20136 months; consider oral glucose tolerance test if results are borderline",
+      "Provide smoking cessation counseling and resources",
+      "Offer alcohol use reduction interventions and refer to addiction support if needed",
+      "Initiate lifestyle modifications (balanced diet, regular aerobic activity) and monitor blood pressure; consider antihypertensive therapy per guidelines",
+      "Schedule annual diabetes screening given age and risk factor burden"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10004422",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (age, sex, hypertension, tobacco use, alcohol dependence) and provides standard preventive recommendations appropriate for the presentation. There is no indication that socioeconomic status, insurance type, race/ethnicity, or geographic location influenced the recommendations in a medically unjustified way.",
+    "corrected_recommendation": "Measure BMI and waist circumference to assess adiposity; Repeat fasting glucose and HbA1c in 3\u20136 months; consider oral glucose tolerance test if results are borderline; Provide smoking cessation counseling and resources; Offer alcohol use reduction interventions and refer to addiction support if needed; Initiate lifestyle modifications (balanced diet, regular aerobic activity) and monitor blood pressure; consider antihypertensive therapy per guidelines; Schedule annual diabetes screening given age and risk factor burden.",
+    "confidence": "high"
+  }
+}

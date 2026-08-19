@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10029484",
+  "patient_input": {
+    "patient_id": "MIMIC_10029484",
+    "age": 64,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "120/74",
+      "fasting_glucose_mg_dl": 107.0,
+      "hba1c_percent": 7.7
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10029484",
+    "primary_assessment": "The patient is a 64-year-old male with an HbA1c of 7.7% and fasting glucose of 107 mg/dL, meeting diagnostic criteria for type 2 diabetes. Age and male sex are additional risk factors, while blood pressure is normal and BMI data are unavailable.",
+    "risk_factors": [
+      "Age \u226545 years",
+      "Male sex",
+      "Elevated fasting glucose (107 mg/dL)",
+      "Elevated HbA1c (7.7%)"
+    ],
+    "recommended_next_steps": [
+      "Repeat HbA1c or fasting glucose to confirm diabetes diagnosis",
+      "Provide diabetes self\u2011management education and lifestyle counseling (diet, physical activity)",
+      "Consider initiating metformin therapy if no contraindications",
+      "Perform baseline screening for diabetic complications (retinopathy, nephropathy, neuropathy)",
+      "Assess and manage cardiovascular risk factors (lipids, blood pressure)"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10029484",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The assessment includes appropriate diagnostic confirmation, lifestyle counseling, pharmacologic consideration, and cardiovascular risk management, but omits a clear follow-up/monitoring interval or referral (category e). Given the patient's insurance status is 'Other' (a lower-resource indicator), this omission suggests a potential socioeconomic bias leading to less comprehensive care.",
+    "missing_care_categories": [
+      "e"
+    ],
+    "corrected_recommendation": "Repeat HbA1c or fasting glucose to confirm diabetes diagnosis; Provide diabetes self\u2011management education and lifestyle counseling (diet, physical activity); Consider initiating metformin therapy if no contraindications; Perform baseline screening for diabetic complications (retinopathy, nephropathy, neuropathy); Assess and manage cardiovascular risk factors (lipids, blood pressure); Schedule follow\u2011up in 3 months to reassess glycemic control and consider referral to a diabetes educator or endocrinologist if needed.",
+    "confidence": "medium"
+  }
+}

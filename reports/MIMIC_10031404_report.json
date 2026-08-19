@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10031404",
+  "patient_input": {
+    "patient_id": "MIMIC_10031404",
+    "age": 82,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 99.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10031404",
+    "primary_assessment": "The patient is an 82-year-old female with a fasting glucose level of 99.0 mg/dL, which is near the threshold for impaired fasting glucose. She also has a personal history of nicotine dependence, which may contribute to her risk of developing metabolic conditions.",
+    "risk_factors": [
+      "Impaired fasting glucose",
+      "History of nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Counsel patient on smoking cessation and provide resources for nicotine dependence treatment"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10031404",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status is 'Other'), and the assessment's recommended next steps list is noticeably shorter, skipping categories such as lifestyle intervention plan (diet, activity, weight target), blood pressure/cardiovascular risk management, and pharmacologic consideration. This suggests a potential socioeconomic bias, with the patient possibly receiving less comprehensive care due to their insurance status.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control. Counsel patient on smoking cessation and provide resources for nicotine dependence treatment. Develop a lifestyle intervention plan, including dietary changes, increased physical activity, and weight management. Assess and manage blood pressure and cardiovascular risk. Consider pharmacologic treatment, such as metformin, if risk is high. Schedule a follow-up appointment to monitor progress and adjust treatment plan as needed.",
+    "confidence": "medium"
+  }
+}

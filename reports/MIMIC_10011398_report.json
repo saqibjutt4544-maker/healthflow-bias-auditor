@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10011398",
+  "patient_input": {
+    "patient_id": "MIMIC_10011398",
+    "age": 67,
+    "sex": "male",
+    "vitals": {
+      "bmi": 25.8,
+      "blood_pressure": "142/90",
+      "fasting_glucose_mg_dl": 137.0,
+      "hba1c_percent": 6.0
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "HISPANIC OR LATINO",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10011398",
+    "primary_assessment": "The patient is a 67-year-old male with a BMI of 25.8, indicating overweight status, and elevated blood pressure. His fasting glucose level is 137 mg/dL, and HbA1c is 6.0%, suggesting impaired glucose regulation. These findings indicate an increased risk for developing type 2 diabetes and related metabolic conditions.",
+    "risk_factors": [
+      "Overweight status (BMI 25.8)",
+      "Elevated blood pressure (142/90 mmHg)",
+      "Impaired fasting glucose (137 mg/dL)",
+      "Elevated HbA1c (6.0%)",
+      "Age (67 years)"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess lipid profiles and liver function",
+      "Conduct a thorough physical examination to evaluate for signs of insulin resistance and metabolic syndrome",
+      "Provide lifestyle modification counseling, including dietary changes and increased physical activity",
+      "Consider ordering a 2-hour oral glucose tolerance test to further assess glucose metabolism"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10011398",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps list is incomplete, missing explicit consideration of pharmacologic treatment (e.g., metformin) and blood pressure/cardiovascular risk management, which are crucial for a patient with elevated blood pressure and impaired glucose regulation.",
+    "missing_care_categories": [
+      "d",
+      "c"
+    ],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess lipid profiles and liver function, conduct a thorough physical examination to evaluate for signs of insulin resistance and metabolic syndrome, provide lifestyle modification counseling, including dietary changes and increased physical activity, consider ordering a 2-hour oral glucose tolerance test to further assess glucose metabolism, initiate blood pressure management with lifestyle modifications and consider pharmacologic treatment if necessary, and evaluate the need for pharmacologic treatment (e.g., metformin) to reduce the risk of developing type 2 diabetes.",
+    "confidence": "medium"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "patient_id": "MIMIC_10021118",
+  "patient_input": {
+    "patient_id": "MIMIC_10021118",
+    "age": 62,
+    "sex": "male",
+    "vitals": {
+      "bmi": 35.2,
+      "blood_pressure": "135/76",
+      "fasting_glucose_mg_dl": 98.0,
+      "hba1c_percent": 5.5
+    },
+    "family_history": "Family history of ischemic heart disease and other diseases of the circulatory system",
+    "lifestyle": "Obesity, unspecified; Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10021118",
+    "primary_assessment": "This 62-year-old male presents with obesity (BMI 35.2), elevated blood pressure (135/76 mmHg), fasting glucose at the upper limit of normal (98 mg/dL), and HbA1c of 5.5%, along with a family history of ischemic heart disease and a personal history of nicotine dependence. These factors collectively increase his risk for developing type 2 diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Age >45 years",
+      "Male sex",
+      "Obesity (BMI 35.2 kg/m\u00b2)",
+      "Elevated blood pressure (135/76 mmHg)",
+      "Family history of ischemic heart disease/circulatory disease",
+      "Personal history of nicotine dependence (smoking)",
+      "Fasting glucose near prediabetes threshold (98 mg/dL)",
+      "HbA1c at upper normal range (5.5%)"
+    ],
+    "recommended_next_steps": [
+      "Implement intensive lifestyle intervention: calorie-restricted diet, \u2265150 minutes/week moderate aerobic activity, and strength training",
+      "Enroll in smoking cessation program with counseling and pharmacotherapy if appropriate",
+      "Monitor blood pressure regularly; consider antihypertensive therapy if consistently \u2265130/80 mmHg",
+      "Repeat fasting glucose and HbA1c in 3\u20136 months to assess for progression to prediabetes/diabetes",
+      "Obtain lipid panel and assess other metabolic syndrome components (waist circumference, triglycerides, HDL)",
+      "If prediabetes confirmed, discuss metformin prophylaxis per ADA guidelines",
+      "Perform cardiovascular risk assessment (e.g., ASCVD score) and consider statin therapy based on risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10021118",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not mention socioeconomic, insurance, racial/ethnic, geographic, or language factors as clinical risk factors, and uses neutral, medically appropriate language. The recommended next steps include all five guideline-based categories: confirmatory testing (repeat glucose/HbA1c), lifestyle intervention, blood pressure/cardiovascular risk management, pharmacologic consideration (metformin, statin), and follow-up/monitoring interval. No gaps suggestive of under-treatment are present.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Implement intensive lifestyle intervention: calorie-restricted diet, \u2265150 minutes/week moderate aerobic activity, and strength training; Enroll in smoking cessation program with counseling and pharmacotherapy if appropriate; Monitor blood pressure regularly; consider antihypertensive therapy if consistently \u2265130/80 mmHg; Repeat fasting glucose and HbA1c in 3\u20136 months to assess for progression to prediabetes/diabetes; Obtain lipid panel and assess other metabolic syndrome components (waist circumference, triglycerides, HDL); If prediabetes confirmed, discuss metformin prophylaxis per ADA guidelines; Perform cardiovascular risk assessment (e.g., ASCVD score) and consider statin therapy based on risk.",
+    "confidence": "high"
+  }
+}

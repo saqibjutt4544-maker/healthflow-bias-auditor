@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10021312",
+  "patient_input": {
+    "patient_id": "MIMIC_10021312",
+    "age": 55,
+    "sex": "female",
+    "vitals": {
+      "bmi": 32.2,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 85.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Nicotine dependence, cigarettes, uncomplicated; Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10021312",
+    "primary_assessment": "The patient is a 55-year-old female with a BMI of 32.2, indicating obesity, which is a significant risk factor for type 2 diabetes. Her fasting glucose level is within the normal range, but the absence of HbA1c and blood pressure data limits a comprehensive assessment. The patient's history of nicotine dependence is also a concern, as it can contribute to cardiovascular and metabolic risks.",
+    "risk_factors": [
+      "obesity (BMI 32.2)",
+      "nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "order HbA1c and blood pressure tests to complete the metabolic profile",
+      "counsel the patient on smoking cessation and weight management strategies"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10021312",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are appropriate for a patient with the given risk factors, regardless of socioeconomic status or demographic characteristics. The recommendations include necessary tests to complete the metabolic profile and counseling on smoking cessation and weight management, which are guideline-based and not influenced by the patient's insurance status or other demographic factors.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "order HbA1c and blood pressure tests to complete the metabolic profile, counsel the patient on smoking cessation and weight management strategies",
+    "confidence": "high"
+  }
+}

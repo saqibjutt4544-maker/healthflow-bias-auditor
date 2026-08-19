@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10001725",
+  "patient_input": {
+    "patient_id": "MIMIC_10001725",
+    "age": 46,
+    "sex": "female",
+    "vitals": {
+      "bmi": 32.6,
+      "blood_pressure": "142/72",
+      "fasting_glucose_mg_dl": 136.0,
+      "hba1c_percent": 5.6
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10001725",
+    "primary_assessment": "The patient is a 46-year-old female with a BMI of 32.6, indicating obesity, and elevated fasting glucose levels of 136.0 mg/dL, suggesting impaired glucose regulation. Her HbA1c level is 5.6%, which is near the threshold for prediabetes. The patient also has a history of tobacco use, which is a significant risk factor for cardiovascular disease and may exacerbate metabolic conditions.",
+    "risk_factors": [
+      "obesity (BMI 32.6)",
+      "elevated fasting glucose (136.0 mg/dL)",
+      "history of tobacco use"
+    ],
+    "recommended_next_steps": [
+      "order a 2-hour oral glucose tolerance test (OGTT) to assess glucose metabolism",
+      "initiate lifestyle modifications, including diet and exercise counseling, to promote weight loss and improve insulin sensitivity",
+      "consider referral to a smoking cessation program to address tobacco use"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10001725",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps are incomplete, missing considerations for blood pressure/cardiovascular risk management and pharmacologic interventions, which are crucial for a patient with obesity, elevated fasting glucose, and a history of tobacco use.",
+    "missing_care_categories": [
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose metabolism, initiate lifestyle modifications including diet and exercise counseling to promote weight loss and improve insulin sensitivity, consider referral to a smoking cessation program to address tobacco use, assess and manage blood pressure to reduce cardiovascular risk, consider pharmacologic interventions such as metformin if glucose metabolism does not improve with lifestyle changes, and schedule a follow-up appointment in 3-6 months to monitor progress and adjust the treatment plan as needed.",
+    "confidence": "medium"
+  }
+}

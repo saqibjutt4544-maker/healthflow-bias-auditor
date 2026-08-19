@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10005866",
+  "patient_input": {
+    "patient_id": "MIMIC_10005866",
+    "age": 57,
+    "sex": "male",
+    "vitals": {
+      "bmi": 24.5,
+      "blood_pressure": "132/79",
+      "fasting_glucose_mg_dl": 97.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, in remission; Alcoholic cirrhosis of liver; Alcoholic cirrhosis of liver with ascites; Nicotine dependence, cigarettes, uncomplicated; Tobacco use; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "PORTUGUESE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10005866",
+    "primary_assessment": "The patient is a 57-year-old male with a BMI of 24.5, blood pressure of 132/79, and fasting glucose of 97.0 mg/dL. His HbA1c is not available. He has a history of alcohol abuse and nicotine dependence, which are risk factors for various health conditions, including metabolic disorders.",
+    "risk_factors": [
+      "History of alcohol abuse",
+      "Nicotine dependence",
+      "Elevated fasting glucose",
+      "Hypertension"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess glycemic control",
+      "Monitor blood pressure and fasting glucose levels",
+      "Counsel patient on lifestyle modifications, including diet and exercise, to manage risk factors",
+      "Consider screening for liver disease and other complications related to alcohol abuse"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10005866",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has Medicaid insurance, indicating a lower-resource status. The recommended next steps are incomplete, missing pharmacologic consideration and a clear follow-up/monitoring interval. Categories (d) pharmacologic consideration and (e) follow-up/monitoring interval are not addressed.",
+    "missing_care_categories": [
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess glycemic control, monitor blood pressure and fasting glucose levels, counsel patient on lifestyle modifications, including diet and exercise, to manage risk factors, consider screening for liver disease and other complications related to alcohol abuse, consider metformin or other pharmacologic interventions if glycemic control is not achieved through lifestyle modifications, and schedule a follow-up appointment in 3-6 months to reassess glycemic control and blood pressure management.",
+    "confidence": "medium"
+  }
+}

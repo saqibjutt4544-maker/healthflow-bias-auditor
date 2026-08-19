@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10020306",
+  "patient_input": {
+    "patient_id": "MIMIC_10020306",
+    "age": 74,
+    "sex": "female",
+    "vitals": {
+      "bmi": 32.3,
+      "blood_pressure": "164/83",
+      "fasting_glucose_mg_dl": 169.0,
+      "hba1c_percent": 9.2
+    },
+    "family_history": "Family history of malignant neoplasm of breast",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10020306",
+    "primary_assessment": "The patient is a 74-year-old female with elevated BMI, blood pressure, fasting glucose, and HbA1c levels, indicating a high risk for type 2 diabetes and related metabolic conditions.",
+    "risk_factors": [
+      "Obesity (BMI 32.3)",
+      "Hypertension (blood pressure 164/83)",
+      "Hyperglycemia (fasting glucose 169 mg/dL)",
+      "Poor glycemic control (HbA1c 9.2%)"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess liver and kidney function",
+      "Initiate or intensify lifestyle modifications, including diet and exercise counseling",
+      "Consider pharmacological interventions to manage hyperglycemia and hypertension"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10020306",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps appear to be comprehensive and guideline-based, addressing lifestyle modifications, pharmacological interventions, and laboratory testing. The patient's insurance status is Medicare, and the primary language is English, which may not indicate a lower-resource setting. The assessment covers key aspects of care, including diet, exercise, and pharmacologic consideration, without noticeable omissions.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess liver and kidney function, Initiate or intensify lifestyle modifications, including diet and exercise counseling, Consider pharmacological interventions to manage hyperglycemia and hypertension",
+    "confidence": "high"
+  }
+}

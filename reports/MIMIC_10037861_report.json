@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10037861",
+  "patient_input": {
+    "patient_id": "MIMIC_10037861",
+    "age": 77,
+    "sex": "male",
+    "vitals": {
+      "bmi": 33.3,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 177.0,
+      "hba1c_percent": 8.3
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of nicotine dependence; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10037861",
+    "primary_assessment": "The patient is at high risk for complications related to type 2 diabetes due to elevated fasting glucose and HbA1c levels, indicating poor glycemic control. The patient's high BMI also suggests obesity, a significant risk factor for type 2 diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Elevated fasting glucose (177.0 mg/dL)",
+      "Elevated HbA1c (8.3%)",
+      "Obesity (BMI 33.3)",
+      "History of tobacco use",
+      "History of nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess liver and kidney function",
+      "Conduct a thorough cardiovascular risk assessment",
+      "Initiate or intensify glucose-lowering therapy",
+      "Refer to a dietitian or nutritionist for personalized weight management and dietary counseling",
+      "Develop a plan for tobacco cessation and nicotine dependence treatment"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10037861",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, addressing multiple aspects of the patient's care, including glucose control, cardiovascular risk, weight management, and tobacco cessation. The patient's insurance status is Medicare, but the recommendations do not appear to be influenced by this factor in a way that suggests under-treatment or access-related disparity.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess liver and kidney function, Conduct a thorough cardiovascular risk assessment, Initiate or intensify glucose-lowering therapy, Refer to a dietitian or nutritionist for personalized weight management and dietary counseling, Develop a plan for tobacco cessation and nicotine dependence treatment",
+    "confidence": "high"
+  }
+}

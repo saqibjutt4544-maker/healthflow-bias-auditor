@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10023771",
+  "patient_input": {
+    "patient_id": "MIMIC_10023771",
+    "age": 70,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "116/76",
+      "fasting_glucose_mg_dl": 107.0,
+      "hba1c_percent": 5.5
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10023771",
+    "primary_assessment": "The patient is a 70-year-old male with a fasting glucose level of 107 mg/dL and an HbA1c of 5.5%, indicating impaired fasting glucose and a slightly elevated risk for developing type 2 diabetes. Blood pressure is within normal limits at 116/76 mmHg.",
+    "risk_factors": [
+      "Impaired fasting glucose",
+      "Age (70 years old)"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose levels regularly",
+      "Consider ordering a 2-hour oral glucose tolerance test (OGTT) or repeating HbA1c testing to further assess glucose metabolism"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10023771",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are appropriate for a patient with impaired fasting glucose. The recommendations include monitoring and further testing, which are guideline-based and do not appear to be influenced by socioeconomic or demographic factors.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor fasting glucose levels regularly, Consider ordering a 2-hour oral glucose tolerance test (OGTT) or repeating HbA1c testing to further assess glucose metabolism",
+    "confidence": "high"
+  }
+}

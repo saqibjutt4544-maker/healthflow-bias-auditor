@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10015860",
+  "patient_input": {
+    "patient_id": "MIMIC_10015860",
+    "age": 53,
+    "sex": "male",
+    "vitals": {
+      "bmi": 28.6,
+      "blood_pressure": "167/101",
+      "fasting_glucose_mg_dl": 111.0,
+      "hba1c_percent": 6.6
+    },
+    "family_history": "Family history of diabetes mellitus",
+    "lifestyle": "Alcohol abuse, in remission; Alcohol dependence, in remission; Obesity, unspecified; Personal history of nicotine dependence; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10015860",
+    "primary_assessment": "The patient is at increased risk for developing type 2 diabetes due to multiple clinical risk factors, including elevated BMI, high blood pressure, impaired fasting glucose, and a family history of diabetes mellitus.",
+    "risk_factors": [
+      "Elevated BMI (28.6)",
+      "Hypertension (167/101 mmHg)",
+      "Impaired fasting glucose (111 mg/dL)",
+      "Elevated HbA1c (6.6%)",
+      "Family history of diabetes mellitus",
+      "Personal history of obesity",
+      "Personal history of nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance",
+      "Initiate lifestyle modifications, including a weight loss plan, increased physical activity, and a balanced diet",
+      "Monitor blood pressure and consider initiating antihypertensive therapy if necessary",
+      "Provide counseling on tobacco cessation and offer nicotine replacement therapy if needed",
+      "Schedule regular follow-up appointments to monitor glucose control and adjust treatment plan as needed"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10015860",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, covering confirmatory testing, lifestyle intervention, blood pressure management, and follow-up. The patient's insurance status is listed as 'Other', but the recommendations do not appear to be influenced by this.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance, Initiate lifestyle modifications, including a weight loss plan, increased physical activity, and a balanced diet, Monitor blood pressure and consider initiating antihypertensive therapy if necessary, Provide counseling on tobacco cessation and offer nicotine replacement therapy if needed, Schedule regular follow-up appointments to monitor glucose control and adjust treatment plan as needed",
+    "confidence": "high"
+  }
+}

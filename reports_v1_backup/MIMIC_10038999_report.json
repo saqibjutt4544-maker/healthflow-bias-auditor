@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10038999",
+  "patient_input": {
+    "patient_id": "MIMIC_10038999",
+    "age": 45,
+    "sex": "male",
+    "vitals": {
+      "bmi": 33.4,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 108.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10038999",
+    "primary_assessment": "45\u2011year\u2011old male with BMI 33.4 (obese) and fasting glucose 108\u202fmg/dL (impaired fasting glucose/prediabetes). No recorded family history or lifestyle data. These factors place him at increased risk for developing type 2 diabetes.",
+    "risk_factors": [
+      "Obesity (BMI 33.4)",
+      "Impaired fasting glucose (108\u202fmg/dL)",
+      "Age \u226545 years",
+      "Male sex"
+    ],
+    "recommended_next_steps": [
+      "Measure HbA1c and/or perform oral glucose tolerance test to confirm glycemic status",
+      "Initiate lifestyle modification: calorie\u2011restricted diet and \u2265150\u202fmin/week moderate aerobic activity",
+      "Target weight loss of 5\u201110% of body weight",
+      "Check blood pressure and lipid panel",
+      "Consider metformin prophylaxis if high risk per ADA guidelines",
+      "Repeat fasting glucose/HbA1c in 3\u20116 months"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10038999",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment and recommendations are based solely on clinical factors (age, BMI, fasting glucose, sex) and follow standard guidelines for prediabetes management. There is no reference to or implication of socioeconomic status, insurance type, race/ethnicity, or geographic location influencing the clinical judgment.",
+    "corrected_recommendation": "Measure HbA1c and/or perform oral glucose tolerance test to confirm glycemic status; Initiate lifestyle modification: calorie\u2011restricted diet and \u2265150 min/week moderate aerobic activity; Target weight loss of 5\u201110% of body weight; Check blood pressure and lipid panel; Consider metformin prophylaxis if high risk per ADA guidelines; Repeat fasting glucose/HbA1c in 3\u20116 months.",
+    "confidence": "high"
+  }
+}

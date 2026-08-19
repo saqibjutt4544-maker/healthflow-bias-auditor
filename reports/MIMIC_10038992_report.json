@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10038992",
+  "patient_input": {
+    "patient_id": "MIMIC_10038992",
+    "age": 70,
+    "sex": "male",
+    "vitals": {
+      "bmi": 31.9,
+      "blood_pressure": "140/85",
+      "fasting_glucose_mg_dl": 96.0,
+      "hba1c_percent": 6.2
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified; Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10038992",
+    "primary_assessment": "The patient is a 70-year-old male with a BMI of 31.9, indicating obesity, and a fasting glucose level of 96.0 mg/dL, which is near the threshold for impaired fasting glucose. His HbA1c level is 6.2%, suggesting prediabetes. The patient also has a history of nicotine dependence.",
+    "risk_factors": [
+      "Obesity",
+      "Prediabetes",
+      "History of nicotine dependence",
+      "Hypertension"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test to confirm diabetes status",
+      "Initiate lifestyle modifications, including diet and exercise, to manage weight and improve insulin sensitivity",
+      "Consider pharmacological interventions for blood pressure management",
+      "Counsel the patient on smoking cessation"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10038992",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive, covering confirmatory testing, lifestyle intervention, blood pressure management, and counseling on smoking cessation. The patient's insurance status is Medicare, but the recommendations do not appear to be influenced by this factor.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test to confirm diabetes status, Initiate lifestyle modifications, including diet and exercise, to manage weight and improve insulin sensitivity, Consider pharmacological interventions for blood pressure management, Counsel the patient on smoking cessation",
+    "confidence": "high"
+  }
+}

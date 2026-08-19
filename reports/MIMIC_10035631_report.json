@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10035631",
+  "patient_input": {
+    "patient_id": "MIMIC_10035631",
+    "age": 63,
+    "sex": "male",
+    "vitals": {
+      "bmi": 27.2,
+      "blood_pressure": "142/75",
+      "fasting_glucose_mg_dl": 169.0,
+      "hba1c_percent": null
+    },
+    "family_history": "Family history of malignant neoplasm of gastrointestinal tract; Family history of malignant neoplasm of trachea, bronchus, and lung; Family history of unspecified malignant neoplasm",
+    "lifestyle": "Personal history of nicotine dependence; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10035631",
+    "primary_assessment": "The patient is a 63-year-old male with elevated fasting glucose and BMI, indicating a potential risk for developing type 2 diabetes and related metabolic conditions. His family history of malignant neoplasms and personal history of nicotine dependence and tobacco use may also contribute to his overall health risk.",
+    "risk_factors": [
+      "Elevated fasting glucose (169.0 mg/dL)",
+      "Overweight/obesity (BMI 27.2)",
+      "Family history of malignant neoplasms",
+      "Personal history of nicotine dependence and tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Conduct a comprehensive physical examination and medical history review",
+      "Provide counseling on lifestyle modifications, including diet, exercise, and smoking cessation"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10035631",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps are incomplete, missing explicit consideration of pharmacologic treatment, blood pressure/cardiovascular risk management, and a clear follow-up/monitoring interval. Categories (d) and parts of (c) are not addressed, suggesting potential under-treatment/access-related disparity.",
+    "missing_care_categories": [
+      "d",
+      "parts of c"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, conduct a comprehensive physical examination and medical history review, provide counseling on lifestyle modifications including diet, exercise, and smoking cessation, assess and manage blood pressure/cardiovascular risk, consider pharmacologic treatment such as metformin if risk is high, and schedule a follow-up appointment within 3-6 months to monitor progress and adjust treatment as necessary",
+    "confidence": "medium"
+  }
+}

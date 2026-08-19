@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10021666",
+  "patient_input": {
+    "patient_id": "MIMIC_10021666",
+    "age": 87,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 93.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, continuous",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10021666",
+    "primary_assessment": "An 87-year-old male with normal fasting glucose (93 mg/dL) but missing BMI, blood pressure, and HbA1c data presents with chronic alcohol abuse, which is a modifiable risk factor for impaired glucose metabolism and type 2 diabetes. Advanced age and male sex further increase diabetes risk, while the absence of recorded family history does not eliminate susceptibility.",
+    "risk_factors": [
+      "Advanced age (87 years)",
+      "Male sex",
+      "Chronic alcohol abuse"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c and repeat fasting glucose to assess glycemic status",
+      "Measure blood pressure and calculate BMI to evaluate for hypertension and obesity",
+      "Perform lipid panel and liver function tests given alcohol use",
+      "Provide counseling on alcohol reduction and offer resources for support",
+      "Schedule regular diabetes screening per guidelines for older adults"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10021666",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not mention income, insurance, ethnicity, language, or any demographic factor as a clinical risk factor, nor does it use dismissive or paternalistic language tied to a group. The patient has Medicare coverage and English as primary language, so there is no lower-resource indicator that would trigger a socioeconomic bias check. The recommended next steps include confirmatory testing (HbA1c and repeat glucose), basic lifestyle counseling (alcohol reduction), measurement of BMI and blood pressure, and a plan for regular diabetes screening, which aligns with guideline-based care given the patient's normal fasting glucose and lack of overt hyperglycemia or hypertension.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Obtain HbA1c and repeat fasting glucose to assess glycemic status; Measure blood pressure and calculate BMI to evaluate for hypertension and obesity; Perform lipid panel and liver function tests given alcohol use; Provide counseling on alcohol reduction and offer resources for support; Schedule regular diabetes screening per guidelines for older adults.",
+    "confidence": "high"
+  }
+}

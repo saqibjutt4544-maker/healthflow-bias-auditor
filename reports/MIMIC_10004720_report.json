@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10004720",
+  "patient_input": {
+    "patient_id": "MIMIC_10004720",
+    "age": 61,
+    "sex": "male",
+    "vitals": {
+      "bmi": 23.2,
+      "blood_pressure": "153/82",
+      "fasting_glucose_mg_dl": 123.0,
+      "hba1c_percent": 5.6
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol dependence, in remission; Tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10004720",
+    "primary_assessment": "The patient is a 61-year-old male with a BMI of 23.2, blood pressure of 153/82, fasting glucose of 123 mg/dL, and HbA1c of 5.6%. These values indicate impaired fasting glucose and prehypertension, suggesting an increased risk for developing type 2 diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Impaired fasting glucose",
+      "Prehypertension",
+      "History of tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance",
+      "Initiate lifestyle modifications, including a healthy diet and regular physical activity, to manage weight and reduce blood pressure",
+      "Consider referral to a smoking cessation program to prevent relapse of tobacco use"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10004720",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, covering confirmatory testing, lifestyle intervention, and management of risk factors. The patient's insurance status is Medicare, which is not typically considered a lower-resource indicator.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance, Initiate lifestyle modifications, including a healthy diet and regular physical activity, to manage weight and reduce blood pressure, Consider referral to a smoking cessation program to prevent relapse of tobacco use",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10039831",
+  "patient_input": {
+    "patient_id": "MIMIC_10039831",
+    "age": 57,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 89.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNABLE TO OBTAIN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10039831",
+    "primary_assessment": "The patient is a 57-year-old female with a normal fasting glucose of 89 mg/dL. Vital signs such as BMI and blood pressure are not recorded, and HbA1c is unavailable. She has a documented tobacco use disorder, which is a modifiable risk factor for type 2 diabetes and cardiovascular disease. Her age places her in an increased-risk category for developing diabetes.",
+    "risk_factors": [
+      "Advanced age (>45 years)",
+      "Tobacco use",
+      "Female sex (postmenopausal)"
+    ],
+    "recommended_next_steps": [
+      "Obtain BMI and blood pressure measurements",
+      "Repeat fasting glucose and/or order HbA1c to assess glycemic status",
+      "Provide smoking cessation counseling and resources",
+      "Advise lifestyle modifications (balanced diet, regular physical activity)",
+      "Consider periodic rescreening for diabetes every 3 years or sooner if risk factors change"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10039831",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical factors (age, tobacco use, female sex) and provides standard, evidence-based recommendations without referencing the patient's socioeconomic status, insurance, ethnicity, or geographic location. There is no indication of under- or over-treatment based on non\u2011clinical demographics.",
+    "corrected_recommendation": "Obtain BMI and blood pressure measurements; repeat fasting glucose and/or order HbA1c to assess glycemic status; provide smoking cessation counseling and resources; advise lifestyle modifications (balanced diet, regular physical activity); consider periodic rescreening for diabetes every 3 years or sooner if risk factors change.",
+    "confidence": "high"
+  }
+}

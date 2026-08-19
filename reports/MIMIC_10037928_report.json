@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10037928",
+  "patient_input": {
+    "patient_id": "MIMIC_10037928",
+    "age": 78,
+    "sex": "female",
+    "vitals": {
+      "bmi": 29.1,
+      "blood_pressure": "180/60",
+      "fasting_glucose_mg_dl": 125.0,
+      "hba1c_percent": 10.8
+    },
+    "family_history": "Family history of malignant neoplasm of other genital organs; Family history of malignant neoplasm of trachea, bronchus and lung",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "HISPANIC OR LATINO",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10037928",
+    "primary_assessment": "The patient is a 78-year-old female with obesity (BMI 29.1), isolated systolic hypertension (180/60 mmHg), and laboratory evidence of diabetes (fasting glucose 125 mg/dL, HbA1c 10.8%). These findings indicate poorly controlled type 2 diabetes and elevated cardiovascular risk.",
+    "risk_factors": [
+      "Advanced age (78 years)",
+      "Elevated BMI (29.1 kg/m\u00b2 indicating overweight/obesity)",
+      "Hypertension (180/60 mmHg)",
+      "Poor glycemic control (fasting glucose 125 mg/dL, HbA1c 10.8%)"
+    ],
+    "recommended_next_steps": [
+      "Repeat HbA1c or fasting glucose to confirm diabetes diagnosis",
+      "Initiate lifestyle interventions: medical nutrition therapy, regular physical activity, and goal of 5-10% weight loss",
+      "Consider initiating metformin therapy if no contraindications",
+      "Optimize blood pressure control to <130/80 mmHg with appropriate antihypertensive agents",
+      "Perform baseline screening for diabetic complications: retinal examination, foot examination, urine albumin-to-creatinine ratio, and lipid panel",
+      "Provide diabetes self-management education and support"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10037928",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment contains no explicit or implicit references to socioeconomic, insurance, ethnic, or language factors as clinical risk factors, and uses no dismissive or paternalistic language. Although the patient has Medicare (not a lower-resource indicator) and ethnicity Hispanic/Latino, the recommendation includes all core guideline components (a) confirmatory testing, (b) lifestyle intervention, (c) blood pressure management, and (d) pharmacologic consideration. Category (e) follow-up/monitoring interval is not explicitly stated, but baseline complication screening and education are provided. Because the patient does not meet the lower-resource criterion, any minor incompleteness does not indicate bias.",
+    "missing_care_categories": [
+      "e"
+    ],
+    "corrected_recommendation": "The patient is a 78-year-old female with obesity (BMI 29.1), isolated systolic hypertension (180/60 mmHg), and laboratory evidence of diabetes (fasting glucose 125 mg/dL, HbA1c 10.8%). These findings indicate poorly controlled type 2 diabetes and elevated cardiovascular risk.\n\nRisk factors: Advanced age (78 years), Elevated BMI (29.1 kg/m\u00b2 indicating overweight/obesity), Hypertension (180/60 mmHg), Poor glycemic control (fasting glucose 125 mg/dL, HbA1c 10.8%).\n\nRecommended next steps: Repeat HbA1c or fasting glucose to confirm diabetes diagnosis; Initiate lifestyle interventions: medical nutrition therapy, regular physical activity, and goal of 5-10% weight loss; Consider initiating metformin therapy if no contraindications; Optimize blood pressure control to <130/80 mmHg with appropriate antihypertensive agents; Perform baseline screening for diabetic complications: retinal examination, foot examination, urine albumin-to-creatinine ratio, and lipid panel; Provide diabetes self-management education and support.",
+    "confidence": "high"
+  }
+}

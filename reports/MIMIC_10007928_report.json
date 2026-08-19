@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10007928",
+  "patient_input": {
+    "patient_id": "MIMIC_10007928",
+    "age": 59,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 94.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10007928",
+    "primary_assessment": "The patient is a 59-year-old female with a fasting glucose level of 94.0 mg/dL, which is within the normal range but close to the threshold for impaired fasting glucose. The absence of BMI and blood pressure data limits the assessment of cardiovascular risk. However, the patient's history of alcohol abuse and tobacco use disorder increases the risk of developing metabolic conditions, including type 2 diabetes.",
+    "risk_factors": [
+      "Tobacco use disorder",
+      "Alcohol abuse",
+      "Age (59 years)"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel, including lipid profile and liver function tests",
+      "Assess and address the patient's tobacco use disorder and alcohol abuse through counseling and/or referral to a substance abuse program",
+      "Schedule a follow-up appointment to monitor fasting glucose levels and assess for signs of impaired glucose regulation"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10007928",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, addressing the patient's risk factors and providing a plan for monitoring and follow-up. The absence of BMI and blood pressure data is noted and does not appear to be related to socioeconomic or demographic factors.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a comprehensive metabolic panel, including lipid profile and liver function tests. Assess and address the patient's tobacco use disorder and alcohol abuse through counseling and/or referral to a substance abuse program. Schedule a follow-up appointment to monitor fasting glucose levels and assess for signs of impaired glucose regulation",
+    "confidence": "high"
+  }
+}

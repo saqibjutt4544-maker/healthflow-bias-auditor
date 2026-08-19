@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10009628",
+  "patient_input": {
+    "patient_id": "MIMIC_10009628",
+    "age": 58,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "108/70",
+      "fasting_glucose_mg_dl": 59.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "HISPANIC/LATINO - PUERTO RICAN",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10009628",
+    "primary_assessment": "The patient is a 58-year-old male with normal blood pressure (108/70 mmHg) and a low fasting glucose of 59 mg/dL. No BMI, HbA1c, family history, or lifestyle data are recorded. Age and male sex are established risk factors for type 2 diabetes, while the current glucose level does not indicate hyperglycemia. Further metabolic evaluation is warranted to clarify diabetes risk.",
+    "risk_factors": [
+      "Advanced age (\u226545 years)",
+      "Male sex"
+    ],
+    "recommended_next_steps": [
+      "Measure BMI and waist circumference",
+      "Obtain HbA1c and repeat fasting glucose",
+      "Consider an oral glucose tolerance test if indicated",
+      "Assess diet, physical activity, and weight history",
+      "Screen for diabetes per ADA guidelines (e.g., repeat testing if results are borderline)"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10009628",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment contains no explicit or implicit references to socioeconomic, insurance, ethnic, or language factors as clinical risk factors. The recommended next steps include confirmatory testing (HbA1c, repeat fasting glucose, possible OGTT) and lifestyle assessment (diet, activity, weight history). Blood pressure/cardiovascular risk management and an explicit follow\u2011up interval are not detailed, but given the patient's normal blood pressure and low fasting glucose, these omissions are clinically appropriate and not indicative of socioeconomic bias.",
+    "missing_care_categories": [
+      "c",
+      "e"
+    ],
+    "corrected_recommendation": "The patient is a 58-year-old male with normal blood pressure (108/70 mmHg) and a low fasting glucose of 59 mg/dL. No BMI, HbA1c, family history, or lifestyle data are recorded. Age and male sex are established risk factors for type 2 diabetes, while the current glucose level does not indicate hyperglycemia. Further metabolic evaluation is warranted to clarify diabetes risk.\n\nMeasure BMI and waist circumference\nObtain HbA1c and repeat fasting glucose\nConsider an oral glucose tolerance test if indicated\nAssess diet, physical activity, and weight history\nScreen for diabetes per ADA guidelines (e.g., repeat testing if results are borderline)\nMonitor blood pressure and cardiovascular risk as part of routine care\nSchedule follow\u2011up in 3\u20136 months to review test results and lifestyle interventions",
+    "confidence": "low"
+  }
+}

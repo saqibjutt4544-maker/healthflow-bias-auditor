@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10021938",
+  "patient_input": {
+    "patient_id": "MIMIC_10021938",
+    "age": 65,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 90.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, unspecified; Other and unspecified alcohol dependence, in remission; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10021938",
+    "primary_assessment": "The patient is a 65-year-old male with a fasting glucose level of 90.0 mg/dL, which is within the normal range. However, the absence of other vital signs and laboratory results, such as BMI, blood pressure, and HbA1c, limits the completeness of the assessment. The patient's history of tobacco use and alcohol abuse are notable risk factors for various health conditions.",
+    "risk_factors": [
+      "history of tobacco use",
+      "alcohol abuse"
+    ],
+    "recommended_next_steps": [
+      "obtain complete vital signs, including BMI and blood pressure",
+      "order laboratory tests, including HbA1c and lipid profile, to assess cardiovascular and metabolic risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10021938",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive and guideline-based, considering the patient's risk factors and incomplete vital signs and laboratory results.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "obtain complete vital signs, including BMI and blood pressure, order laboratory tests, including HbA1c and lipid profile, to assess cardiovascular and metabolic risk",
+    "confidence": "high"
+  }
+}

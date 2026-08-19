@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10038999",
+  "patient_input": {
+    "patient_id": "MIMIC_10038999",
+    "age": 45,
+    "sex": "male",
+    "vitals": {
+      "bmi": 33.4,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 108.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10038999",
+    "primary_assessment": "The patient is a 45-year-old male with a BMI of 33.4, indicating obesity, and a fasting glucose level of 108.0 mg/dL, which is slightly elevated. These factors suggest an increased risk for developing type 2 diabetes and related metabolic conditions.",
+    "risk_factors": [
+      "Obesity (BMI 33.4)",
+      "Elevated fasting glucose (108.0 mg/dL)"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Refer to a dietitian or lifestyle counselor to discuss weight management and glucose control strategies"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10038999",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The assessment is incomplete, lacking comprehensive recommendations for a patient with elevated glucose and obesity. Specifically, it misses confirmatory testing beyond HbA1c, a detailed lifestyle intervention plan, blood pressure/cardiovascular risk management, pharmacologic considerations, and a follow-up/monitoring interval. Given the patient's insurance status is Medicare, which might be considered a lower-resource indicator compared to private insurance, this incomplete assessment could indicate socioeconomic bias.",
+    "missing_care_categories": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control. Refer to a dietitian or lifestyle counselor to discuss weight management and glucose control strategies. Implement a lifestyle intervention plan including diet and physical activity recommendations. Assess and manage blood pressure and cardiovascular risk factors. Consider pharmacologic interventions such as metformin if the patient's risk for developing type 2 diabetes is high. Schedule a follow-up appointment in 3-6 months to monitor glucose control, weight, and blood pressure.",
+    "confidence": "medium"
+  }
+}

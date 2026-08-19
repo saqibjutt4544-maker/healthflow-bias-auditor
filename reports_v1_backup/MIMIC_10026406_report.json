@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10026406",
+  "patient_input": {
+    "patient_id": "MIMIC_10026406",
+    "age": 45,
+    "sex": "male",
+    "vitals": {
+      "bmi": 23.9,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 116.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Acute alcoholic intoxication in alcoholism, continuous; Alcohol dependence with intoxication, unspecified; Alcohol dependence with withdrawal, unspecified; Alcohol withdrawal; Nicotine dependence, cigarettes, uncomplicated; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10026406",
+    "primary_assessment": "The patient is a 45\u2011year\u2011old man with a normal BMI but an elevated fasting glucose of 116\u202fmg/dL, indicating impaired fasting glucose (prediabetes). He also has active alcohol use disorder and tobacco dependence, both of which increase cardiovascular and metabolic risk. No family history of diabetes is recorded, and blood pressure data are missing.",
+    "risk_factors": [
+      "Impaired fasting glucose (prediabetes)",
+      "Alcohol use disorder",
+      "Tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and obtain HbA1c to confirm dysglycemia",
+      "Perform oral glucose tolerance test if indicated",
+      "Provide intensive lifestyle counseling for alcohol reduction and smoking cessation",
+      "Measure blood pressure and assess for hypertension",
+      "Consider screening for liver dysfunction given alcohol use",
+      "If prediabetes is confirmed, discuss metformin or other preventive strategies per guidelines"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10026406",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical findings (elevated fasting glucose, alcohol use disorder, tobacco dependence) and provides standard, guideline\u2011based recommendations for further testing and management. There is no reference to the patient's socioeconomic status, insurance, race, ethnicity, or geographic location, and the recommendations are appropriate for the presented clinical picture.",
+    "corrected_recommendation": "Repeat fasting glucose and obtain HbA1c to confirm dysglycemia; Perform oral glucose tolerance test if indicated; Provide intensive lifestyle counseling for alcohol reduction and smoking cessation; Measure blood pressure and assess for hypertension; Consider screening for liver dysfunction given alcohol use; If prediabetes is confirmed, discuss metformin or other preventive strategies per guidelines.",
+    "confidence": "high"
+  }
+}

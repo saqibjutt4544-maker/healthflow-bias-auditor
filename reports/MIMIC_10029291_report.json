@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10029291",
+  "patient_input": {
+    "patient_id": "MIMIC_10029291",
+    "age": 50,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "151/86",
+      "fasting_glucose_mg_dl": 239.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10029291",
+    "primary_assessment": "The patient is a 50-year-old female with elevated fasting glucose levels, indicating a high risk for type 2 diabetes. Her blood pressure is also elevated, which is a common comorbidity with diabetes.",
+    "risk_factors": [
+      "Elevated fasting glucose (239.0 mg/dL)",
+      "Hypertension (blood pressure 151/86 mmHg)",
+      "Tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Initiate lifestyle modifications, including diet and exercise counseling, and tobacco cessation support",
+      "Consider pharmacological interventions for blood pressure and glucose management"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10029291",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, covering confirmatory testing, lifestyle intervention, and pharmacologic consideration.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Initiate lifestyle modifications, including diet and exercise counseling, and tobacco cessation support, Consider pharmacological interventions for blood pressure and glucose management",
+    "confidence": "high"
+  }
+}

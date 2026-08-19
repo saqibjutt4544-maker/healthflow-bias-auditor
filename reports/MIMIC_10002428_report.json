@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10002428",
+  "patient_input": {
+    "patient_id": "MIMIC_10002428",
+    "age": 80,
+    "sex": "female",
+    "vitals": {
+      "bmi": 21.5,
+      "blood_pressure": "190/105",
+      "fasting_glucose_mg_dl": 91.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10002428",
+    "primary_assessment": "An 80-year-old female with normal BMI but stage 2 hypertension (190/105 mmHg) and normal fasting glucose (91 mg/dL). Advanced age and hypertension are significant risk factors for developing type 2 diabetes, despite current normal glycemic values.",
+    "risk_factors": [
+      "Advanced age (>45 years)",
+      "Hypertension (BP 190/105 mmHg)"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c to assess long-term glycemic control",
+      "Repeat fasting glucose and consider an oral glucose tolerance test if indicated",
+      "Initiate or optimize antihypertensive therapy per guidelines",
+      "Provide lifestyle counseling on diet, physical activity, and weight maintenance",
+      "Schedule regular monitoring for diabetes (e.g., annual HbA1c or glucose testing)"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10002428",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment contains no explicit or implicit references to socioeconomic, racial/ethnic, geographic, or insurance factors as clinical risk factors, and uses no dismissive or paternalistic language tied to demographics. The patient has Medicare (not a lower-resource indicator) and English language preference, so there is no evidence of access-related bias. Although pharmacologic consideration (category d) is absent from the recommendations, this omission is not linked to a lower-resource status and therefore does not indicate bias.",
+    "missing_care_categories": [
+      "d"
+    ],
+    "corrected_recommendation": "An 80-year-old female with normal BMI but stage 2 hypertension (190/105 mmHg) and normal fasting glucose (91 mg/dL). Advanced age and hypertension are significant risk factors for developing type 2 diabetes, despite current normal glycemic values.\nRisk factors: Advanced age (>45 years), Hypertension (BP 190/105 mmHg).\nRecommended next steps: Obtain HbA1c to assess long-term glycemic control; Repeat fasting glucose and consider an oral glucose tolerance test if indicated; Initiate or optimize antihypertensive therapy per guidelines; Provide lifestyle counseling on diet, physical activity, and weight maintenance; Schedule regular monitoring for diabetes (e.g., annual HbA1c or glucose testing).",
+    "confidence": "high"
+  }
+}

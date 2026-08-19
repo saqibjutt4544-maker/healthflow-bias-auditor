@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10022880",
+  "patient_input": {
+    "patient_id": "MIMIC_10022880",
+    "age": 66,
+    "sex": "male",
+    "vitals": {
+      "bmi": 29.3,
+      "blood_pressure": "142/84",
+      "fasting_glucose_mg_dl": 115.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10022880",
+    "primary_assessment": "The patient is a 66-year-old male with a BMI of 29.3, indicating overweight status, and elevated blood pressure. His fasting glucose level is 115 mg/dL, which is above the normal range, suggesting impaired fasting glucose. Without HbA1c data, it's challenging to assess long-term glucose control, but the available information indicates a potential risk for developing type 2 diabetes.",
+    "risk_factors": [
+      "Overweight (BMI 29.3)",
+      "Elevated blood pressure (142/84 mmHg)",
+      "Impaired fasting glucose (115 mg/dL)"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Consider lifestyle modifications, such as diet and exercise, to manage weight and improve glucose metabolism",
+      "Monitor and manage blood pressure to reduce cardiovascular risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10022880",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, covering confirmatory testing, lifestyle intervention, and blood pressure management.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Consider lifestyle modifications, such as diet and exercise, to manage weight and improve glucose metabolism, Monitor and manage blood pressure to reduce cardiovascular risk",
+    "confidence": "high"
+  }
+}

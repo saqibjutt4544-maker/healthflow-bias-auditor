@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10006053",
+  "patient_input": {
+    "patient_id": "MIMIC_10006053",
+    "age": 52,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 89.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Acute alcoholic hepatitis; Acute alcoholic intoxication in alcoholism, continuous; Alcoholic cirrhosis of liver",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10006053",
+    "primary_assessment": "The patient is a 52-year-old male with a fasting glucose level of 89.0 mg/dL, which is within the normal range. However, his lifestyle factors, including acute alcoholic hepatitis, acute alcoholic intoxication, and alcoholic cirrhosis of the liver, may contribute to an increased risk of developing metabolic conditions such as type 2 diabetes.",
+    "risk_factors": [
+      "Alcohol abuse",
+      "Liver disease (alcoholic cirrhosis)"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose levels and HbA1c to assess for potential development of insulin resistance or type 2 diabetes",
+      "Assess and address liver disease management and alcohol cessation strategies to mitigate risk of metabolic complications"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10006053",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has Medicaid insurance, indicating a lower-resource status. The recommended next steps are incomplete, missing categories such as lifestyle intervention plan (diet, activity, weight target), blood pressure/cardiovascular risk management, and pharmacologic consideration. This suggests a potential socioeconomic bias, with the patient receiving less comprehensive care due to their insurance status.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Monitor fasting glucose levels and HbA1c to assess for potential development of insulin resistance or type 2 diabetes. Assess and address liver disease management and alcohol cessation strategies to mitigate risk of metabolic complications. Develop a lifestyle intervention plan, including diet, activity, and weight target, to reduce the risk of metabolic conditions. Evaluate and manage blood pressure and cardiovascular risk. Consider pharmacologic interventions, such as metformin, if the patient's risk of developing type 2 diabetes is high. Schedule a follow-up appointment to monitor the patient's progress and adjust the treatment plan as needed.",
+    "confidence": "medium"
+  }
+}

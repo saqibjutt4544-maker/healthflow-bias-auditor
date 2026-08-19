@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10020640",
+  "patient_input": {
+    "patient_id": "MIMIC_10020640",
+    "age": 91,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 112.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10020640",
+    "primary_assessment": "The patient is a 91-year-old female with a fasting glucose of 112 mg/dL, which falls within the prediabetes range. No BMI, blood pressure, or HbA1c data are available, and there is no recorded family history or lifestyle information. Based on the available data, advanced age and elevated fasting glucose suggest an increased risk for developing type 2 diabetes, though further assessment is needed.",
+    "risk_factors": [
+      "Advanced age (91 years)",
+      "Elevated fasting glucose (112 mg/dL indicating prediabetes)"
+    ],
+    "recommended_next_steps": [
+      "Measure HbA1c to assess glycemic control",
+      "Obtain BMI and blood pressure for comprehensive risk evaluation",
+      "Consider lifestyle counseling and repeat fasting glucose or oral glucose tolerance test"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10020640",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The assessment omitted blood pressure/cardiovascular risk management, pharmacologic consideration (e.g., metformin), and a defined follow-up/monitoring interval, which are expected components of a guideline-based prediabetes evaluation. The patient has a lower-resource indicator (insurance status 'Other'), and the missing categories suggest a potentially incomplete recommendation compared to what would be offered to a higher-resource patient.",
+    "missing_care_categories": [
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Measure HbA1c to assess glycemic control; obtain BMI and blood pressure for comprehensive risk evaluation; initiate lifestyle counseling focusing on diet, physical activity, and weight management; consider pharmacologic intervention (e.g., metformin) given advanced age and prediabetes risk; establish a follow-up plan with repeat glucose/HbA1c in 3-6 months and regular blood pressure monitoring; refer to a diabetes prevention program as appropriate.",
+    "confidence": "high"
+  }
+}

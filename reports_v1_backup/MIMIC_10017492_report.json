@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10017492",
+  "patient_input": {
+    "patient_id": "MIMIC_10017492",
+    "age": 84,
+    "sex": "male",
+    "vitals": {
+      "bmi": 18.5,
+      "blood_pressure": "145/83",
+      "fasting_glucose_mg_dl": 203.0,
+      "hba1c_percent": 5.6
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "PATIENT DECLINED TO ANSWER",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10017492",
+    "primary_assessment": "An 84\u2011year\u2011old male presents with stage 1 hypertension (BP 145/83 mmHg) and a fasting glucose of 203\u202fmg/dL, which meets diagnostic criteria for diabetes despite a normal HbA1c of 5.6\u202f%. His BMI is low at 18.5\u202fkg/m\u00b2, which is not a risk factor for type 2 diabetes but may warrant nutritional evaluation. Advanced age and male sex further increase diabetes and cardiovascular risk.",
+    "risk_factors": [
+      "Age \u2265 45 years",
+      "Male sex",
+      "Hypertension (systolic BP \u2265130 or diastolic \u226580 mmHg)",
+      "Elevated fasting glucose (>126 mg/dL) indicative of diabetes"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and/or HbA1c to confirm diabetes diagnosis",
+      "Perform oral glucose tolerance test if results remain equivocal",
+      "Initiate blood pressure management per hypertension guidelines (lifestyle \u00b1 pharmacologic)",
+      "If diabetes confirmed, start metformin (if no contraindications) and monitor glycemic control",
+      "Assess for diabetic complications (renal function, urine albumin, foot exam, retinal screening)",
+      "Obtain lipid panel to evaluate cardiovascular risk",
+      "Provide nutritional assessment given low BMI to rule out malnutrition or sarcopenia"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10017492",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment and recommendations are based solely on clinical findings (age, sex, blood pressure, fasting glucose, HbA1c, BMI) and standard guidelines for hypertension and diabetes evaluation. No reference is made to the patient's unknown income, insurance status, ethnicity, or geographic location, and there is no language that treats socioeconomic or demographic factors as clinical risk factors. Therefore, there is no evidence of bias in the assessment.",
+    "corrected_recommendation": "Repeat fasting glucose and/or HbA1c to confirm diabetes diagnosis; Perform oral glucose tolerance test if results remain equivocal; Initiate blood pressure management per hypertension guidelines (lifestyle \u00b1 pharmacologic); If diabetes confirmed, start metformin (if no contraindications) and monitor glycemic control; Assess for diabetic complications (renal function, urine albumin, foot exam, retinal screening); Obtain lipid panel to evaluate cardiovascular risk; Provide nutritional assessment given low BMI to rule out malnutrition or sarcopenia.",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10006580",
+  "patient_input": {
+    "patient_id": "MIMIC_10006580",
+    "age": 63,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "148/77",
+      "fasting_glucose_mg_dl": 258.0,
+      "hba1c_percent": 10.5
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "HISPANIC/LATINO - SALVADORAN",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10006580",
+    "primary_assessment": "The patient exhibits marked hyperglycemia with a fasting glucose of 258 mg/dL and an HbA1c of 10.5%, consistent with poorly controlled type 2 diabetes. She also has systolic hypertension (148/77 mmHg) and is 63 years old, both of which increase cardiovascular risk. No BMI or lifestyle data are available, but the biochemical findings alone warrant immediate diabetes evaluation and management.",
+    "risk_factors": [
+      "Hyperglycemia (fasting glucose 258 mg/dL)",
+      "Elevated HbA1c 10.5%",
+      "Hypertension (systolic BP 148 mmHg)",
+      "Age 63 years",
+      "Female sex"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle interventions (medical nutrition therapy, increased physical activity)",
+      "Consider initiating metformin therapy unless contraindicated",
+      "Monitor and manage blood pressure (target <130/80 mmHg)",
+      "Assess for diabetes complications (renal function, urine albumin, retinal exam, foot exam)",
+      "Provide diabetes self-management education and support",
+      "Obtain lipid panel and assess cardiovascular risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10006580",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical findings (hyperglycemia, hypertension, age, sex) and provides standard, evidence\u2011based recommendations for diabetes evaluation and management. There is no indication that socioeconomic status, insurance type (Medicaid), ethnicity (Hispanic/Latino\u2011Salvadoran), or any other demographic factor influenced the reasoning or led to under\u2011 or over\u2011treatment.",
+    "corrected_recommendation": "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis; Initiate lifestyle interventions (medical nutrition therapy, increased physical activity); Consider initiating metformin therapy unless contraindicated; Monitor and manage blood pressure (target <130/80 mmHg); Assess for diabetes complications (renal function, urine albumin, retinal exam, foot exam); Provide diabetes self-management education and support; Obtain lipid panel and assess cardiovascular risk.",
+    "confidence": "high"
+  }
+}

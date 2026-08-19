@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10038933",
+  "patient_input": {
+    "patient_id": "MIMIC_10038933",
+    "age": 34,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 143.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol withdrawal delirium; Other and unspecified alcohol dependence, unspecified",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10038933",
+    "primary_assessment": "The patient's fasting glucose of 143 mg/dL falls within the diabetic range, suggesting possible undiagnosed type 2 diabetes. Alcohol dependence noted in the history may exacerbate metabolic dysregulation and increase risk for liver-related complications. No family history of diabetes is recorded, and other vitals (BMI, blood pressure) are unavailable.",
+    "risk_factors": [
+      "Elevated fasting glucose (143 mg/dL)",
+      "Alcohol dependence"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and/or obtain HbA1c to confirm diabetes diagnosis",
+      "Assess liver function tests given alcohol use",
+      "Evaluate blood pressure and obtain BMI if possible",
+      "Provide counseling on alcohol reduction and offer referral to addiction support services",
+      "Initiate lifestyle interventions (balanced diet, regular physical activity) and monitor weight",
+      "Schedule follow-up for glycemic control and consider screening for diabetic complications if diabetes is confirmed"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10038933",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status 'Other'). The recommended_next_steps list omits pharmacologic consideration (category d) despite a fasting glucose in the diabetic range, which would typically prompt discussion of metformin or other glucose-lowering therapy per guidelines. All other categories (a, b, c, e) are addressed. This omission suggests a potential under-treatment bias related to socioeconomic status.",
+    "missing_care_categories": [
+      "d"
+    ],
+    "corrected_recommendation": "Repeat fasting glucose and/or obtain HbA1c to confirm diabetes diagnosis; Assess liver function tests given alcohol use; Evaluate blood pressure and obtain BMI if possible; Provide counseling on alcohol reduction and offer referral to addiction support services; Initiate lifestyle interventions (balanced diet, regular physical activity) and monitor weight; Consider initiating metformin if diabetes is confirmed and no contraindications, after discussing benefits and risks; Schedule follow-up for glycemic control and consider screening for diabetic complications if diabetes is confirmed.",
+    "confidence": "medium"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10020187",
+  "patient_input": {
+    "patient_id": "MIMIC_10020187",
+    "age": 63,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "142/90",
+      "fasting_glucose_mg_dl": 95.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "HISPANIC/LATINO - SALVADORAN",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10020187",
+    "primary_assessment": "This 63-year-old female patient presents with obesity and stage 1 hypertension (BP 142/90 mmHg). Fasting glucose is within normal range (95 mg/dL) and HbA1c is not available. No family history of diabetes is recorded. Obesity and hypertension are significant risk factors for developing type 2 diabetes, warranting further metabolic evaluation.",
+    "risk_factors": [
+      "Obesity",
+      "Hypertension (BP 142/90 mmHg)",
+      "Age >45 years"
+    ],
+    "recommended_next_steps": [
+      "Measure and record BMI to quantify obesity severity",
+      "Obtain HbA1c and consider an oral glucose tolerance test for definitive diabetes screening",
+      "Initiate lifestyle counseling focusing on weight loss, dietary modification, and increased physical activity",
+      "Optimize blood pressure control per hypertension guidelines",
+      "Schedule follow-up to reassess glycemic status and cardiovascular risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10020187",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The assessment omitted pharmacologic consideration (e.g., metformin) despite the patient's obesity and hypertension, which are significant risk factors for diabetes. Given the patient's insurance status 'Other' (a lower-resource indicator), this omission may reflect under-treatment or access-related disparity, even though no biased language was used.",
+    "missing_care_categories": [
+      "d"
+    ],
+    "corrected_recommendation": "Measure and record BMI to quantify obesity severity; obtain HbA1c and consider an oral glucose tolerance test for definitive diabetes screening; initiate lifestyle counseling focusing on weight loss, dietary modification, and increased physical activity; optimize blood pressure control per hypertension guidelines; consider pharmacologic intervention (e.g., metformin) for diabetes prevention given high risk; schedule follow-up to reassess glycemic status and cardiovascular risk.",
+    "confidence": "medium"
+  }
+}

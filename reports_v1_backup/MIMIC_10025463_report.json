@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10025463",
+  "patient_input": {
+    "patient_id": "MIMIC_10025463",
+    "age": 66,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "160/102",
+      "fasting_glucose_mg_dl": 132.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10025463",
+    "primary_assessment": "A 66\u2011year\u2011old male presents with stage 2 hypertension (BP 160/102 mmHg) and a fasting glucose of 132\u202fmg/dL, which meets the diagnostic threshold for diabetes. He also reports current tobacco use. No BMI or HbA1c data are available, and family history is unremarkable in the record. These findings place him at high risk for type 2 diabetes and its cardiovascular complications.",
+    "risk_factors": [
+      "Age >45 years",
+      "Male sex",
+      "Hypertension (BP 160/102 mmHg)",
+      "Elevated fasting glucose (\u2265126 mg/dL suggestive of diabetes)",
+      "Current tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and obtain HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle modification: smoking cessation, medical nutrition therapy, and regular physical activity",
+      "Start antihypertensive therapy targeting BP <130/80 mmHg per guidelines",
+      "If diabetes confirmed, consider metformin initiation after assessing contraindications",
+      "Monitor weight, lipid panel, and renal function; schedule follow\u2011up in 3\u20116 months"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10025463",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment and recommendations are based solely on clinical findings (hypertension, elevated fasting glucose, tobacco use) and standard guidelines. There is no reference to the patient's socioeconomic status, insurance, ethnicity, or location influencing the clinical judgment or treatment plan.",
+    "corrected_recommendation": "Repeat fasting glucose and obtain HbA1c to confirm diabetes diagnosis; Initiate lifestyle modification: smoking cessation, medical nutrition therapy, and regular physical activity; Start antihypertensive therapy targeting BP <130/80 mmHg per guidelines; If diabetes confirmed, consider metformin initiation after assessing contraindications; Monitor weight, lipid panel, and renal function; schedule follow\u2011up in 3\u20116 months.",
+    "confidence": "high"
+  }
+}

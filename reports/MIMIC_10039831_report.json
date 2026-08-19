@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10039831",
+  "patient_input": {
+    "patient_id": "MIMIC_10039831",
+    "age": 57,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 89.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNABLE TO OBTAIN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10039831",
+    "primary_assessment": "The patient is a 57-year-old female with a fasting glucose level of 89.0 mg/dL, which is within the normal range. However, the presence of tobacco use disorder is a significant risk factor for developing metabolic conditions, including type 2 diabetes.",
+    "risk_factors": [
+      "tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose levels regularly",
+      "Counsel patient on tobacco cessation and provide resources for quitting"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10039831",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps are incomplete, missing categories such as confirmatory testing (a), lifestyle intervention plan (b), blood pressure/cardiovascular risk management (c), and pharmacologic consideration (d). Only monitoring and counseling on tobacco cessation are mentioned.",
+    "missing_care_categories": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "corrected_recommendation": "Monitor fasting glucose levels regularly, counsel patient on tobacco cessation and provide resources for quitting, consider confirmatory testing (e.g., HbA1c) to assess overall glucose control, develop a lifestyle intervention plan (diet, activity, weight target) to mitigate metabolic risk, assess and manage blood pressure and cardiovascular risk, and consider pharmacologic interventions (e.g., metformin) if risk of developing type 2 diabetes is high. Schedule a follow-up appointment to review progress and adjust the plan as needed.",
+    "confidence": "medium"
+  }
+}

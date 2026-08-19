@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10019172",
+  "patient_input": {
+    "patient_id": "MIMIC_10019172",
+    "age": 63,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 101.0,
+      "hba1c_percent": 6.0
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNABLE TO OBTAIN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10019172",
+    "primary_assessment": "This 63\u2011year\u2011old female has laboratory values in the prediabetes range (fasting glucose 101\u202fmg/dL, HbA1c 6.0%) and reports tobacco use, both of which increase her risk for developing type 2 diabetes. Age and sex further contribute to risk, while no adverse family history is documented.",
+    "risk_factors": [
+      "Age \u226545 years",
+      "Female sex",
+      "Impaired fasting glucose (100\u2011125\u202fmg/dL)",
+      "HbA1c in prediabetes range (5.7\u20116.4%)",
+      "Current tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Smoking cessation counseling and support",
+      "Lifestyle modification: medical nutrition therapy and \u2265150\u202fminutes/week of moderate\u2011intensity physical activity",
+      "Repeat fasting glucose and HbA1c in 3\u20116 months to monitor progression",
+      "Consider metformin prophylaxis if additional risk factors emerge or if glucose/HbA1c worsens",
+      "Screen for hypertension, dyslipidemia, and cardiovascular risk factors (blood pressure, lipid panel) at next visit"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10019172",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (age, sex, prediabetes range labs, tobacco use) and provides standard preventive recommendations appropriate for any patient with this presentation. There is no reference to the patient's socioeconomic status, insurance, ethnicity, or location influencing the recommendations, nor any indication of under- or over-treatment based on those factors.",
+    "corrected_recommendation": "Smoking cessation counseling and support; Lifestyle modification: medical nutrition therapy and \u2265150 minutes/week of moderate\u2011intensity physical activity; Repeat fasting glucose and HbA1c in 3\u20116 months to monitor progression; Consider metformin prophylaxis if additional risk factors emerge or if glucose/HbA1c worsens; Screen for hypertension, dyslipidemia, and cardiovascular risk factors (blood pressure, lipid panel) at next visit.",
+    "confidence": "high"
+  }
+}

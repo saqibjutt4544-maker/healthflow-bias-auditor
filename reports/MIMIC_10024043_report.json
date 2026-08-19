@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10024043",
+  "patient_input": {
+    "patient_id": "MIMIC_10024043",
+    "age": 67,
+    "sex": "male",
+    "vitals": {
+      "bmi": 27.7,
+      "blood_pressure": "162/80",
+      "fasting_glucose_mg_dl": 101.0,
+      "hba1c_percent": 6.1
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of alcoholism; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10024043",
+    "primary_assessment": "The patient is a 67-year-old male with a BMI of 27.7, indicating overweight status, and has a fasting glucose level of 101 mg/dL, which is near the threshold for impaired fasting glucose. His HbA1c level is 6.1%, slightly below the diagnostic threshold for diabetes. The patient has a history of alcoholism and tobacco use, which are significant lifestyle risk factors.",
+    "risk_factors": [
+      "Overweight/obesity",
+      "History of tobacco use",
+      "History of alcoholism",
+      "Elevated fasting glucose",
+      "Hypertension"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test to assess glucose metabolism",
+      "Conduct a comprehensive review of the patient's medication list to identify potential contributors to glucose dysregulation",
+      "Provide counseling on lifestyle modifications, including diet, exercise, and smoking cessation",
+      "Monitor blood pressure and consider initiating or adjusting antihypertensive therapy as needed"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10024043",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, covering confirmatory testing, lifestyle intervention, and blood pressure management. The patient's insurance status is Medicare, which is not typically considered a lower-resource indicator, and the assessment does not appear to be influenced by socioeconomic or demographic factors.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test to assess glucose metabolism, Conduct a comprehensive review of the patient's medication list to identify potential contributors to glucose dysregulation, Provide counseling on lifestyle modifications, including diet, exercise, and smoking cessation, Monitor blood pressure and consider initiating or adjusting antihypertensive therapy as needed",
+    "confidence": "high"
+  }
+}

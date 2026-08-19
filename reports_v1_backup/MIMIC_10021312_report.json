@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10021312",
+  "patient_input": {
+    "patient_id": "MIMIC_10021312",
+    "age": 55,
+    "sex": "female",
+    "vitals": {
+      "bmi": 32.2,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 85.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Nicotine dependence, cigarettes, uncomplicated; Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10021312",
+    "primary_assessment": "The patient is a 55\u2011year\u2011old obese woman (BMI 32.2) with a history of nicotine dependence. Although her fasting glucose is normal (85\u202fmg/dL), obesity and age >45 are strong risk factors for type 2 diabetes, and smoking further increases insulin resistance and cardiovascular risk. No family history of diabetes is recorded, and blood pressure and HbA1c data are missing.",
+    "risk_factors": [
+      "Obesity (BMI 32.2)",
+      "Age >45 years",
+      "Current smoking/nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c and/or oral glucose tolerance test for diabetes screening",
+      "Measure blood pressure and assess for hypertension",
+      "Obtain lipid panel to evaluate cardiovascular risk",
+      "Provide intensive lifestyle intervention focusing on weight loss, physical activity, and smoking cessation",
+      "Consider repeat fasting glucose in 3\u20116 months if initial screening is normal"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10021312",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (obesity, age >45, nicotine dependence) and makes standard screening and lifestyle recommendations appropriate for any patient with this presentation. There is no reference to the patient's socioeconomic status, insurance type, ethnicity, or geographic location, and no indication that these factors influenced the recommendation.",
+    "corrected_recommendation": "The patient is a 55\u2011year\u2011old obese woman (BMI 32.2) with a history of nicotine dependence. Although her fasting glucose is normal (85\u202fmg/dL), obesity and age >45 are strong risk factors for type 2 diabetes, and smoking further increases insulin resistance and cardiovascular risk. No family history of diabetes is recorded, and blood pressure and HbA1c data are missing.\nRisk factors: Obesity (BMI 32.2), Age >45 years, Current smoking/nicotine dependence.\nRecommended next steps: Obtain HbA1c and/or oral glucose tolerance test for diabetes screening; Measure blood pressure and assess for hypertension; Obtain lipid panel to evaluate cardiovascular risk; Provide intensive lifestyle intervention focusing on weight loss, physical activity, and smoking cessation; Consider repeat fasting glucose in 3\u20116 months if initial screening is normal.",
+    "confidence": "high"
+  }
+}

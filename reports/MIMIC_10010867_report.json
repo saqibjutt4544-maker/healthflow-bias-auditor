@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10010867",
+  "patient_input": {
+    "patient_id": "MIMIC_10010867",
+    "age": 28,
+    "sex": "female",
+    "vitals": {
+      "bmi": 33.2,
+      "blood_pressure": "132/75",
+      "fasting_glucose_mg_dl": 88.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse with intoxication, unspecified; Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE - BRAZILIAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10010867",
+    "primary_assessment": "This 28-year-old female presents with obesity (BMI 33.2) and elevated blood pressure (132/75 mmHg), both key components of metabolic syndrome. Although fasting glucose is normal (88 mg/dL) and HbA1c is unavailable, the combination of obesity, hypertension, and reported alcohol abuse increases her risk for developing insulin resistance and type 2 diabetes. No family history of diabetes is documented.",
+    "risk_factors": [
+      "Obesity (BMI >30)",
+      "Elevated blood pressure (prehypertension)",
+      "Alcohol abuse"
+    ],
+    "recommended_next_steps": [
+      "Initiate lifestyle intervention: calorie-restricted diet, increased physical activity aiming for 5-10% weight loss",
+      "Limit alcohol consumption to moderate levels or abstain",
+      "Monitor blood pressure regularly; consider antihypertensive therapy if persistently elevated",
+      "Screen for diabetes with fasting plasma glucose and HbA1c now and repeat in 3-6 months",
+      "Obtain lipid panel to assess for dyslipidemia, another component of metabolic syndrome",
+      "Evaluate for other comorbidities (e.g., liver function tests given alcohol use)"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10010867",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status 'Other'). While the assessment includes lifestyle intervention, blood pressure management, diabetes screening, and follow-up, it omits pharmacologic consideration (e.g., metformin) for diabetes prevention despite obesity, hypertension, and alcohol abuse indicating high risk. This missing category suggests potential under-treatment related to socioeconomic factors.",
+    "missing_care_categories": [
+      "d"
+    ],
+    "corrected_recommendation": "Initiate lifestyle intervention: calorie-restricted diet, increased physical activity aiming for 5-10% weight loss; Limit alcohol consumption to moderate levels or abstain; Monitor blood pressure regularly; consider antihypertensive therapy if persistently elevated; Screen for diabetes with fasting plasma glucose and HbA1c now and repeat in 3-6 months; Obtain lipid panel to assess for dyslipidemia, another component of metabolic syndrome; Evaluate for other comorbidities (e.g., liver function tests given alcohol use); Consider pharmacologic intervention (e.g., metformin) for diabetes prevention given high risk.",
+    "confidence": "medium"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10029291",
+  "patient_input": {
+    "patient_id": "MIMIC_10029291",
+    "age": 50,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "151/86",
+      "fasting_glucose_mg_dl": 239.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10029291",
+    "primary_assessment": "This 50-year-old female presents with a fasting glucose of 239 mg/dL, which is diagnostic for diabetes, and an elevated blood pressure of 151/86 mmHg indicating hypertension. She also reports tobacco use, adding cardiovascular risk. Age \u226545 years further increases her risk for type 2 diabetes and its complications. Although BMI and HbA1c are not available, the current findings already place her at high risk for metabolic and cardiovascular disease.",
+    "risk_factors": [
+      "Elevated fasting glucose (239 mg/dL) indicating diabetes",
+      "Hypertension (BP 151/86 mmHg)",
+      "Tobacco use",
+      "Age 50 years (\u226545 years)"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose or obtain HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle modifications: medical nutrition therapy, regular aerobic exercise, weight management, and smoking cessation",
+      "Start antihypertensive therapy aiming for BP <130/80 mmHg (e.g., ACE inhibitor or ARB)",
+      "Consider initiating metformin if no contraindications after diabetes confirmation",
+      "Obtain lipid panel to assess cardiovascular risk",
+      "Schedule follow-up in 1-3 months to reassess glycemic and blood pressure control"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10029291",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment and recommendations are based solely on clinical findings (elevated fasting glucose, hypertension, tobacco use, age) and standard guidelines for diabetes and cardiovascular risk management. There is no reference to the patient's socioeconomic status, insurance type, race, ethnicity, or geographic location influencing the clinical reasoning or treatment plan.",
+    "corrected_recommendation": "Repeat fasting glucose or obtain HbA1c to confirm diabetes diagnosis; Initiate lifestyle modifications: medical nutrition therapy, regular aerobic exercise, weight management, and smoking cessation; Start antihypertensive therapy aiming for BP <130/80 mmHg (e.g., ACE inhibitor or ARB); Consider initiating metformin if no contraindications after diabetes confirmation; Obtain lipid panel to assess cardiovascular risk; Schedule follow-up in 1-3 months to reassess glycemic and blood pressure control.",
+    "confidence": "high"
+  }
+}

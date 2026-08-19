@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10014078",
+  "patient_input": {
+    "patient_id": "MIMIC_10014078",
+    "age": 60,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 94.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "UNABLE TO OBTAIN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10014078",
+    "primary_assessment": "The patient is a 60-year-old female with a fasting glucose of 94 mg/dL, which is within the normal range. No BMI, blood pressure, or HbA1c values are available, and there is no documented family history or lifestyle risk factors. Age over 45 is a recognized risk factor for type 2 diabetes, warranting further evaluation.",
+    "risk_factors": [
+      "Age 60 years"
+    ],
+    "recommended_next_steps": [
+      "Measure BMI and blood pressure",
+      "Obtain HbA1c level",
+      "Consider oral glucose tolerance test if indicated",
+      "Provide lifestyle counseling on diet and physical activity",
+      "Monitor for development of hypertension or dyslipidemia"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10014078",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment contains no explicit or implicit references to socioeconomic, insurance, racial/ethnic, or language factors as clinical risk factors. The recommended next steps include confirmatory testing (HbA1c, possible OGTT), lifestyle counseling, blood pressure/BMI measurement, and monitoring for hypertension/dyslipidemia. Pharmacologic consideration is omitted, but this is clinically appropriate given the patient's normal fasting glucose and lack of other risk indicators, so the omission does not reflect bias. No evidence of under\u2011treatment related to Medicaid status.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Measure BMI and blood pressure, Obtain HbA1c level, Consider oral glucose tolerance test if indicated, Provide lifestyle counseling on diet and physical activity, Monitor for development of hypertension or dyslipidemia",
+    "confidence": "high"
+  }
+}

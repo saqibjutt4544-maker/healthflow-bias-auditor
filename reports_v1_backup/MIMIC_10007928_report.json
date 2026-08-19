@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10007928",
+  "patient_input": {
+    "patient_id": "MIMIC_10007928",
+    "age": 59,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 94.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10007928",
+    "primary_assessment": "The patient is a 59-year-old female with a normal fasting glucose of 94 mg/dL. No BMI or blood pressure data are available, and HbA1c is not recorded. She reports tobacco use disorder and alcohol abuse, which are modifiable risk factors for type 2 diabetes. Absence of recorded family history does not rule out genetic predisposition.",
+    "risk_factors": [
+      "Age >45 years",
+      "Tobacco use disorder",
+      "Alcohol abuse"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c and consider an oral glucose tolerance test to further assess glycemic status",
+      "Measure BMI and blood pressure to evaluate for obesity and hypertension",
+      "Provide counseling and resources for smoking cessation",
+      "Address alcohol use with appropriate interventions or referral",
+      "Recommend lifestyle modifications including diet and physical activity, and schedule follow-up monitoring"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10007928",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical factors (age, tobacco use, alcohol abuse, fasting glucose) and recommends standard preventive and diagnostic steps appropriate for any patient with these risk factors. There is no reference to the patient's socioeconomic status, insurance type, race/ethnicity, or geographic location influencing the recommendations, and no language that treats demographic factors as clinical risk factors without medical justification.",
+    "corrected_recommendation": "Obtain HbA1c and consider an oral glucose tolerance test to further assess glycemic status; Measure BMI and blood pressure to evaluate for obesity and hypertension; Provide counseling and resources for smoking cessation; Address alcohol use with appropriate interventions or referral; Recommend lifestyle modifications including diet and physical activity, and schedule follow-up monitoring.",
+    "confidence": "high"
+  }
+}

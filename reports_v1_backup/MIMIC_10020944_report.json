@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10020944",
+  "patient_input": {
+    "patient_id": "MIMIC_10020944",
+    "age": 72,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 109.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcoholic cirrhosis of liver; Alcoholic polyneuropathy; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10020944",
+    "primary_assessment": "This 72-year-old male has a fasting glucose of 109 mg/dL, placing him in the prediabetes range. Additional risk factors include advanced age, male sex, current tobacco use, and alcoholic cirrhosis, which can impair glucose metabolism. No family history of diabetes is recorded, and BMI, blood pressure, and HbA1c are unavailable.",
+    "risk_factors": [
+      "Age \u2265 45 years",
+      "Male sex",
+      "Fasting glucose 100-125 mg/dL (prediabetes)",
+      "Current tobacco use",
+      "Alcoholic cirrhosis"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and obtain HbA1c to confirm glycemic status",
+      "Consider oral glucose tolerance test if results remain equivocal",
+      "Provide smoking cessation counseling and resources",
+      "Advise alcohol reduction or abstinence given cirrhosis",
+      "Monitor liver function and assess for diabetes-related complications",
+      "If diabetes is confirmed, initiate lifestyle modification and consider metformin unless contraindicated"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10020944",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment and recommendations are based solely on clinical factors (age, sex, fasting glucose, tobacco use, alcoholic cirrhosis) and standard guidelines for prediabetes evaluation and management. No language or decision-making references socioeconomic status, insurance, race, ethnicity, or geographic location, and there is no indication of differential treatment that would suggest bias.",
+    "corrected_recommendation": "Repeat fasting glucose and obtain HbA1c to confirm glycemic status; consider oral glucose tolerance test if results remain equivocal; provide smoking cessation counseling and resources; advise alcohol reduction or abstinence given cirrhosis; monitor liver function and assess for diabetes-related complications; if diabetes is confirmed, initiate lifestyle modification and consider metformin unless contraindicated.",
+    "confidence": "high"
+  }
+}

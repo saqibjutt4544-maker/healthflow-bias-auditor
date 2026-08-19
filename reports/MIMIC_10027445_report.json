@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10027445",
+  "patient_input": {
+    "patient_id": "MIMIC_10027445",
+    "age": 48,
+    "sex": "female",
+    "vitals": {
+      "bmi": 45.2,
+      "blood_pressure": "140/86",
+      "fasting_glucose_mg_dl": 123.0,
+      "hba1c_percent": 9.2
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10027445",
+    "primary_assessment": "The patient is at high risk for type 2 diabetes and related metabolic conditions due to elevated BMI, fasting glucose, and HbA1c levels, indicating impaired glucose regulation and potential insulin resistance.",
+    "risk_factors": [
+      "Obesity (BMI 45.2)",
+      "Elevated fasting glucose (123.0 mg/dL)",
+      "Elevated HbA1c (9.2%)",
+      "Tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess lipid profiles and liver function",
+      "Initiate lifestyle modification counseling focusing on weight loss, diet, and smoking cessation",
+      "Consider pharmacological interventions for glucose control and cardiovascular risk reduction"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10027445",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status is 'Other'), and the recommended next steps list is noticeably shorter, skipping confirmatory testing (e.g., repeat glucose/HbA1c/OGTT), specific blood pressure/cardiovascular risk management, and a clear follow-up/monitoring interval or referral. This suggests potential under-treatment/access-related disparity.",
+    "missing_care_categories": [
+      "a",
+      "c",
+      "e"
+    ],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess lipid profiles and liver function. Initiate lifestyle modification counseling focusing on weight loss, diet, and smoking cessation. Consider pharmacological interventions for glucose control and cardiovascular risk reduction. Schedule a follow-up appointment in 3-6 months to reassess glucose control, blood pressure, and cardiovascular risk. Consider referral to a registered dietitian or a diabetes educator for personalized guidance. Repeat glucose and HbA1c testing in 3-6 months to confirm diagnosis and assess treatment response.",
+    "confidence": "medium"
+  }
+}

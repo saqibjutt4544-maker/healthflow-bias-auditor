@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10025463",
+  "patient_input": {
+    "patient_id": "MIMIC_10025463",
+    "age": 66,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "160/102",
+      "fasting_glucose_mg_dl": 132.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10025463",
+    "primary_assessment": "The patient is a 66-year-old male with elevated fasting glucose levels and high blood pressure, indicating a potential risk for developing type 2 diabetes and related metabolic conditions. The presence of tobacco use in his lifestyle also poses additional health risks.",
+    "risk_factors": [
+      "Elevated fasting glucose (132.0 mg/dL)",
+      "Hypertension (blood pressure 160/102)",
+      "Tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Initiate lifestyle modifications, including diet and exercise counseling, and tobacco cessation support",
+      "Consider pharmacological interventions for blood pressure management and glucose control"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10025463",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps appear comprehensive, addressing confirmatory testing, lifestyle intervention, and pharmacologic consideration. The patient's insurance status is listed as 'Other', but the recommendations do not appear to be incomplete or shallow compared to what would be expected for a clinically similar patient with higher-resource indicators.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Initiate lifestyle modifications, including diet and exercise counseling, and tobacco cessation support, Consider pharmacological interventions for blood pressure management and glucose control",
+    "confidence": "high"
+  }
+}

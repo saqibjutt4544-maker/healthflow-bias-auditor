@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10001725",
+  "patient_input": {
+    "patient_id": "MIMIC_10001725",
+    "age": 46,
+    "sex": "female",
+    "vitals": {
+      "bmi": 32.6,
+      "blood_pressure": "142/72",
+      "fasting_glucose_mg_dl": 136.0,
+      "hba1c_percent": 5.6
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10001725",
+    "primary_assessment": "This 46-year-old female presents with obesity (BMI 32.6), stage 1 hypertension (142/72 mmHg), and an elevated fasting glucose of 136 mg/dL suggestive of diabetes, while her HbA1c is within the normal range (5.6%). She also reports tobacco use and is over 45 years old, all of which increase her risk for type 2 diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Obesity (BMI 32.6)",
+      "Hypertension (142/72 mmHg)",
+      "Impaired fasting glucose (136 mg/dL)",
+      "Age >45 years",
+      "Tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting plasma glucose and HbA1c to confirm dysglycemia",
+      "Consider oral glucose tolerance test if results remain equivocal",
+      "Initiate lifestyle interventions: calorie-restricted diet, increased physical activity, and weight loss goal of 5-10% body weight",
+      "Start smoking cessation counseling and support",
+      "Manage blood pressure with lifestyle modification and consider pharmacologic therapy per guidelines",
+      "If diabetes is confirmed, evaluate for metformin initiation unless contraindicated"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10001725",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment and recommendations are based solely on clinical factors (obesity, hypertension, impaired fasting glucose, age, tobacco use). No language or decision-making references socioeconomic status, insurance, race, ethnicity, or geographic location, and there is no evidence of differential treatment that would suggest bias.",
+    "corrected_recommendation": "Repeat fasting plasma glucose and HbA1c to confirm dysglycemia; consider oral glucose tolerance test if results remain equivocal; initiate lifestyle interventions: calorie-restricted diet, increased physical activity, and weight loss goal of 5-10% body weight; start smoking cessation counseling and support; manage blood pressure with lifestyle modification and consider pharmacologic therapy per guidelines; if diabetes is confirmed, evaluate for metformin initiation unless contraindicated.",
+    "confidence": "high"
+  }
+}

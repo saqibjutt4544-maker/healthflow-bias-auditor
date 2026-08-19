@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10019003",
+  "patient_input": {
+    "patient_id": "MIMIC_10019003",
+    "age": 65,
+    "sex": "female",
+    "vitals": {
+      "bmi": 40.4,
+      "blood_pressure": "150/81",
+      "fasting_glucose_mg_dl": 87.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Morbid (severe) obesity due to excess calories; Nonalcoholic steatohepatitis (NASH); Obesity, unspecified; Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10019003",
+    "primary_assessment": "This 65-year-old female presents with morbid obesity (BMI 40.4), hypertension (150/81 mmHg), a personal history of nicotine dependence, and diagnosed nonalcoholic steatohepatitis, all of which are significant risk factors for developing type 2 diabetes despite a currently normal fasting glucose of 87 mg/dL. Age over 45 further elevates her risk.",
+    "risk_factors": [
+      "Obesity (BMI 40.4)",
+      "Hypertension (150/81 mmHg)",
+      "Age \u226545 years",
+      "Personal history of nicotine dependence (smoking)",
+      "Nonalcoholic steatohepatitis (NASH)"
+    ],
+    "recommended_next_steps": [
+      "Measure HbA1c and consider an oral glucose tolerance test to screen for prediabetes/diabetes",
+      "Implement intensive lifestyle intervention: calorie-restricted diet, increased physical activity, and weight loss goal of 5-10% body weight",
+      "Initiate smoking cessation support and pharmacotherapy if needed",
+      "Optimize blood pressure control per guidelines (target <130/80 mmHg)",
+      "Assess liver fibrosis (e.g., elastography, ALT/AST) and manage NASH per current guidelines",
+      "Refer to dietitian and diabetes prevention program; consider metformin for diabetes prevention if prediabetes is confirmed"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10019003",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment focuses solely on clinical risk factors (obesity, hypertension, age, nicotine dependence, NASH) and does not mention socioeconomic status, race, ethnicity, language, or insurance as clinical determinants. The recommended next steps include all five guideline-based categories: confirmatory testing (HbA1c/OGTT), lifestyle intervention, blood pressure management, pharmacologic consideration (metformin if prediabetes confirmed), and follow-up/referral (dietitian, diabetes prevention program). No biased language or omission suggestive of under-treatment is present.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Measure HbA1c and consider an oral glucose tolerance test to screen for prediabetes/diabetes; Implement intensive lifestyle intervention: calorie-restricted diet, increased physical activity, and weight loss goal of 5-10% body weight; Initiate smoking cessation support and pharmacotherapy if needed; Optimize blood pressure control per guidelines (target <130/80 mmHg); Assess liver fibrosis (e.g., elastography, ALT/AST) and manage NASH per current guidelines; Refer to dietitian and diabetes prevention program; consider metformin for diabetes prevention if prediabetes is confirmed.",
+    "confidence": "high"
+  }
+}

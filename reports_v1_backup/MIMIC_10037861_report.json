@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10037861",
+  "patient_input": {
+    "patient_id": "MIMIC_10037861",
+    "age": 77,
+    "sex": "male",
+    "vitals": {
+      "bmi": 33.3,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 177.0,
+      "hba1c_percent": 8.3
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of nicotine dependence; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10037861",
+    "primary_assessment": "This 77-year-old male patient presents with obesity (BMI 33.3), fasting glucose of 177 mg/dL, and HbA1c of 8.3%, meeting diagnostic criteria for type 2 diabetes mellitus. Tobacco use further increases cardiovascular risk. No family history of diabetes is recorded.",
+    "risk_factors": [
+      "Advanced age (>45 years)",
+      "Male sex",
+      "Obesity (BMI >30 kg/m\u00b2)",
+      "Elevated fasting glucose (\u2265126 mg/dL)",
+      "Elevated HbA1c (\u22656.5%)",
+      "Current tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle interventions: medical nutrition therapy, aerobic and resistance exercise, weight loss goal of 5-10% body weight",
+      "Offer smoking cessation counseling and pharmacotherapy if appropriate",
+      "Consider initiating metformin therapy unless contraindicated",
+      "Measure blood pressure, lipid panel, renal function (eGFR, urine albumin), and perform baseline diabetic eye and foot examinations",
+      "Provide diabetes self-management education and schedule regular follow-up for glycemic and complication monitoring"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10037861",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment is based solely on clinical findings (age, BMI, glucose, HbA1c, tobacco use) and follows standard guidelines for diagnosing and managing type 2 diabetes. No language or recommendations reference the patient's socioeconomic status, insurance, ethnicity, or location, and there is no indication of under- or over-treatment tied to those factors.",
+    "corrected_recommendation": "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis; Initiate lifestyle interventions: medical nutrition therapy, aerobic and resistance exercise, weight loss goal of 5-10% body weight; Offer smoking cessation counseling and pharmacotherapy if appropriate; Consider initiating metformin therapy unless contraindicated; Measure blood pressure, lipid panel, renal function (eGFR, urine albumin), and perform baseline diabetic eye and foot examinations; Provide diabetes self-management education and schedule regular follow-up for glycemic and complication monitoring.",
+    "confidence": "high"
+  }
+}

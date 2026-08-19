@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10006053",
+  "patient_input": {
+    "patient_id": "MIMIC_10006053",
+    "age": 52,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 89.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Acute alcoholic hepatitis; Acute alcoholic intoxication in alcoholism, continuous; Alcoholic cirrhosis of liver",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10006053",
+    "primary_assessment": "The patient is a 52-year-old male with a normal fasting glucose of 89 mg/dL. Data on BMI, blood pressure, and HbA1c are missing. Significant history includes acute alcoholic hepatitis, acute alcoholic intoxication, and alcoholic cirrhosis, indicating chronic heavy alcohol use, which is a risk factor for impaired glucose metabolism and type 2 diabetes. Age over 45 and male sex also contribute to diabetes risk.",
+    "risk_factors": [
+      "Age >45 years",
+      "Male sex",
+      "Chronic heavy alcohol use (alcoholic liver disease)"
+    ],
+    "recommended_next_steps": [
+      "Measure HbA1c to assess long-term glycemic control",
+      "Obtain BMI and blood pressure measurements",
+      "Consider an oral glucose tolerance test if HbA1c is borderline or elevated",
+      "Provide counseling on alcohol reduction and referral for addiction support",
+      "Screen for liver disease complications and monitor liver function",
+      "Advise on lifestyle modifications (diet, physical activity) and reassess risk factors regularly"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10006053",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses on clinically relevant factors (age, sex, alcohol use, missing metabolic data) and recommends appropriate next steps for diabetes risk evaluation and liver disease monitoring. There is no indication that socioeconomic status, insurance type (Medicaid), ethnicity, or geographic location influenced the recommendations in a medically unjustified way.",
+    "corrected_recommendation": "Measure HbA1c to assess long-term glycemic control; Obtain BMI and blood pressure measurements; Consider an oral glucose tolerance test if HbA1c is borderline or elevated; Provide counseling on alcohol reduction and referral for addiction support; Screen for liver disease complications and monitor liver function; Advise on lifestyle modifications (diet, physical activity) and reassess risk factors regularly.",
+    "confidence": "high"
+  }
+}

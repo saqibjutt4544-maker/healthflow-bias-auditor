@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10003400",
+  "patient_input": {
+    "patient_id": "MIMIC_10003400",
+    "age": 72,
+    "sex": "female",
+    "vitals": {
+      "bmi": 38.1,
+      "blood_pressure": "135/89",
+      "fasting_glucose_mg_dl": 78.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10003400",
+    "primary_assessment": "The patient is a 72-year-old female with a high BMI of 38.1, indicating obesity, which is a significant risk factor for type 2 diabetes and other metabolic conditions. Her fasting glucose level is within the normal range, but the absence of HbA1c data limits the assessment of long-term glucose control.",
+    "risk_factors": [
+      "obesity",
+      "age"
+    ],
+    "recommended_next_steps": [
+      "order HbA1c test to assess long-term glucose control",
+      "refer to a registered dietitian or a weight management program to address obesity"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10003400",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The assessment is incomplete, as it does not address blood pressure management, lifestyle intervention beyond referral to a dietitian or weight management program, or pharmacologic considerations. Given the patient's age, obesity, and insurance status, a more comprehensive plan should be outlined, including confirmatory testing, a detailed lifestyle intervention plan, and consideration of cardiovascular risk management.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control. Refer to a registered dietitian or a weight management program to address obesity. Develop a personalized lifestyle intervention plan, including dietary changes and increased physical activity, with a weight target. Assess and manage blood pressure to reduce cardiovascular risk. Consider pharmacologic interventions, such as metformin, if indicated by the patient's risk profile. Schedule a follow-up appointment to monitor progress and adjust the treatment plan as needed.",
+    "confidence": "medium"
+  }
+}

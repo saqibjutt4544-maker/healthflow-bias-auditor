@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10016810",
+  "patient_input": {
+    "patient_id": "MIMIC_10016810",
+    "age": 66,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "142/67",
+      "fasting_glucose_mg_dl": 188.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10016810",
+    "primary_assessment": "The patient is a 66-year-old female with elevated fasting glucose levels, indicating a potential risk for type 2 diabetes. Her blood pressure is also elevated, which is a common comorbidity with diabetes.",
+    "risk_factors": [
+      "Elevated fasting glucose (188 mg/dL)",
+      "Hypertension (blood pressure 142/67 mmHg)",
+      "Tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Initiate lifestyle modifications, including diet and exercise counseling, and tobacco cessation support",
+      "Consider pharmacological interventions for blood pressure and glucose management"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10016810",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps are somewhat incomplete, lacking specific details on confirmatory testing beyond HbA1c, a clear lifestyle intervention plan with weight targets, and a defined follow-up or monitoring interval. While the assessment does not contain explicitly biased language, the brevity of recommendations, especially for a patient with potential access barriers, raises concerns about socioeconomic bias.",
+    "missing_care_categories": [
+      "b (lifestyle intervention specifics)",
+      "d (explicit pharmacologic consideration)",
+      "e (follow-up/monitoring interval)"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control. Initiate comprehensive lifestyle modifications, including a personalized diet plan, increased physical activity (aiming for at least 150 minutes of moderate-intensity aerobic exercise per week), weight management (targeting a BMI of 25 or less), and tobacco cessation support. Consider pharmacological interventions for blood pressure management (e.g., ACE inhibitors or calcium channel blockers) and glucose management (e.g., metformin). Schedule a follow-up appointment in 3-6 months to monitor blood pressure, glucose control, and lifestyle changes. Refer to a dietitian and a smoking cessation program as needed.",
+    "confidence": "medium"
+  }
+}

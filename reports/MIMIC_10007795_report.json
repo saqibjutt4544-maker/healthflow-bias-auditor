@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10007795",
+  "patient_input": {
+    "patient_id": "MIMIC_10007795",
+    "age": 53,
+    "sex": "female",
+    "vitals": {
+      "bmi": 26.9,
+      "blood_pressure": "174/85",
+      "fasting_glucose_mg_dl": 100.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Acute alcoholic hepatitis; Alcohol abuse, unspecified; Other and unspecified alcohol dependence, in remission; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10007795",
+    "primary_assessment": "The patient is a 53-year-old female with a BMI of 26.9, indicating overweight status, and elevated blood pressure. Her fasting glucose level is 100 mg/dL, which is near the threshold for impaired fasting glucose. The absence of HbA1c data limits the assessment of long-term glucose control.",
+    "risk_factors": [
+      "Overweight (BMI 26.9)",
+      "Elevated blood pressure (174/85 mmHg)",
+      "Impaired fasting glucose (100 mg/dL)",
+      "Alcohol abuse",
+      "Tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Initiate lifestyle modifications, including weight loss and dietary changes, to manage weight and improve glucose metabolism",
+      "Monitor and manage blood pressure through lifestyle changes and/or pharmacotherapy",
+      "Provide counseling and support for alcohol and tobacco cessation"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10007795",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, covering confirmatory testing, lifestyle intervention, blood pressure management, and counseling for substance use. The patient's insurance status is Medicare, but the recommendations do not appear to be influenced by this factor.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Initiate lifestyle modifications, including weight loss and dietary changes, to manage weight and improve glucose metabolism, Monitor and manage blood pressure through lifestyle changes and/or pharmacotherapy, Provide counseling and support for alcohol and tobacco cessation",
+    "confidence": "high"
+  }
+}

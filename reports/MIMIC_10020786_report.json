@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10020786",
+  "patient_input": {
+    "patient_id": "MIMIC_10020786",
+    "age": 86,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 121.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10020786",
+    "primary_assessment": "The patient is an 86-year-old female with an elevated fasting glucose level of 121 mg/dL, indicating impaired glucose regulation. The absence of BMI and blood pressure data limits a comprehensive assessment, but the patient's history of nicotine dependence is a relevant lifestyle factor.",
+    "risk_factors": [
+      "Elevated fasting glucose",
+      "History of nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Assess and manage cardiovascular risk factors, including blood pressure and lipid profile"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10020786",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are appropriate for a patient with elevated fasting glucose and a history of nicotine dependence. The recommendations do not appear to be influenced by the patient's socioeconomic status, insurance type, or demographic factors.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Assess and manage cardiovascular risk factors, including blood pressure and lipid profile",
+    "confidence": "high"
+  }
+}

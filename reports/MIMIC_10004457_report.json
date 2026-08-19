@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10004457",
+  "patient_input": {
+    "patient_id": "MIMIC_10004457",
+    "age": 65,
+    "sex": "male",
+    "vitals": {
+      "bmi": 24.4,
+      "blood_pressure": "162/89",
+      "fasting_glucose_mg_dl": 115.0,
+      "hba1c_percent": 5.4
+    },
+    "family_history": "Family history of ischemic heart disease and other diseases of the circulatory system",
+    "lifestyle": "Personal history of nicotine dependence; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10004457",
+    "primary_assessment": "The patient is a 65-year-old male with a BMI of 24.4, elevated blood pressure, and impaired fasting glucose. His HbA1c level is slightly below the threshold for diabetes diagnosis. Family history of circulatory system diseases and personal history of nicotine dependence and tobacco use are notable.",
+    "risk_factors": [
+      "Elevated blood pressure",
+      "Impaired fasting glucose",
+      "Family history of ischemic heart disease",
+      "Personal history of nicotine dependence and tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Monitor blood glucose levels and HbA1c regularly",
+      "Assess and manage blood pressure through lifestyle modifications and/or medication",
+      "Counsel patient on smoking cessation and nicotine dependence treatment",
+      "Consider screening for cardiovascular disease and other circulatory system conditions"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10004457",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive, addressing blood glucose and blood pressure management, lifestyle modifications, and screening for cardiovascular disease. The patient's insurance status is Medicare, but the recommendations do not appear to be influenced by this factor.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor blood glucose levels and HbA1c regularly, Assess and manage blood pressure through lifestyle modifications and/or medication, Counsel patient on smoking cessation and nicotine dependence treatment, Consider screening for cardiovascular disease and other circulatory system conditions",
+    "confidence": "high"
+  }
+}

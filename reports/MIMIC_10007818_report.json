@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10007818",
+  "patient_input": {
+    "patient_id": "MIMIC_10007818",
+    "age": 69,
+    "sex": "male",
+    "vitals": {
+      "bmi": 25.9,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 317.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Nonalcoholic steatohepatitis (NASH)",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10007818",
+    "primary_assessment": "The patient presents with elevated fasting glucose levels, indicating potential uncontrolled diabetes. The absence of blood pressure and HbA1c data limits a comprehensive assessment, but the available information suggests a high risk for complications related to diabetes.",
+    "risk_factors": [
+      "Elevated fasting glucose (317.0 mg/dL)",
+      "Obesity (BMI: 25.9)",
+      "Nonalcoholic steatohepatitis (NASH)"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Conduct a comprehensive physical examination, including blood pressure measurement",
+      "Initiate or adjust diabetes management plan, including lifestyle modifications and potential pharmacotherapy"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10007818",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, including confirmatory testing, lifestyle intervention, and pharmacologic consideration. The patient's insurance status is Medicare and ethnicity is WHITE, but the assessment does not appear to be influenced by these factors in a way that is not medically justified.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Conduct a comprehensive physical examination, including blood pressure measurement, Initiate or adjust diabetes management plan, including lifestyle modifications and potential pharmacotherapy",
+    "confidence": "high"
+  }
+}

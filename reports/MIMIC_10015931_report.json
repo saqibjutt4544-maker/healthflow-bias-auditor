@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10015931",
+  "patient_input": {
+    "patient_id": "MIMIC_10015931",
+    "age": 87,
+    "sex": "male",
+    "vitals": {
+      "bmi": 22.8,
+      "blood_pressure": "138/75",
+      "fasting_glucose_mg_dl": 158.0,
+      "hba1c_percent": 6.7
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol dependence, in remission",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10015931",
+    "primary_assessment": "The patient is an 87-year-old male with elevated fasting glucose and HbA1c levels, indicating impaired glucose regulation. His BMI is within the normal range, and blood pressure is slightly elevated.",
+    "risk_factors": [
+      "Elevated fasting glucose (158.0 mg/dL)",
+      "Elevated HbA1c (6.7%)",
+      "Age (87 years old)",
+      "History of alcohol dependence"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance",
+      "Initiate lifestyle modifications, including a balanced diet and regular physical activity",
+      "Consider pharmacological interventions to manage glucose levels and prevent progression to type 2 diabetes"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10015931",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive, including confirmatory testing, lifestyle intervention, and consideration of pharmacologic interventions. The patient's insurance status is Medicare, which is not typically considered a lower-resource indicator.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance, Initiate lifestyle modifications, including a balanced diet and regular physical activity, Consider pharmacological interventions to manage glucose levels and prevent progression to type 2 diabetes",
+    "confidence": "high"
+  }
+}

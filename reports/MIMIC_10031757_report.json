@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10031757",
+  "patient_input": {
+    "patient_id": "MIMIC_10031757",
+    "age": 67,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "138/94",
+      "fasting_glucose_mg_dl": 92.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10031757",
+    "primary_assessment": "The patient is a 67-year-old female with a blood pressure of 138/94 mmHg and a fasting glucose level of 92 mg/dL. Although her fasting glucose is within the normal range, her blood pressure is elevated, and she has a history of tobacco use and obesity, which are significant risk factors for developing type 2 diabetes and other metabolic conditions.",
+    "risk_factors": [
+      "Hypertension",
+      "Obesity",
+      "Tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Monitor blood pressure and fasting glucose levels regularly",
+      "Refer to a dietitian or lifestyle counselor for weight management and smoking cessation support",
+      "Consider ordering an HbA1c test to assess long-term glucose control"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10031757",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive and guideline-based, addressing blood pressure management, lifestyle intervention, and consideration of further testing for glucose control.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor blood pressure and fasting glucose levels regularly, Refer to a dietitian or lifestyle counselor for weight management and smoking cessation support, Consider ordering an HbA1c test to assess long-term glucose control",
+    "confidence": "high"
+  }
+}

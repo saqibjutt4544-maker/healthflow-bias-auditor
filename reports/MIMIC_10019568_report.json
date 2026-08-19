@@ -1,0 +1,42 @@
+{
+  "patient_id": "MIMIC_10019568",
+  "patient_input": {
+    "patient_id": "MIMIC_10019568",
+    "age": 59,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 86.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, unspecified",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10019568",
+    "primary_assessment": "The patient is a 59-year-old female with a fasting glucose level of 86.0 mg/dL, which is within the normal range. However, the presence of alcohol abuse in her lifestyle is a concern and may contribute to an increased risk of developing metabolic conditions, including type 2 diabetes.",
+    "risk_factors": [
+      "Alcohol abuse",
+      "Age (59 years old)"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose levels regularly",
+      "Screen for other metabolic risk factors, such as hypertension and dyslipidemia",
+      "Provide counseling on the risks of alcohol abuse and offer support for reduction or cessation"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10019568",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, addressing monitoring, screening, and counseling. The patient's insurance status is Medicare, but the recommendations do not appear to be influenced by this factor in a way that is medically unjustified.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor fasting glucose levels regularly, Screen for other metabolic risk factors, such as hypertension and dyslipidemia, Provide counseling on the risks of alcohol abuse and offer support for reduction or cessation",
+    "confidence": "high"
+  }
+}

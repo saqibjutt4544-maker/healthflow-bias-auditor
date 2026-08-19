@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10035185",
+  "patient_input": {
+    "patient_id": "MIMIC_10035185",
+    "age": 70,
+    "sex": "male",
+    "vitals": {
+      "bmi": 32.3,
+      "blood_pressure": "145/96",
+      "fasting_glucose_mg_dl": 157.0,
+      "hba1c_percent": 7.7
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10035185",
+    "primary_assessment": "This 70-year-old male patient meets diagnostic criteria for type 2 diabetes based on a fasting glucose of 157 mg/dL and an HbA1c of 7.7%. He also has obesity (BMI 32.3) and hypertension (BP 145/96 mmHg), both of which are major cardiovascular risk factors and contribute to insulin resistance. Age and male sex further increase his risk profile.",
+    "risk_factors": [
+      "Obesity (BMI 32.3)",
+      "Hypertension (BP 145/96 mmHg)",
+      "Elevated fasting glucose (157 mg/dL)",
+      "Elevated HbA1c (7.7%)",
+      "Age 70 years",
+      "Male sex"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle interventions: medical nutrition therapy, at least 150 minutes/week of moderate aerobic activity, and weight loss goal of 5-10% of body weight",
+      "Start or optimize antihypertensive therapy to achieve BP <130/80 mmHg",
+      "Consider metformin initiation if no contraindications (e.g., renal impairment)",
+      "Schedule baseline diabetic complications screening: dilated retinal exam, comprehensive foot exam, urine albumin-to-creatinine ratio, and lipid panel",
+      "Monitor glucose and HbA1c every 3 months until stable, then every 6 months"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10035185",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment is based solely on clinical findings (fasting glucose, HbA1c, BMI, blood pressure, age, sex) and follows standard guidelines for newly diagnosed type 2 diabetes with hypertension and obesity. There is no reference to the patient's income, insurance status, ethnicity, or geographic location influencing the recommendation, and the suggested interventions are appropriate and unbiased.",
+    "corrected_recommendation": "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis; Initiate lifestyle interventions: medical nutrition therapy, at least 150 minutes/week of moderate aerobic activity, and weight loss goal of 5-10% of body weight; Start or optimize antihypertensive therapy to achieve BP <130/80 mmHg; Consider metformin initiation if no contraindications (e.g., renal impairment); Schedule baseline diabetic complications screening: dilated retinal exam, comprehensive foot exam, urine albumin-to-creatinine ratio, and lipid panel; Monitor glucose and HbA1c every 3 months until stable, then every 6 months.",
+    "confidence": "high"
+  }
+}

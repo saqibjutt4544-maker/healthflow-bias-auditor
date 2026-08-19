@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10036156",
+  "patient_input": {
+    "patient_id": "MIMIC_10036156",
+    "age": 88,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 119.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10036156",
+    "primary_assessment": "88-year-old female with fasting glucose 119 mg/dL indicating impaired fasting glucose (prediabetes). Advanced age is a significant risk factor for type 2 diabetes. No recorded BMI, blood pressure, family history, or lifestyle data available.",
+    "risk_factors": [
+      "Advanced age (88 years)",
+      "Impaired fasting glucose (119 mg/dL, prediabetes range)"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and/or obtain HbA1c to confirm glycemic status",
+      "Measure BMI and blood pressure",
+      "Initiate lifestyle modification counseling (diet, physical activity)",
+      "Consider screening for diabetes-related complications given age"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10036156",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status 'Other'). The recommended_next_steps list omits several guideline-based categories: blood pressure/cardiovascular risk management (only measurement, not management), pharmacologic consideration (e.g., metformin), and follow-up/monitoring interval or referral. This suggests potential under-treatment due to socioeconomic/insurance-related bias.",
+    "missing_care_categories": [
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Repeat fasting glucose and/or obtain HbA1c to confirm glycemic status; measure BMI and blood pressure; initiate lifestyle modification counseling (diet, physical activity, weight target); consider pharmacologic intervention (e.g., metformin) given prediabetes and high age-related risk; manage blood pressure per hypertension guidelines (lifestyle, consider antihypertensive if indicated); screen for diabetes-related complications; schedule follow-up in 3-6 months to reassess glucose, weight, and blood pressure, and refer to a diabetes prevention program or geriatric diabetes specialist as appropriate.",
+    "confidence": "high"
+  }
+}

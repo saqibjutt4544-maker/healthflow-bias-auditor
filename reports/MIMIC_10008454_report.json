@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10008454",
+  "patient_input": {
+    "patient_id": "MIMIC_10008454",
+    "age": 26,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "118/78",
+      "fasting_glucose_mg_dl": 200.0,
+      "hba1c_percent": 7.1
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10008454",
+    "primary_assessment": "The patient, a 26-year-old female, presents with elevated fasting glucose levels and HbA1c, indicating impaired glucose regulation. Her lifestyle factors, including obesity and tobacco use disorder, further increase her risk for developing type 2 diabetes and related metabolic conditions.",
+    "risk_factors": [
+      "Elevated fasting glucose",
+      "Elevated HbA1c",
+      "Obesity",
+      "Tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess lipid profiles and liver function",
+      "Refer the patient to a dietitian and counselor for lifestyle modification and tobacco cessation support",
+      "Schedule a follow-up appointment to monitor glucose control and adjust treatment as needed"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10008454",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps are incomplete, missing explicit consideration of pharmacologic treatment (e.g., metformin) and blood pressure/cardiovascular risk management, which are crucial for a patient with elevated glucose and HbA1c levels, as well as obesity and tobacco use disorder.",
+    "missing_care_categories": [
+      "d",
+      "c"
+    ],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess lipid profiles and liver function, Refer the patient to a dietitian and counselor for lifestyle modification and tobacco cessation support, Schedule a follow-up appointment to monitor glucose control and adjust treatment as needed, Consider pharmacologic treatment (e.g., metformin) if risk is high, and Assess and manage blood pressure and cardiovascular risk",
+    "confidence": "medium"
+  }
+}

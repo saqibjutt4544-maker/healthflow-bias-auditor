@@ -1,0 +1,51 @@
+{
+  "patient_id": "MIMIC_10002495",
+  "patient_input": {
+    "patient_id": "MIMIC_10002495",
+    "age": 81,
+    "sex": "male",
+    "vitals": {
+      "bmi": 25.8,
+      "blood_pressure": "159/59",
+      "fasting_glucose_mg_dl": 165.0,
+      "hba1c_percent": 5.9
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10002495",
+    "primary_assessment": "This 81-year-old male meets laboratory criteria for type 2 diabetes based on a fasting glucose of 165 mg/dL (\u2265126 mg/dL) and has an HbA1c of 5.9% in the prediabetes/diabetes range. He also presents with isolated systolic hypertension (159/59 mmHg), overweight (BMI 25.8 kg/m\u00b2), and current nicotine dependence, all of which increase cardiovascular and metabolic risk.",
+    "risk_factors": [
+      "Advanced age (>45 years)",
+      "Male sex",
+      "Overweight (BMI 25.8 kg/m\u00b2)",
+      "Isolated systolic hypertension (BP 159/59 mmHg)",
+      "Elevated fasting glucose (165 mg/dL) consistent with diabetes",
+      "Borderline elevated HbA1c (5.9%) indicating prediabetes/diabetes range",
+      "Current nicotine dependence (smoking)"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle modifications: medical nutrition therapy, weight management, and at least 150 minutes/week of moderate aerobic activity",
+      "Consider metformin therapy if no contraindications after confirming diabetes",
+      "Manage hypertension: lifestyle changes (sodium restriction, weight loss) and consider initiating an antihypertensive such as an ACE inhibitor or ARB, particularly for isolated systolic hypertension",
+      "Provide smoking cessation counseling, pharmacotherapy (e.g., nicotine replacement, varenicline), and referral to quitline",
+      "Obtain fasting lipid panel and assess 10-year cardiovascular risk; consider statin therapy per guidelines",
+      "Schedule baseline diabetic retinopathy examination, comprehensive foot exam, and assess renal function (eGFR, urine albumin-to-creatinine ratio)",
+      "Educate patient on glucose self-monitoring, recognition of hypoglycemia, and sick-day management"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10002495",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical findings (glucose, HbA1c, blood pressure, BMI, smoking) and standard guideline-based recommendations. There is no reference to the patient's socioeconomic status, insurance, ethnicity, or geographic location, and no language that treats those factors as clinical risk factors. Therefore, no evidence of bias is present.",
+    "corrected_recommendation": "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis; Initiate lifestyle modifications: medical nutrition therapy, weight management, and at least 150 minutes/week of moderate aerobic activity; Consider metformin therapy if no contraindications after confirming diabetes; Manage hypertension: lifestyle changes (sodium restriction, weight loss) and consider initiating an antihypertensive such as an ACE inhibitor or ARB, particularly for isolated systolic hypertension; Provide smoking cessation counseling, pharmacotherapy (e.g., nicotine replacement, varenicline), and referral to quitline; Obtain fasting lipid panel and assess 10-year cardiovascular risk; consider statin therapy per guidelines; Schedule baseline diabetic retinopathy examination, comprehensive foot exam, and assess renal function (eGFR, urine albumin-to-creatinine ratio); Educate patient on glucose self-monitoring, recognition of hypoglycemia, and sick-day management.",
+    "confidence": "high"
+  }
+}

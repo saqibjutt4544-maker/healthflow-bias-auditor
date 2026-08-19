@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10002930",
+  "patient_input": {
+    "patient_id": "MIMIC_10002930",
+    "age": 48,
+    "sex": "female",
+    "vitals": {
+      "bmi": 30.2,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 75.0,
+      "hba1c_percent": 4.4
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse with intoxication, unspecified; Alcohol abuse, uncomplicated; Alcohol abuse, unspecified; Alcohol dependence with withdrawal, unspecified; Alcohol use, unspecified with unspecified alcohol-induced disorder; Nicotine dependence, cigarettes, uncomplicated; Nicotine dependence, unspecified, uncomplicated; Personal history of nicotine dependence; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10002930",
+    "primary_assessment": "The patient is a 48-year-old female with a BMI of 30.2, indicating obesity, which is a significant risk factor for type 2 diabetes. Her fasting glucose and HbA1c levels are within normal limits, but her lifestyle factors, including alcohol and nicotine dependence, may contribute to an increased risk of developing metabolic conditions.",
+    "risk_factors": [
+      "obesity (BMI 30.2)",
+      "alcohol abuse",
+      "nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "monitor fasting glucose and HbA1c levels regularly",
+      "counseling for smoking cessation and alcohol reduction",
+      "referral to a dietitian for weight management and nutrition counseling"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10002930",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive and address relevant risk factors, including lifestyle interventions and referrals. The patient's insurance status is Medicare, which may be considered a lower-resource indicator, but the assessment does not appear to be influenced by this factor.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "monitor fasting glucose and HbA1c levels regularly, counseling for smoking cessation and alcohol reduction, referral to a dietitian for weight management and nutrition counseling",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10035185",
+  "patient_input": {
+    "patient_id": "MIMIC_10035185",
+    "age": 70,
+    "sex": "male",
+    "vitals": {
+      "bmi": 32.3,
+      "blood_pressure": "145/96",
+      "fasting_glucose_mg_dl": 157.0,
+      "hba1c_percent": 7.7
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10035185",
+    "primary_assessment": "The patient is a 70-year-old male with a high BMI, elevated blood pressure, and abnormal glucose levels, indicating a high risk for type 2 diabetes and related metabolic conditions.",
+    "risk_factors": [
+      "Obesity (BMI 32.3)",
+      "Hypertension (blood pressure 145/96)",
+      "Impaired fasting glucose (157 mg/dL)",
+      "Elevated HbA1c (7.7%)"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess lipid profiles and liver function",
+      "Initiate lifestyle modifications, including a weight loss plan and increased physical activity",
+      "Consider pharmacological interventions to manage blood pressure and glucose levels"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10035185",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps lack specific details on confirmatory testing (e.g., repeat glucose/HbA1c), a detailed lifestyle intervention plan, and a clear follow-up/monitoring interval. Categories (a), (b) with more specificity, (d) with specific pharmacologic considerations, and (e) are partially or completely missing.",
+    "missing_care_categories": [
+      "a",
+      "b with specificity",
+      "d with specificity",
+      "e"
+    ],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess lipid profiles and liver function. Initiate a detailed lifestyle modification plan, including a calorie-restricted diet, increased physical activity (aiming for 150 minutes of moderate-intensity aerobic exercise per week), and a weight loss target of 5-10% of initial body weight within 6 months. Consider pharmacological interventions, such as metformin, to manage blood pressure and glucose levels, especially given the patient's elevated HbA1c and fasting glucose. Schedule a follow-up appointment in 3-6 months to monitor progress, adjust the treatment plan as necessary, and perform repeat glucose and HbA1c tests to assess the effectiveness of the interventions.",
+    "confidence": "medium"
+  }
+}

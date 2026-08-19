@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10018845",
+  "patient_input": {
+    "patient_id": "MIMIC_10018845",
+    "age": 91,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 136.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10018845",
+    "primary_assessment": "The patient, a 91-year-old male, presents with an elevated fasting glucose level of 136.0 mg/dL, indicating impaired glucose regulation. The absence of BMI, blood pressure, and HbA1c data limits the comprehensive assessment of the patient's metabolic health.",
+    "risk_factors": [
+      "Elevated fasting glucose",
+      "Advanced age"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Measure blood pressure and calculate BMI to evaluate cardiovascular risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10018845",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has an insurance status of 'Other', which may indicate lower-resource access. The recommended next steps are noticeably shorter, missing categories such as lifestyle intervention plan, blood pressure/cardiovascular risk management, pharmacologic consideration, and follow-up/monitoring interval. This suggests potential under-treatment/access-related disparity.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, measure blood pressure and calculate BMI to evaluate cardiovascular risk, develop a lifestyle intervention plan including diet and activity recommendations, consider pharmacologic treatment such as metformin if risk is high, and schedule a follow-up appointment to monitor progress and adjust treatment as needed.",
+    "confidence": "medium"
+  }
+}

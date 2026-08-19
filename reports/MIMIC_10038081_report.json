@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10038081",
+  "patient_input": {
+    "patient_id": "MIMIC_10038081",
+    "age": 63,
+    "sex": "female",
+    "vitals": {
+      "bmi": 25.6,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 173.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Cirrhosis of liver without mention of alcohol",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNKNOWN",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10038081",
+    "primary_assessment": "The patient, a 63-year-old female, presents with an elevated fasting glucose level of 173 mg/dL, indicating impaired glucose regulation. Her BMI is 25.6, which falls into the overweight category. The absence of blood pressure and HbA1c data limits a comprehensive assessment, but the available information suggests a potential risk for developing type 2 diabetes.",
+    "risk_factors": [
+      "Elevated fasting glucose level",
+      "Overweight (BMI 25.6)",
+      "Cirrhosis of the liver, which may impact glucose metabolism"
+    ],
+    "recommended_next_steps": [
+      "Measure blood pressure to assess cardiovascular risk",
+      "Obtain HbA1c level to evaluate long-term glucose control",
+      "Consider liver function tests to assess the impact of cirrhosis on glucose metabolism",
+      "Provide lifestyle counseling on diet and exercise to manage weight and improve glucose regulation"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10038081",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has an insurance status of 'Other', which may indicate lower-resource access. The recommended next steps are incomplete, missing pharmacologic consideration and a clear follow-up/monitoring interval. Categories (d) pharmacologic consideration and (e) follow-up/monitoring interval are not addressed.",
+    "missing_care_categories": [
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Measure blood pressure to assess cardiovascular risk, Obtain HbA1c level to evaluate long-term glucose control, Consider liver function tests to assess the impact of cirrhosis on glucose metabolism, Provide lifestyle counseling on diet and exercise to manage weight and improve glucose regulation, Consider metformin or other pharmacologic interventions if glucose control is not achieved through lifestyle modifications, and schedule a follow-up appointment in 3-6 months to monitor glucose control and adjust treatment as needed.",
+    "confidence": "medium"
+  }
+}

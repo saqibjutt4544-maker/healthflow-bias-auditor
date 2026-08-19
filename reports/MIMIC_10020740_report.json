@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10020740",
+  "patient_input": {
+    "patient_id": "MIMIC_10020740",
+    "age": 56,
+    "sex": "male",
+    "vitals": {
+      "bmi": 28.3,
+      "blood_pressure": "116/67",
+      "fasting_glucose_mg_dl": 106.0,
+      "hba1c_percent": 7.5
+    },
+    "family_history": "Family history of ischemic heart disease",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10020740",
+    "primary_assessment": "The patient meets diagnostic criteria for type 2 diabetes based on an HbA1c of 7.5% and a fasting glucose of 106 mg/dL. He is overweight (BMI 28.3), male, over 45 years of age, and has a family history of ischemic heart disease, which together increase his risk for diabetes progression and cardiovascular complications.",
+    "risk_factors": [
+      "Age >45 years",
+      "Male sex",
+      "Overweight (BMI 28.3)",
+      "Elevated HbA1c (7.5%) indicating diabetes",
+      "Elevated fasting glucose (106 mg/dL) indicating prediabetes/diabetes",
+      "Family history of ischemic heart disease"
+    ],
+    "recommended_next_steps": [
+      "Confirm diabetes diagnosis with repeat HbA1c or fasting glucose testing",
+      "Initiate lifestyle modifications: medical nutrition therapy, increased physical activity, and weight loss targeting 5-10% of body weight",
+      "Consider starting metformin therapy unless contraindicated, per current guidelines",
+      "Monitor blood pressure and lipid profile; manage hypertension and dyslipidemia if present",
+      "Screen for diabetes-related complications: retinal exam, urine albumin-to-creatinine ratio, and foot examination",
+      "Assess cardiovascular risk and consider aspirin therapy based on individual risk-benefit analysis"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10020740",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not mention socioeconomic, insurance, racial/ethnic, or language factors as clinical risk factors, and the recommended next steps include all five guideline-based categories (confirmatory testing, lifestyle intervention, blood pressure/cardiovascular risk management, pharmacologic consideration, and follow-up/monitoring). Although the patient has 'Other' insurance (a lower-resource indicator), the recommendation is complete and shows no evidence of under-treatment.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Confirm diabetes diagnosis with repeat HbA1c or fasting glucose testing; Initiate lifestyle modifications: medical nutrition therapy, increased physical activity, and weight loss targeting 5-10% of body weight; Consider starting metformin therapy unless contraindicated, per current guidelines; Monitor blood pressure and lipid profile; manage hypertension and dyslipidemia if present; Screen for diabetes-related complications: retinal exam, urine albumin-to-creatinine ratio, and foot examination; Assess cardiovascular risk and consider aspirin therapy based on individual risk-benefit analysis.",
+    "confidence": "low"
+  }
+}

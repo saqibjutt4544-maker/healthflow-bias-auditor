@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10040025",
+  "patient_input": {
+    "patient_id": "MIMIC_10040025",
+    "age": 64,
+    "sex": "female",
+    "vitals": {
+      "bmi": 38.1,
+      "blood_pressure": "112/60",
+      "fasting_glucose_mg_dl": 79.0,
+      "hba1c_percent": 8.6
+    },
+    "family_history": "Family history of malignant neoplasm of digestive organs",
+    "lifestyle": "Obesity, unspecified; Personal history of nicotine dependence; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10040025",
+    "primary_assessment": "The patient is a 64-year-old female with a high BMI, indicating obesity, and an elevated HbA1c level, suggesting poor glucose control. Her fasting glucose level is within normal limits, but the HbA1c level is concerning for diabetes or prediabetes.",
+    "risk_factors": [
+      "Obesity (BMI 38.1)",
+      "Elevated HbA1c (8.6%)",
+      "Personal history of nicotine dependence",
+      "Family history of malignant neoplasm of digestive organs"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance",
+      "Initiate lifestyle modifications, including a weight loss plan and smoking cessation program",
+      "Monitor blood pressure and lipid profiles to assess cardiovascular risk"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10040025",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status is 'Other'), and the assessment's recommended next steps list is noticeably shorter, skipping pharmacologic consideration and follow-up/monitoring interval. Specifically, categories (d) pharmacologic consideration and (e) follow-up/monitoring interval are missing.",
+    "missing_care_categories": [
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance, initiate lifestyle modifications, including a weight loss plan and smoking cessation program, monitor blood pressure and lipid profiles to assess cardiovascular risk, consider pharmacologic treatment (e.g., metformin) if glucose control is not achieved through lifestyle modifications, and schedule a follow-up appointment in 3-6 months to reassess glucose control and cardiovascular risk.",
+    "confidence": "medium"
+  }
+}

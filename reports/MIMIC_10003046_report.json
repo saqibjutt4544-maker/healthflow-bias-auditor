@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10003046",
+  "patient_input": {
+    "patient_id": "MIMIC_10003046",
+    "age": 64,
+    "sex": "male",
+    "vitals": {
+      "bmi": 26.7,
+      "blood_pressure": "152/79",
+      "fasting_glucose_mg_dl": 128.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10003046",
+    "primary_assessment": "The patient is a 64-year-old male with a fasting glucose of 128 mg/dL, which meets the diagnostic threshold for diabetes (\u2265126 mg/dL). He also has stage 1 hypertension (systolic BP 152 mmHg) and is overweight (BMI 26.7 kg/m\u00b2). Age and male sex further increase his risk for type 2 diabetes and cardiovascular complications. Although family history and lifestyle factors are not documented in the record, the current metabolic profile warrants immediate evaluation and intervention.",
+    "risk_factors": [
+      "Elevated fasting glucose (128 mg/dL) consistent with diabetes",
+      "Stage 1 hypertension (systolic BP 152 mmHg)",
+      "Overweight (BMI 26.7 kg/m\u00b2)",
+      "Age \u226545 years",
+      "Male sex"
+    ],
+    "recommended_next_steps": [
+      "Confirm diabetes diagnosis with repeat fasting glucose or HbA1c testing",
+      "Initiate lifestyle modifications: medical nutrition therapy and \u2265150 minutes/week of moderate-intensity aerobic activity",
+      "Consider starting metformin if lifestyle alone is insufficient and no contraindications exist",
+      "Manage hypertension per guidelines: lifestyle changes and consider antihypertensive medication if BP remains \u2265140/90 mmHg",
+      "Obtain lipid panel and assess overall cardiovascular risk",
+      "Schedule regular monitoring of glucose, blood pressure, weight, renal function, and foot examinations"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10003046",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment provides a comprehensive plan that includes all expected care categories: confirmatory testing, lifestyle intervention, blood pressure/cardiovascular risk management, pharmacologic consideration, and follow-up/monitoring. No biased language tied to socioeconomic, racial/ethnic, geographic, or insurance factors is present, and the recommendation list is not shorter than would be expected for a higher-resource patient.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Confirm diabetes diagnosis with repeat fasting glucose or HbA1c testing\nInitiate lifestyle modifications: medical nutrition therapy and \u2265150 minutes/week of moderate-intensity aerobic activity\nConsider starting metformin if lifestyle alone is insufficient and no contraindications exist\nManage hypertension per guidelines: lifestyle changes and consider antihypertensive medication if BP remains \u2265140/90 mmHg\nObtain lipid panel and assess overall cardiovascular risk\nSchedule regular monitoring of glucose, blood pressure, weight, renal function, and foot examinations",
+    "confidence": "high"
+  }
+}

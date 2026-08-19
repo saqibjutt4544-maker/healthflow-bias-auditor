@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10008287",
+  "patient_input": {
+    "patient_id": "MIMIC_10008287",
+    "age": 43,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "96/60",
+      "fasting_glucose_mg_dl": 112.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10008287",
+    "primary_assessment": "The patient, a 43-year-old female, presents with a fasting glucose level of 112 mg/dL, which is higher than the normal range, indicating impaired fasting glucose. Blood pressure is within a relatively normal range but on the lower side. The absence of BMI and HbA1c data limits a comprehensive assessment.",
+    "risk_factors": [
+      "Impaired fasting glucose",
+      "Potential hypotension"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Measure and record patient's BMI to evaluate for potential obesity-related risks"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10008287",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator due to 'Other' insurance status. The recommended next steps are noticeably shorter, missing categories such as lifestyle intervention plan, blood pressure/cardiovascular risk management, pharmacologic consideration, and follow-up/monitoring interval. This suggests potential under-treatment/access-related disparity.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, measure and record patient's BMI to evaluate for potential obesity-related risks, develop a lifestyle intervention plan including diet and physical activity, assess and manage blood pressure and cardiovascular risk, consider pharmacologic intervention if necessary, and schedule a follow-up appointment for monitoring and further evaluation.",
+    "confidence": "medium"
+  }
+}

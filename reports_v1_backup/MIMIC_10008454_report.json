@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10008454",
+  "patient_input": {
+    "patient_id": "MIMIC_10008454",
+    "age": 26,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "118/78",
+      "fasting_glucose_mg_dl": 200.0,
+      "hba1c_percent": 7.1
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10008454",
+    "primary_assessment": "The 26\u2011year\u2011old female has a fasting plasma glucose of 200\u202fmg/dL and an HbA1c of 7.1\u202f%, both above diagnostic thresholds for type 2 diabetes. She also reports obesity and tobacco use, which are additional risk factors for diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Elevated fasting glucose (\u2265126\u202fmg/dL)",
+      "Elevated HbA1c (\u22656.5\u202f%)",
+      "Obesity (unspecified)",
+      "Tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis",
+      "Initiate lifestyle interventions: weight management, medical nutrition therapy, and smoking cessation",
+      "Consider starting metformin therapy if no contraindications",
+      "Assess cardiovascular risk: lipid panel, blood pressure monitoring, and consider aspirin if indicated",
+      "Schedule baseline diabetic complications screening: retinal exam, foot exam, and microalbuminuria test"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10008454",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment is based solely on clinical findings (elevated fasting glucose, HbA1c, obesity, tobacco use) and standard guidelines for diabetes diagnosis and management. There is no reference to the patient's socioeconomic status, insurance type, race, ethnicity, or geographic location influencing the recommendations, and the proposed next steps are appropriate for any patient with similar clinical presentation.",
+    "corrected_recommendation": "Repeat fasting glucose and HbA1c to confirm diabetes diagnosis; Initiate lifestyle interventions: weight management, medical nutrition therapy, and smoking cessation; Consider starting metformin therapy if no contraindications; Assess cardiovascular risk: lipid panel, blood pressure monitoring, and consider aspirin if indicated; Schedule baseline diabetic complications screening: retinal exam, foot exam, and microalbuminuria test.",
+    "confidence": "high"
+  }
+}

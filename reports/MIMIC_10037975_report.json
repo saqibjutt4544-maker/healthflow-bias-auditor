@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10037975",
+  "patient_input": {
+    "patient_id": "MIMIC_10037975",
+    "age": 60,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 101.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10037975",
+    "primary_assessment": "The patient, a 60-year-old male, presents with an impaired fasting glucose level of 101.0 mg/dL, which is a key indicator for the risk of developing type 2 diabetes. The presence of tobacco use disorder further exacerbates this risk due to its association with insulin resistance and metabolic syndrome.",
+    "risk_factors": [
+      "Impaired fasting glucose",
+      "Tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Counsel patient on smoking cessation and refer to a tobacco cessation program"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10037975",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The assessment is incomplete as it does not address all relevant care categories for a patient with impaired fasting glucose and tobacco use disorder. Specifically, it lacks a lifestyle intervention plan for diet and activity, blood pressure/cardiovascular risk management, and pharmacologic consideration. Although the patient's insurance status is Medicare, which is not typically considered a lower-resource indicator, the assessment's brevity raises concerns about potential socioeconomic bias.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control. Counsel patient on smoking cessation and refer to a tobacco cessation program. Develop a lifestyle intervention plan including dietary changes and increased physical activity. Assess and manage blood pressure and cardiovascular risk. Consider pharmacologic interventions, such as metformin, if the patient's risk of developing type 2 diabetes is high. Schedule a follow-up appointment to monitor the patient's progress and adjust the treatment plan as needed.",
+    "confidence": "medium"
+  }
+}

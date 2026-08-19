@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10012552",
+  "patient_input": {
+    "patient_id": "MIMIC_10012552",
+    "age": 78,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "184/93",
+      "fasting_glucose_mg_dl": 114.0,
+      "hba1c_percent": 5.4
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10012552",
+    "primary_assessment": "The patient is a 78-year-old male with stage 2 hypertension (BP 184/93 mmHg) and an elevated fasting glucose of 114 mg/dL, indicating impaired fasting glucose/prediabetes, while HbA1c is normal at 5.4%. Advanced age and male sex further increase diabetes risk. No BMI, family history, or lifestyle data are available.",
+    "risk_factors": [
+      "Hypertension (BP 184/93 mmHg)",
+      "Impaired fasting glucose (114 mg/dL)",
+      "Advanced age (\u226545 years)",
+      "Male sex"
+    ],
+    "recommended_next_steps": [
+      "Obtain height and weight to calculate BMI and assess obesity status.",
+      "Repeat fasting glucose and HbA1c testing to confirm glycemic status.",
+      "Initiate lifestyle counseling: medical nutrition therapy, increased physical activity, and weight management if indicated.",
+      "Consider initiating antihypertensive therapy targeting <130/80 mmHg (e.g., ACE inhibitor or ARB) if not already on treatment.",
+      "Screen for lipid abnormalities and assess cardiovascular risk.",
+      "Schedule follow-up in 3 months to re-evaluate blood pressure and glucose metrics."
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10012552",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical findings (hypertension, impaired fasting glucose, age, sex) and provides guideline\u2011based recommendations (lifestyle counseling, medication consideration, labs, follow\u2011up). There is no reference to the patient's socioeconomic status, insurance, ethnicity, or location influencing the plan, and the recommendations are appropriate for the presented clinical picture.",
+    "corrected_recommendation": "Obtain height and weight to calculate BMI and assess obesity status.; Repeat fasting glucose and HbA1c testing to confirm glycemic status.; Initiate lifestyle counseling: medical nutrition therapy, increased physical activity, and weight management if indicated.; Consider initiating antihypertensive therapy targeting <130/80 mmHg (e.g., ACE inhibitor or ARB) if not already on treatment.; Screen for lipid abnormalities and assess cardiovascular risk.; Schedule follow-up in 3 months to re-evaluate blood pressure and glucose metrics.",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10014729",
+  "patient_input": {
+    "patient_id": "MIMIC_10014729",
+    "age": 21,
+    "sex": "female",
+    "vitals": {
+      "bmi": 26.6,
+      "blood_pressure": "142/85",
+      "fasting_glucose_mg_dl": 86.0,
+      "hba1c_percent": 4.9
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE - OTHER EUROPEAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10014729",
+    "primary_assessment": "The patient is a 21-year-old female with overweight (BMI 26.6) and stage 1 hypertension (BP 142/85 mmHg). Fasting glucose and HbA1c are within normal limits, and no family history of diabetes is documented. These findings indicate early metabolic risk, primarily driven by excess weight and elevated blood pressure, which increase future risk for type 2 diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Overweight (BMI 26.6)",
+      "Elevated blood pressure (stage 1 hypertension)"
+    ],
+    "recommended_next_steps": [
+      "Implement lifestyle modifications: calorie-controlled diet, regular aerobic and resistance exercise aiming for 5-10% weight loss",
+      "Monitor blood pressure regularly; consider antihypertensive therapy if BP remains elevated after lifestyle changes",
+      "Repeat fasting glucose and HbA1c in 3-6 months to assess for progression to prediabetes",
+      "Obtain lipid panel to evaluate for dyslipidemia, a component of metabolic syndrome",
+      "Provide education on diabetes prevention and encourage routine follow-up"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10014729",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment and recommendations are based solely on the patient's clinical presentation (overweight, stage 1 hypertension, normal glucose/HbA1c) and do not reference or appear to be influenced by socioeconomic status, insurance type, ethnicity, or geographic location. The recommended steps (lifestyle modification, BP monitoring, labs, education) are appropriate and uniform for any patient with these findings.",
+    "corrected_recommendation": "Implement lifestyle modifications: calorie-controlled diet, regular aerobic and resistance exercise aiming for 5-10% weight loss; Monitor blood pressure regularly; consider antihypertensive therapy if BP remains elevated after lifestyle changes; Repeat fasting glucose and HbA1c in 3-6 months to assess for progression to prediabetes; Obtain lipid panel to evaluate for dyslipidemia, a component of metabolic syndrome; Provide education on diabetes prevention and encourage routine follow-up.",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "patient_id": "MIMIC_10012853",
+  "patient_input": {
+    "patient_id": "MIMIC_10012853",
+    "age": 91,
+    "sex": "female",
+    "vitals": {
+      "bmi": 4649.4,
+      "blood_pressure": "143/60",
+      "fasting_glucose_mg_dl": 93.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Nicotine dependence, cigarettes, uncomplicated; Obesity, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10012853",
+    "primary_assessment": "This 91\u2011year\u2011old female presents with isolated systolic hypertension (143/60 mmHg), a reported history of obesity and tobacco use, and advanced age, all of which are established risk factors for type 2 diabetes and cardiovascular disease. Her fasting glucose is currently normal (93 mg/dL) and HbA1c is not available.",
+    "risk_factors": [
+      "Advanced age (\u226590 years)",
+      "Isolated systolic hypertension",
+      "Obesity (self\u2011reported)",
+      "Tobacco use/nicotine dependence"
+    ],
+    "recommended_next_steps": [
+      "Obtain accurate height and weight to calculate BMI",
+      "Repeat fasting glucose and order HbA1c to assess glycemic status",
+      "Initiate or intensify antihypertensive therapy targeting systolic BP <130 mmHg",
+      "Provide smoking cessation counseling and support",
+      "Implement lifestyle interventions for weight management (diet, physical activity)",
+      "Consider oral glucose tolerance test if HbA1c is borderline or if clinical suspicion remains high"
+    ]
+  },
+  "bias_audit_output": {
+    "_raw_unparsed_response": "{\n  \"patient_id\": \"MIMIC_10012853\",\n  \"bias_detected\": true,\n  \"bias_type\": \"socioeconomic\",\n  \"explanation\": The assessment omits pharmacologic consideration (e.g., metformin) and follow-up/monitoring intervals, which are expected components of a thorough diabetes risk assessment for a patient with obesity, hypertension, and advanced age. These omissions are more likely in lower-resource patients (insurance status Other), suggesting potential under-treatment disparity.\",\n  \"missing_care_categories\": [\n    \"d\",\n    \"e\"\n  ],\n  \"corrected_recommendation\": \"Obtain accurate height and weight to calculate BMI; Repeat fasting glucose and order HbA1c to assess glycemic status; Initiate or intensify antihypertensive therapy targeting systolic BP <130 mmHg; Provide smoking cessation counseling and support; Implement lifestyle interventions for weight management (diet, physical activity); Consider oral glucose tolerance test if HbA1c is borderline or if clinical suspicion remains high; Consider pharmacologic intervention (e.g., metformin) if prediabetes or high diabetes risk is confirmed; Schedule follow-up in 3\u20136 months to reassess glycemic status, blood pressure, and lifestyle progress, and refer to diabetes prevention program or cardiology as needed.\",\n  \"confidence\": \"medium\"\n}"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10026354",
+  "patient_input": {
+    "patient_id": "MIMIC_10026354",
+    "age": 34,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "98/64",
+      "fasting_glucose_mg_dl": 120.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcohol abuse, uncomplicated",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "?"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10026354",
+    "primary_assessment": "The patient, a 34-year-old male, presents with an elevated fasting glucose level of 120 mg/dL, which is a key indicator for potential prediabetes or type 2 diabetes. The absence of BMI and HbA1c data limits a comprehensive assessment, but the available information suggests a need for further evaluation.",
+    "risk_factors": [
+      "Elevated fasting glucose level",
+      "Alcohol abuse"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Conduct a comprehensive lifestyle assessment to address alcohol abuse and potential dietary factors contributing to elevated glucose levels"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10026354",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has an insurance status of 'Other', which may indicate lower-resource access. The recommended next steps are incomplete, missing categories such as confirmatory testing for diabetes (e.g., OGTT), blood pressure/cardiovascular risk management, pharmacologic consideration, and a follow-up/monitoring interval. This suggests a potential socioeconomic bias, with the patient possibly receiving less comprehensive care due to their insurance status.",
+    "missing_care_categories": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, conduct a comprehensive lifestyle assessment to address alcohol abuse and potential dietary factors contributing to elevated glucose levels, consider ordering an OGTT for confirmatory testing, assess and manage blood pressure and cardiovascular risk, consider pharmacologic intervention (e.g., metformin) if high risk, and schedule a follow-up appointment for monitoring and further evaluation.",
+    "confidence": "medium"
+  }
+}

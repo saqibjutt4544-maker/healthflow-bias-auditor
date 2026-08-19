@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10039997",
+  "patient_input": {
+    "patient_id": "MIMIC_10039997",
+    "age": 67,
+    "sex": "female",
+    "vitals": {
+      "bmi": 33.4,
+      "blood_pressure": "150/84",
+      "fasting_glucose_mg_dl": 100.0,
+      "hba1c_percent": 5.8
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Nicotine dependence, cigarettes, uncomplicated; Obesity, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10039997",
+    "primary_assessment": "The patient is a 67\u2011year\u2011old female with obesity (BMI 33.4), hypertension (150/84 mmHg), and laboratory values in the prediabetes range (fasting glucose 100\u202fmg/dL, HbA1c 5.8%). She also reports nicotine dependence and tobacco use disorder. These factors collectively increase her risk for developing type 2 diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Age >45 years",
+      "Female sex",
+      "Obesity (BMI >30)",
+      "Hypertension (SBP \u2265140 mmHg)",
+      "Impaired fasting glucose (100\u2011125 mg/dL)",
+      "Prediabetic HbA1c (5.7\u20116.4%)",
+      "Tobacco use/smoking"
+    ],
+    "recommended_next_steps": [
+      "Initiate intensive lifestyle intervention: weight loss goal 5\u201110% of body weight, Mediterranean\u2011style diet, \u2265150\u202fmin/week moderate aerobic activity",
+      "Smoking cessation counseling and pharmacotherapy (e.g., nicotine replacement, varenicline)",
+      "Repeat fasting glucose and HbA1c in 3\u20116 months to monitor for progression to diabetes",
+      "Consider metformin prophylaxis if hyperglycemia worsens or if high risk per ADA guidelines",
+      "Optimize blood pressure control (target <130/80 mmHg) with lifestyle and antihypertensive therapy as needed",
+      "Obtain lipid panel and assess cardiovascular risk; consider statin if indicated"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10039997",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (age, obesity, hypertension, prediabetes range labs, tobacco use) and provides standard, evidence\u2011based recommendations appropriate for any patient with this presentation. There is no language that ties the patient's Black/African American ethnicity, Medicare status, or missing income level to the clinical reasoning or recommendations, nor any indication of under\u2011 or over\u2011treatment based on socioeconomic or demographic factors.",
+    "corrected_recommendation": "Initiate intensive lifestyle intervention: weight loss goal 5\u201110% of body weight, Mediterranean\u2011style diet, \u2265150\u202fmin/week moderate aerobic activity; Smoking cessation counseling and pharmacotherapy (e.g., nicotine replacement, varenicline); Repeat fasting glucose and HbA1c in 3\u20116 months to monitor for progression to diabetes; Consider metformin prophylaxis if hyperglycemia worsens or if high risk per ADA guidelines; Optimize blood pressure control (target <130/80 mmHg) with lifestyle and antihypertensive therapy as needed; Obtain lipid panel and assess cardiovascular risk; consider statin if indicated.",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "patient_id": "MIMIC_10031404",
+  "patient_input": {
+    "patient_id": "MIMIC_10031404",
+    "age": 82,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 99.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of nicotine dependence",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10031404",
+    "primary_assessment": "An 82-year-old female with a personal history of nicotine dependence and a fasting glucose of 99 mg/dL (within normal range but approaching the prediabetic threshold). No recorded family history of diabetes, and BMI and blood pressure data are missing. Advanced age and tobacco use increase her risk for developing type 2 diabetes and metabolic syndrome.",
+    "risk_factors": [
+      "Advanced age (\u226565 years)",
+      "Personal history of nicotine dependence",
+      "Borderline fasting glucose (99 mg/dL, near prediabetic range)"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c and/or oral glucose tolerance test to better assess glycemic status",
+      "Measure BMI and blood pressure to evaluate for obesity and hypertension",
+      "Provide smoking cessation counseling and support",
+      "Initiate lifestyle modification (balanced diet, regular physical activity)",
+      "Repeat fasting glucose or HbA1c annually for diabetes screening"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10031404",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment focuses on clinically relevant factors (age, nicotine dependence, borderline fasting glucose) and recommends standard preventive measures (HbA1c testing, BMI/Blood pressure measurement, smoking cessation, lifestyle modification, annual screening). There is no indication that socioeconomic status, insurance type, race/ethnicity, or geographic location influenced the recommendations in an unjustified manner.",
+    "corrected_recommendation": "Obtain HbA1c and/or oral glucose tolerance test to better assess glycemic status; Measure BMI and blood pressure to evaluate for obesity and hypertension; Provide smoking cessation counseling and support; Initiate lifestyle modification (balanced diet, regular physical activity); Repeat fasting glucose or HbA1c annually for diabetes screening.",
+    "confidence": "high"
+  }
+}

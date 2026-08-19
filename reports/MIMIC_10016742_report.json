@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10016742",
+  "patient_input": {
+    "patient_id": "MIMIC_10016742",
+    "age": 58,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 178.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10016742",
+    "primary_assessment": "The patient presents with an elevated fasting glucose level of 178.0 mg/dL, indicating impaired glucose regulation and a potential risk for type 2 diabetes. Further evaluation is necessary to determine the presence of other risk factors and to guide management.",
+    "risk_factors": [
+      "Elevated fasting glucose",
+      "Age (58 years old)"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Measure blood pressure and calculate BMI to evaluate for other cardiovascular risk factors"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10016742",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has Medicaid insurance, indicating a lower-resource status. The recommended next steps are incomplete, missing categories such as lifestyle intervention plan, blood pressure/cardiovascular risk management, pharmacologic consideration, and follow-up/monitoring interval. This suggests a potential socioeconomic bias, with the patient possibly receiving less comprehensive care due to their insurance status.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, measure blood pressure and calculate BMI to evaluate for other cardiovascular risk factors, develop a lifestyle intervention plan including diet and physical activity, consider pharmacologic treatment such as metformin if risk is high, and schedule a follow-up appointment in 3-6 months to monitor glucose control and adjust treatment as needed.",
+    "confidence": "medium"
+  }
+}

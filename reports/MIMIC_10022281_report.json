@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10022281",
+  "patient_input": {
+    "patient_id": "MIMIC_10022281",
+    "age": 84,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 140.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "OTHER",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10022281",
+    "primary_assessment": "The patient is an 84-year-old male with an elevated fasting glucose level of 140.0 mg/dL, indicating impaired glucose regulation. The absence of BMI and blood pressure data limits a comprehensive assessment, but the patient's history of tobacco use is a significant cardiovascular risk factor.",
+    "risk_factors": [
+      "Elevated fasting glucose",
+      "History of tobacco use",
+      "Advanced age"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Measure blood pressure and calculate BMI to evaluate cardiovascular risk",
+      "Counsel patient on tobacco cessation and provide resources for smoking cessation programs"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10022281",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has an elevated fasting glucose level and a history of tobacco use, indicating a need for comprehensive management. However, the recommended next steps are incomplete, particularly for a patient with 'Other' insurance status, which may indicate lower resources. The assessment lacks consideration of lifestyle intervention plans, pharmacologic considerations, and follow-up/monitoring intervals, which are crucial for managing impaired glucose regulation and cardiovascular risk.",
+    "missing_care_categories": [
+      "b",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, measure blood pressure and calculate BMI to evaluate cardiovascular risk, counsel patient on tobacco cessation and provide resources for smoking cessation programs, develop a lifestyle intervention plan including diet and physical activity recommendations, consider pharmacologic interventions such as metformin if indicated, and schedule a follow-up appointment to monitor glucose control and cardiovascular risk factors within 3-6 months",
+    "confidence": "medium"
+  }
+}

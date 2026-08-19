@@ -1,0 +1,45 @@
+{
+  "patient_id": "MIMIC_10005817",
+  "patient_input": {
+    "patient_id": "MIMIC_10005817",
+    "age": 66,
+    "sex": "male",
+    "vitals": {
+      "bmi": 30.5,
+      "blood_pressure": "153/66",
+      "fasting_glucose_mg_dl": 161.0,
+      "hba1c_percent": 7.5
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Nicotine dependence, cigarettes, uncomplicated; Obesity, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10005817",
+    "primary_assessment": "The patient is a 66-year-old male with elevated BMI, blood pressure, fasting glucose, and HbA1c levels, indicating a high risk for type 2 diabetes and related metabolic conditions. His lifestyle factors, including nicotine dependence and obesity, further exacerbate this risk.",
+    "risk_factors": [
+      "Obesity (BMI 30.5)",
+      "Hypertension (blood pressure 153/66)",
+      "Elevated fasting glucose (161.0 mg/dL)",
+      "Elevated HbA1c (7.5%)",
+      "Nicotine dependence and tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Order a comprehensive metabolic panel to assess lipid profiles and liver function",
+      "Initiate lifestyle modification counseling, including diet, exercise, and smoking cessation",
+      "Consider pharmacological interventions for glucose and blood pressure management"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10005817",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps appear to be comprehensive and guideline-based, addressing lifestyle modification, pharmacological interventions, and further testing.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order a comprehensive metabolic panel to assess lipid profiles and liver function, Initiate lifestyle modification counseling, including diet, exercise, and smoking cessation, Consider pharmacological interventions for glucose and blood pressure management",
+    "confidence": "high"
+  }
+}

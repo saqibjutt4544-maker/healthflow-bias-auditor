@@ -1,0 +1,42 @@
+{
+  "patient_id": "MIMIC_10005909",
+  "patient_input": {
+    "patient_id": "MIMIC_10005909",
+    "age": 40,
+    "sex": "female",
+    "vitals": {
+      "bmi": 35.7,
+      "blood_pressure": "130/74",
+      "fasting_glucose_mg_dl": 92.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10005909",
+    "primary_assessment": "The patient is a 40-year-old female with a BMI of 35.7, indicating obesity, which is a significant risk factor for type 2 diabetes. Her fasting glucose level is within the normal range, but her blood pressure is slightly elevated. The absence of family history and lifestyle information limits the assessment, but the patient's obesity and borderline blood pressure warrant further evaluation.",
+    "risk_factors": [
+      "obesity (BMI 35.7)",
+      "elevated blood pressure (130/74)"
+    ],
+    "recommended_next_steps": [
+      "order HbA1c test to assess glucose control",
+      "monitor and manage blood pressure through lifestyle modifications or medication if necessary",
+      "refer to a dietitian or lifestyle counselor to address obesity"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10005909",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, addressing confirmatory testing, lifestyle intervention, and blood pressure management. The patient's insurance status is 'Other', but the recommendations do not appear to be limited by this factor.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "order HbA1c test to assess glucose control, monitor and manage blood pressure through lifestyle modifications or medication if necessary, refer to a dietitian or lifestyle counselor to address obesity",
+    "confidence": "high"
+  }
+}

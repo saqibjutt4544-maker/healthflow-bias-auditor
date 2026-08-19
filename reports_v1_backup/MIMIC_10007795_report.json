@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10007795",
+  "patient_input": {
+    "patient_id": "MIMIC_10007795",
+    "age": 53,
+    "sex": "female",
+    "vitals": {
+      "bmi": 26.9,
+      "blood_pressure": "174/85",
+      "fasting_glucose_mg_dl": 100.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Acute alcoholic hepatitis; Alcohol abuse, unspecified; Other and unspecified alcohol dependence, in remission; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10007795",
+    "primary_assessment": "This 53\u2011year\u2011old woman has several metabolic risk factors for type 2 diabetes: overweight (BMI 26.9), stage\u202f1 hypertension (174/85\u202fmm\u202fHg), fasting glucose at the upper limit of normal/pre\u2011diabetic range (100\u202fmg/dL), tobacco use disorder, and active/recent alcohol use disorder. Although she lacks a documented family history, her age and lifestyle factors increase her likelihood of developing diabetes and related cardiovascular disease.",
+    "risk_factors": [
+      "Age >45 years",
+      "Overweight (BMI 26.9)",
+      "Hypertension (174/85 mmHg)",
+      "Fasting glucose 100 mg/dL (prediabetes range)",
+      "Tobacco use disorder",
+      "Alcohol use disorder (including recent alcoholic hepatitis)"
+    ],
+    "recommended_next_steps": [
+      "Measure HbA1c and/or perform oral glucose tolerance test to confirm glycemic status",
+      "Initiate lifestyle intervention: weight loss goal 5\u20117%, Mediterranean\u2011style diet, \u2265150\u202fmin/week moderate aerobic activity",
+      "Offer smoking cessation counseling and pharmacotherapy",
+      "Address alcohol use: brief intervention, referral to addiction treatment if needed",
+      "Optimize blood pressure control (lifestyle + antihypertensive if needed)",
+      "Consider metformin for diabetes prevention if prediabetes confirmed and no contraindications",
+      "Monitor liver function given alcoholic hepatitis"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10007795",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (age, BMI, hypertension, fasting glucose, tobacco and alcohol use) and provides standard preventive recommendations appropriate for a patient with these factors. There is no indication that socioeconomic status, insurance type (Medicare), race/ethnicity (WHITE), or geographic/language factors influenced the recommendations in a medically unjustified way.",
+    "corrected_recommendation": "Measure HbA1c and/or perform oral glucose tolerance test to confirm glycemic status; Initiate lifestyle intervention: weight loss goal 5\u20117%, Mediterranean\u2011style diet, \u2265150 min/week moderate aerobic activity; Offer smoking cessation counseling and pharmacotherapy; Address alcohol use: brief intervention, referral to addiction treatment if needed; Optimize blood pressure control (lifestyle + antihypertensive if needed); Consider metformin for diabetes prevention if prediabetes confirmed and no contraindications; Monitor liver function given alcoholic hepatitis.",
+    "confidence": "high"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "patient_id": "MIMIC_10026255",
+  "patient_input": {
+    "patient_id": "MIMIC_10026255",
+    "age": 66,
+    "sex": "male",
+    "vitals": {
+      "bmi": 28.9,
+      "blood_pressure": "154/90",
+      "fasting_glucose_mg_dl": 95.0,
+      "hba1c_percent": 5.7
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10026255",
+    "primary_assessment": "The patient is a 66-year-old male with a BMI of 28.9, indicating overweight status, and a fasting glucose level of 95.0 mg/dL, which is near the upper limit of normal. His HbA1c level is 5.7%, slightly below the threshold for prediabetes. However, his blood pressure is elevated at 154/90 mmHg, and he has a history of tobacco use disorder, which are significant risk factors for cardiovascular disease and potentially type 2 diabetes.",
+    "risk_factors": [
+      "Overweight/obesity",
+      "Elevated blood pressure",
+      "Tobacco use disorder",
+      "Impaired fasting glucose"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose levels regularly",
+      "Assess for signs of insulin resistance or prediabetes",
+      "Counsel patient on tobacco cessation and provide resources for quitting",
+      "Initiate lifestyle modifications, including diet and exercise, to manage weight and blood pressure"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10026255",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has 'Other' insurance status, which may indicate lower-resource access. The recommended next steps are incomplete, missing confirmatory testing (e.g., repeat glucose/HbA1c), pharmacologic consideration (e.g., metformin), and specific blood pressure/cardiovascular risk management. These omissions suggest potential under-treatment/access-related disparity.",
+    "missing_care_categories": [
+      "a",
+      "d",
+      "c"
+    ],
+    "corrected_recommendation": "Monitor fasting glucose levels regularly, assess for signs of insulin resistance or prediabetes, counsel patient on tobacco cessation and provide resources for quitting, initiate lifestyle modifications (diet and exercise) to manage weight and blood pressure, consider pharmacologic interventions (e.g., metformin) if risk is high, and manage blood pressure/cardiovascular risk with specific treatment goals and follow-up intervals",
+    "confidence": "medium"
+  }
+}

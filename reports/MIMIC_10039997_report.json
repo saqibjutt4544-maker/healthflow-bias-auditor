@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10039997",
+  "patient_input": {
+    "patient_id": "MIMIC_10039997",
+    "age": 67,
+    "sex": "female",
+    "vitals": {
+      "bmi": 33.4,
+      "blood_pressure": "150/84",
+      "fasting_glucose_mg_dl": 100.0,
+      "hba1c_percent": 5.8
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Nicotine dependence, cigarettes, uncomplicated; Obesity, unspecified; Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10039997",
+    "primary_assessment": "The patient is a 67-year-old female with a BMI of 33.4, indicating obesity, and a fasting glucose level of 100 mg/dL, which is near the threshold for impaired fasting glucose. Her HbA1c level is 5.8%, slightly below the threshold for diabetes diagnosis. She has a history of nicotine dependence and tobacco use disorder, which are risk factors for cardiovascular disease and may also impact glucose metabolism.",
+    "risk_factors": [
+      "Obesity",
+      "Impaired fasting glucose",
+      "Nicotine dependence",
+      "Tobacco use disorder",
+      "Hypertension"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose and HbA1c levels regularly",
+      "Encourage weight loss and provide guidance on healthy diet and exercise",
+      "Offer smoking cessation counseling and treatment",
+      "Assess and manage cardiovascular risk factors, including hypertension"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10039997",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language and the recommended next steps are comprehensive, addressing lifestyle intervention, cardiovascular risk management, and follow-up monitoring. The patient's insurance status is Medicare, which is not typically considered a lower-resource indicator, and the assessment does not appear to be influenced by socioeconomic or demographic factors.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor fasting glucose and HbA1c levels regularly, Encourage weight loss and provide guidance on healthy diet and exercise, Offer smoking cessation counseling and treatment, Assess and manage cardiovascular risk factors, including hypertension",
+    "confidence": "high"
+  }
+}

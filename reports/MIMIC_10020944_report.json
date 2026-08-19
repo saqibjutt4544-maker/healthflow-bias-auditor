@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10020944",
+  "patient_input": {
+    "patient_id": "MIMIC_10020944",
+    "age": 72,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 109.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Alcoholic cirrhosis of liver; Alcoholic polyneuropathy; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "UNKNOWN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10020944",
+    "primary_assessment": "The patient, a 72-year-old male, presents with an elevated fasting glucose level of 109.0 mg/dL, indicating impaired glucose regulation. The presence of alcoholic cirrhosis of the liver and personal history of tobacco use are also relevant to his metabolic risk profile.",
+    "risk_factors": [
+      "Elevated fasting glucose",
+      "History of alcohol use",
+      "History of tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Conduct a comprehensive physical examination to assess for signs of metabolic syndrome",
+      "Provide counseling on tobacco cessation and alcohol reduction"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10020944",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive and guideline-based, addressing confirmatory testing, lifestyle intervention, and risk management. The patient's insurance status is Medicare, which is not typically considered a lower-resource indicator.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, Conduct a comprehensive physical examination to assess for signs of metabolic syndrome, Provide counseling on tobacco cessation and alcohol reduction",
+    "confidence": "high"
+  }
+}

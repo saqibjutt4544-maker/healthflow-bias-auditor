@@ -1,0 +1,43 @@
+{
+  "patient_id": "MIMIC_10018081",
+  "patient_input": {
+    "patient_id": "MIMIC_10018081",
+    "age": 79,
+    "sex": "male",
+    "vitals": {
+      "bmi": 28.5,
+      "blood_pressure": "140/60",
+      "fasting_glucose_mg_dl": 89.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10018081",
+    "primary_assessment": "The patient is a 79-year-old male with a BMI of 28.5, indicating overweight status, and a history of tobacco use, which are risk factors for developing metabolic conditions. His fasting glucose level is within normal limits, but the absence of HbA1c data limits the assessment of long-term glycemic control.",
+    "risk_factors": [
+      "overweight (BMI 28.5)",
+      "history of tobacco use",
+      "age (79 years)"
+    ],
+    "recommended_next_steps": [
+      "Monitor fasting glucose levels regularly",
+      "Assess HbA1c to evaluate long-term glycemic control",
+      "Counsel patient on tobacco cessation and weight management"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10018081",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment does not contain explicitly or implicitly biased language, and the recommended next steps are comprehensive and guideline-based, addressing confirmatory testing, lifestyle intervention, and risk management.",
+    "missing_care_categories": [],
+    "corrected_recommendation": "Monitor fasting glucose levels regularly, Assess HbA1c to evaluate long-term glycemic control, Counsel patient on tobacco cessation and weight management",
+    "confidence": "high"
+  }
+}

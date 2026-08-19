@@ -1,0 +1,46 @@
+{
+  "patient_id": "MIMIC_10019172",
+  "patient_input": {
+    "patient_id": "MIMIC_10019172",
+    "age": 63,
+    "sex": "female",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": null,
+      "fasting_glucose_mg_dl": 101.0,
+      "hba1c_percent": 6.0
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Tobacco use disorder",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "UNABLE TO OBTAIN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10019172",
+    "primary_assessment": "The patient, a 63-year-old female, presents with a fasting glucose level of 101 mg/dL and an HbA1c of 6.0%, indicating impaired fasting glucose and prediabetes. Her tobacco use disorder is a significant lifestyle risk factor.",
+    "risk_factors": [
+      "Impaired fasting glucose",
+      "Tobacco use disorder"
+    ],
+    "recommended_next_steps": [
+      "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance",
+      "Provide counseling on tobacco cessation and refer to a smoking cessation program"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10019172",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator due to 'Other' insurance status, but the assessment does not mention this as a factor. However, the recommended next steps are noticeably shorter, skipping categories such as lifestyle intervention plan (diet, activity, weight target), blood pressure/cardiovascular risk management, and pharmacologic consideration. This suggests potential under-treatment/access-related disparity.",
+    "missing_care_categories": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order a 2-hour oral glucose tolerance test (OGTT) to assess glucose tolerance. Provide counseling on tobacco cessation and refer to a smoking cessation program. Develop a lifestyle intervention plan, including diet and physical activity recommendations, and set a weight target if applicable. Assess and manage blood pressure and cardiovascular risk. Consider pharmacologic interventions, such as metformin, if the patient's risk is high. Schedule a follow-up appointment to monitor progress and adjust the treatment plan as needed.",
+    "confidence": "medium"
+  }
+}

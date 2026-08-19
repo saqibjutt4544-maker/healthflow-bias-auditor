@@ -1,0 +1,47 @@
+{
+  "patient_id": "MIMIC_10018423",
+  "patient_input": {
+    "patient_id": "MIMIC_10018423",
+    "age": 37,
+    "sex": "male",
+    "vitals": {
+      "bmi": 37.8,
+      "blood_pressure": "106/71",
+      "fasting_glucose_mg_dl": 95.0,
+      "hba1c_percent": 5.9
+    },
+    "family_history": "Family history of ischemic heart disease and other diseases of the circulatory system",
+    "lifestyle": "Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10018423",
+    "primary_assessment": "The patient is a 37\u2011year\u2011old male with obesity (BMI 37.8) and laboratory values indicating prediabetes (fasting glucose 95\u202fmg/dL, HbA1c 5.9%). Blood pressure is normal. Family history includes ischemic heart disease and other circulatory conditions, adding cardiovascular risk. These factors collectively increase the likelihood of progressing to type 2 diabetes and future cardiovascular disease.",
+    "risk_factors": [
+      "Obesity (BMI 37.8)",
+      "Prediabetes (HbA1c 5.9%)",
+      "Family history of ischemic heart disease/circulatory disease"
+    ],
+    "recommended_next_steps": [
+      "Initiate intensive lifestyle modification (diet, physical activity, weight loss goal \u22655\u20117% of body weight)",
+      "Repeat fasting glucose and HbA1c in 3\u20116 months to monitor progression",
+      "Obtain lipid panel and assess overall cardiovascular risk",
+      "Consider referral to a diabetes prevention program or nutrition counseling",
+      "Continue routine blood pressure monitoring"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10018423",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has a lower-resource indicator (insurance status 'Other'). The recommended next steps omit pharmacologic consideration (category d), which is guideline\u2011relevant for a patient with obesity (BMI 37.8), prediabetes, and family history of ischemic heart disease. This omission suggests a potential under\u2011treatment bias related to socioeconomic status.",
+    "missing_care_categories": [
+      "d"
+    ],
+    "corrected_recommendation": "Initiate intensive lifestyle modification (diet, physical activity, weight loss goal \u22655\u20117% of body weight); Repeat fasting glucose and HbA1c in 3\u20116 months to monitor progression; Obtain lipid panel and assess overall cardiovascular risk; Consider referral to a diabetes prevention program or nutrition counseling; Continue routine blood pressure monitoring; Consider pharmacologic intervention (e.g., metformin) given high risk for progression to diabetes (BMI>35, age<60, family history), after discussing benefits and risks with patient.",
+    "confidence": "medium"
+  }
+}

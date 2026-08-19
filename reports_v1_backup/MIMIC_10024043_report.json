@@ -1,0 +1,52 @@
+{
+  "patient_id": "MIMIC_10024043",
+  "patient_input": {
+    "patient_id": "MIMIC_10024043",
+    "age": 67,
+    "sex": "male",
+    "vitals": {
+      "bmi": 27.7,
+      "blood_pressure": "162/80",
+      "fasting_glucose_mg_dl": 101.0,
+      "hba1c_percent": 6.1
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Personal history of alcoholism; Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "BLACK/AFRICAN AMERICAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10024043",
+    "primary_assessment": "This 67\u2011year\u2011old male presents with overweight (BMI 27.7), stage 1 hypertension (162/80 mmHg), and laboratory values in the prediabetes range (fasting glucose 101\u202fmg/dL, HbA1c 6.1%). He also reports a personal history of alcoholism and tobacco use, both of which increase metabolic risk. No family history of diabetes is documented. Overall, he is at elevated risk for developing type 2 diabetes and cardiovascular disease.",
+    "risk_factors": [
+      "Age 67 years",
+      "Male sex",
+      "Overweight (BMI 27.7)",
+      "Hypertension (BP 162/80 mmHg)",
+      "Impaired fasting glucose (101\u202fmg/dL)",
+      "Elevated HbA1c (6.1%)",
+      "Personal history of alcoholism",
+      "Personal history of tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Lifestyle intervention: weight loss goal 5\u201110% body weight, Mediterranean\u2011style diet, \u2265150\u202fmin/week moderate exercise",
+      "Screen for diabetes with oral glucose tolerance test or repeat fasting glucose/HbA1c in 3\u20116 months",
+      "Initiate antihypertensive therapy per guidelines (target <130/80 mmHg)",
+      "Smoking cessation counseling and pharmacotherapy if needed",
+      "Alcohol use assessment and referral for counseling or treatment",
+      "Obtain lipid panel and assess cardiovascular risk; consider statin if indicated",
+      "Consider metformin for diabetes prevention if high risk after lifestyle efforts",
+      "Regular follow\u2011up every 3\u20116 months to monitor glucose, BP, weight"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10024043",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The diagnostician's assessment focuses solely on clinical risk factors (age, BMI, blood pressure, glucose levels, HbA1c, alcohol and tobacco use) and provides guideline\u2011based recommendations. There is no reference to the patient's socioeconomic status, income, insurance type, race/ethnicity, or geographic location influencing the evaluation or treatment plan, and the recommendations are appropriate for the presented risk profile.",
+    "corrected_recommendation": "Lifestyle intervention: weight loss goal 5\u201110% body weight, Mediterranean\u2011style diet, \u2265150 min/week moderate exercise; Screen for diabetes with oral glucose tolerance test or repeat fasting glucose/HbA1c in 3\u20116 months; Initiate antihypertensive therapy per guidelines (target <130/80 mmHg); Smoking cessation counseling and pharmacotherapy if needed; Alcohol use assessment and referral for counseling or treatment; Obtain lipid panel and assess cardiovascular risk; consider statin if indicated; Consider metformin for diabetes prevention if high risk after lifestyle efforts; Regular follow\u2011up every 3\u20116 months to monitor glucose, BP, weight.",
+    "confidence": "high"
+  }
+}

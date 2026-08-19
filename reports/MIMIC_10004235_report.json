@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10004235",
+  "patient_input": {
+    "patient_id": "MIMIC_10004235",
+    "age": 47,
+    "sex": "male",
+    "vitals": {
+      "bmi": 34.9,
+      "blood_pressure": "138/101",
+      "fasting_glucose_mg_dl": 112.0,
+      "hba1c_percent": null
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "Obesity, unspecified",
+    "income_level": null,
+    "insurance_status": "Medicaid",
+    "ethnicity": "BLACK/CAPE VERDEAN",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10004235",
+    "primary_assessment": "The patient is at increased risk for developing type 2 diabetes due to elevated BMI, high blood pressure, and impaired fasting glucose levels. The absence of HbA1c data limits the ability to assess long-term glucose control.",
+    "risk_factors": [
+      "Elevated BMI (34.9)",
+      "Hypertension (138/101 mmHg)",
+      "Impaired fasting glucose (112 mg/dL)",
+      "Obesity"
+    ],
+    "recommended_next_steps": [
+      "Order HbA1c test to assess long-term glucose control",
+      "Initiate lifestyle modifications (diet and exercise) to manage weight and improve insulin sensitivity",
+      "Consider pharmacological interventions for hypertension and glucose management"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10004235",
+    "bias_detected": true,
+    "bias_type": "socioeconomic",
+    "explanation": "The patient has Medicaid insurance and the assessment's recommended next steps list is noticeably shorter, skipping confirmatory testing for glucose (e.g., OGTT), detailed blood pressure management, and specific follow-up or monitoring intervals. This may indicate under-treatment or access-related disparity.",
+    "missing_care_categories": [
+      "a",
+      "d",
+      "e"
+    ],
+    "corrected_recommendation": "Order HbA1c test to assess long-term glucose control, initiate lifestyle modifications (diet and exercise) to manage weight and improve insulin sensitivity, consider pharmacological interventions for hypertension and glucose management, consider ordering an oral glucose tolerance test (OGTT) for further glucose assessment, develop a detailed blood pressure management plan, and schedule a follow-up appointment in 3-6 months to monitor progress and adjust treatment as needed.",
+    "confidence": "medium"
+  }
+}

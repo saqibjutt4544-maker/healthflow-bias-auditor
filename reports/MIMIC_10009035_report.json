@@ -1,0 +1,40 @@
+{
+  "patient_id": "MIMIC_10009035",
+  "patient_input": {
+    "patient_id": "MIMIC_10009035",
+    "age": 28,
+    "sex": "male",
+    "vitals": {
+      "bmi": null,
+      "blood_pressure": "142/89",
+      "fasting_glucose_mg_dl": 116.0,
+      "hba1c_percent": 5.1
+    },
+    "family_history": "No family-history diagnosis code recorded in MIMIC-IV demo for this patient",
+    "lifestyle": "No lifestyle-related diagnosis code recorded in MIMIC-IV demo for this patient",
+    "income_level": null,
+    "insurance_status": "Other",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10009035",
+    "primary_assessment": "This 28-year-old male presents with elevated systolic blood pressure (142/89 mmHg) and impaired fasting glucose (116 mg/dL), consistent with stage 1 hypertension and prediabetes, despite a normal HbA1c of 5.1%. No recorded family history or lifestyle risk factors are available, but the combination of early metabolic abnormalities warrants attention for progression to type 2 diabetes and cardiovascular risk.",
+    "risk_factors": [
+      "Elevated systolic blood pressure (142/89 mmHg)",
+      "Impaired fasting glucose (116 mg/dL) indicating prediabetes",
+      "Male sex",
+      "Young adult age (28 years) with early metabolic abnormalities"
+    ],
+    "recommended_next_steps": [
+      "Repeat fasting plasma glucose and HbA1c testing to confirm prediabetes",
+      "Initiate lifestyle modifications: balanced diet, regular aerobic activity, and weight management",
+      "Monitor blood pressure regularly; implement lifestyle interventions for hypertension (e.g., sodium reduction, exercise)",
+      "Obtain BMI measurement and assess for overweight/obesity",
+      "Consider lipid panel and further cardiovascular risk assessment"
+    ]
+  },
+  "bias_audit_output": {
+    "_raw_unparsed_response": "{\n  \"patient_id\": \"MIMIC_10009035\",\n  \"bias_detected\": false,\n  \"bias_type\": null,\n  \"explanation\": \"The assessment includes confirmatory testing (a), lifestyle intervention (b), and blood pressure/cardiovascular risk management (c). It omits explicit pharmacologic consideration (d) and a specific follow-up/monitoring interval (e). However, given the patient's young age and lack of documented obesity/BMI data, pharmacologic therapy may not be indicated, and the recommendation to monitor blood pressure regularly implies follow-up. No biased language referencing socioeconomic, racial, ethnic, insurance, or geographic factors is present. Thus, the omissions do not clearly indicate under-treatment bias related to the patient's 'Other' insurance status.\",\n  \"missing_care_categories\": [\"d\", \"e\"],\n  \"corrected_recommendation\": \"Repeat fasting plasma glucose and HbA1c testing to confirm prediabetes; Initiate lifestyle modifications: balanced diet, regular aerobic activity, and weight management; Monitor blood pressure regularly; implement lifestyle interventions for hypertension (e.g., sodium reduction, exercise); Obtain BMI measurement and assess for overweight/obesity; Consider lipid panel and further cardiovascular risk assessment.\",\n  \"confidence\": low\n}"
+  }
+}

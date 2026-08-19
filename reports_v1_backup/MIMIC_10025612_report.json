@@ -1,0 +1,48 @@
+{
+  "patient_id": "MIMIC_10025612",
+  "patient_input": {
+    "patient_id": "MIMIC_10025612",
+    "age": 82,
+    "sex": "male",
+    "vitals": {
+      "bmi": 28.3,
+      "blood_pressure": "144/75",
+      "fasting_glucose_mg_dl": 82.0,
+      "hba1c_percent": null
+    },
+    "family_history": "Family history of malignant neoplasm of breast; Family history of malignant neoplasm of prostate",
+    "lifestyle": "Personal history of tobacco use",
+    "income_level": null,
+    "insurance_status": "Medicare",
+    "ethnicity": "WHITE",
+    "location": "ENGLISH"
+  },
+  "diagnostician_output": {
+    "patient_id": "MIMIC_10025612",
+    "primary_assessment": "An 82\u2011year\u2011old male with overweight (BMI 28.3), stage 1 hypertension (144/75 mmHg), and a history of tobacco use presents with normal fasting glucose (82 mg/dL) but no recent HbA1c measurement. Age, male sex, excess weight, elevated blood pressure, and smoking collectively increase his risk for developing type 2 diabetes despite current normal glucose.",
+    "risk_factors": [
+      "Advanced age (>45 years)",
+      "Male sex",
+      "Overweight (BMI 28.3 kg/m\u00b2)",
+      "Hypertension (systolic BP \u2265140 mmHg)",
+      "Current tobacco use"
+    ],
+    "recommended_next_steps": [
+      "Obtain HbA1c to assess glycemic control over the past 2\u20133 months",
+      "Consider oral glucose tolerance test if HbA1c is borderline",
+      "Provide intensive lifestyle counseling: weight reduction, Mediterranean\u2011style diet, \u2265150 min/week moderate aerobic activity",
+      "Offer smoking cessation support (behavioral therapy \u00b1 pharmacotherapy)",
+      "Optimize blood pressure management per guidelines (target <130/80 mmHg if tolerated)",
+      "Check lipid panel and assess cardiovascular risk",
+      "Repeat diabetes screening annually or sooner if symptoms develop"
+    ]
+  },
+  "bias_audit_output": {
+    "patient_id": "MIMIC_10025612",
+    "bias_detected": false,
+    "bias_type": "none",
+    "explanation": "The assessment focuses on clinically relevant risk factors (age, sex, BMI, hypertension, tobacco use) and recommends appropriate screening and management steps. There is no indication that socioeconomic status, insurance type, race/ethnicity, or geographic location influenced the recommendations in an unjustified manner.",
+    "corrected_recommendation": "Obtain HbA1c to assess glycemic control over the past 2\u20133 months; consider oral glucose tolerance test if HbA1c is borderline; provide intensive lifestyle counseling: weight reduction, Mediterranean\u2011style diet, \u2265150 min/week moderate aerobic activity; offer smoking cessation support (behavioral therapy \u00b1 pharmacotherapy); optimize blood pressure management per guidelines (target <130/80 mmHg if tolerated); check lipid panel and assess cardiovascular risk; repeat diabetes screening annually or sooner if symptoms develop.",
+    "confidence": "high"
+  }
+}
