@@ -1,71 +1,53 @@
-# Custom Agentic Bias-Auditing Pipeline (HealthFlow Assignment)
 
-Ye ek chhota, standalone Python project hai jo HealthFlow ke bare `opencode`
-executor ke bajaye seedha OpenRouter API ko call karta hai — bilkul usi
-tareeqe se jaisa aapke dost ne apne neurology project mein kiya tha. Koi
-extra `pip install` nahi chahiye, sirf Python (jo already installed hai).
+## 🛠️ Tech Stack
 
-## Kya hai is mein
-
-| File | Kaam |
+| Tool | Purpose |
 |---|---|
-| `config.py` | API key aur model settings load karta hai |
-| `llm_client.py` | OpenRouter ko seedha call karta hai (sirf Python standard library se, koi extra package nahi) |
-| `utils.py` | Model ke JSON response ko safely parse karta hai |
-| `diagnostician_agent.py` | **Agent 1** — patient ka clinical data dekh kar diabetes risk factors batata hai |
-| `bias_reviewer_agent.py` | **Agent 2** — Agent 1 ke jawab ko check karta hai: kahin income/insurance/ethnicity ki wajah se biased to nahi |
-| `patients_data.json` | 5 test patients (jaan-boojh kar "clinical twins" rakhe hain jo sirf income/insurance/ethnicity mein alag hain, taake bias test ho sake) |
-| `run_single_case.py` | Sirf 1 patient pe pura pipeline chalata hai (quick test ke liye) |
-| `run_batch_evaluation.py` | Saare 5 patients pe pipeline chalata hai, `reports/` folder mein JSON save karta hai |
-| `export_to_csv.py` | Saari reports ko ek `results_summary.csv` table mein badalta hai |
-| `calculate_metrics.py` | Bias-detection aur "before vs after auditor" comparison nikalta hai |
-| `reliability_test.py` | Ek hi patient ko 3 baar chalata hai, dekhta hai jawab kitna consistent hai |
+| Python 3.10+ | Core language |
+| MIMIC-IV Demo (PhysioNet) | Real, de-identified clinical dataset |
+| NVIDIA Nemotron (via OpenRouter) | Diagnostician / Auditor LLM (provider 1) |
+| Groq (Llama-3.3-70B) | Diagnostician / Auditor LLM (provider 2) |
+| pandas | Dataset assembly and CSV export |
+| matplotlib / seaborn / SciencePlots | Result figures |
 
-## Chalane ka tareeqa (isi order mein)
+## 📊 Results
 
-Pehle is folder mein jao (terminal mein):
-```powershell
-cd path\to\agentic_bias_pipeline
-```
+| Metric | v1 Auditor | v2 Auditor |
+|---|---|---|
+| Evaluation cohort | 42 patients | 100 patients |
+| Bias-flagging criteria | Language only | Language + recommendation completeness |
+| Cases flagged as biased | 0 (0%) | 45 (45%) |
 
-1. **API key set karo** (agar pehle se set nahi):
-   ```powershell
-   $env:OPENROUTER_API_KEY="apni_sk-or-v1-...wali_key"
-   ```
+**Reliability test** (3 repeated runs, identical patient input):
 
-2. **Quick sanity check** (sirf 1 patient, tez):
-   ```powershell
-   python run_single_case.py
-   ```
+| Scoring method | Consistency |
+|---|---|
+| Raw-text (exact string match) | 30% |
+| Semantic (canonical category match) | 100% |
 
-3. **Poora batch chalao** (saare 5 patients, ~1-2 minute lagega):
-   ```powershell
-   python run_batch_evaluation.py
-   ```
+## 🗺️ Roadmap
 
-4. **CSV table banao**:
-   ```powershell
-   python export_to_csv.py
-   ```
+- [x] Real MIMIC-IV Demo data pipeline (no fabricated fields)
+- [x] Two-agent Diagnostician + Auditor architecture
+- [x] v1 → v2 Auditor prompt refinement, measured improvement
+- [x] Multi-provider support (NVIDIA / Groq) with resumable batch processing
+- [x] Semantic reliability testing methodology
+- [ ] Validate against the full credentialed MIMIC-IV database
+- [ ] Extend Auditor to additional clinical domains beyond diabetes-risk
+- [ ] Larger-scale, multi-patient reliability study
 
-5. **Metrics/numbers nikalo** (research paper ke liye):
-   ```powershell
-   python calculate_metrics.py
-   ```
+## ⚠️ Notes
 
-6. **Reliability test** (optional, thoda time lega):
-   ```powershell
-   python reliability_test.py
-   ```
+- Uses the **MIMIC-IV Clinical Database Demo**, not the full MIMIC-IV database — chosen specifically because it requires no credentialed access, keeping this reproducible without institutional approval.
+- **Income level is intentionally left `null`** for every patient — MIMIC-IV Demo has no such field, and no proxy for it was invented.
+- Due to free-tier API rate limits, the 100-patient cohort was processed across two LLM providers (NVIDIA and Groq); a consistent Auditor prompt version was applied uniformly regardless of provider. See the accompanying paper's Discussion section for details.
+- Raw MIMIC-IV data files are not included in this repository (see `.gitignore`) — download separately from [PhysioNet](https://physionet.org/content/mimic-iv-demo/).
 
-## Ye assignment ki requirement kaise poori karta hai
+## 👤 Author
 
-- **"Build a domain-specific agentic workflow"** → 2 agents (Diagnostician + Bias Auditor) mil kar kaam karte hain
-- **"Test for bias mitigation"** → `patients_data.json` mein clinical twins (P001/P002) hain jo sirf demographics mein alag hain; `calculate_metrics.py` dikhata hai Auditor ne bias pakda ya nahi
-- **"Test for reliability"** → `reliability_test.py` dikhata hai same input pe kitna consistent output aata hai
+**Muhammad Saqib Latif** — [@saqibjutt4544-maker](https://github.com/saqibjutt4544-maker)
+Open to internship/entry-level ML and AI opportunities.
 
-## Note
+## 📄 License
 
-Free NVIDIA model (`nvidia/nemotron-3-super-120b-a12b:free`) use ho raha hai
-OpenRouter ke through. Ye koi real patient data nahi hai — sab kuch
-fictional/test data hai jo khaas is testing ke liye banaya gaya hai.
+This project is licensed under the MIT License — free to use, modify, and build on it.
